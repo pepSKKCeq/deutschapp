@@ -35,7 +35,7 @@
     "example_en": "Today sports shoes are on sale."
   },
   {
-    "word": "ander-",
+    "word": "andere",
     "meaning": "other",
     "level": "A1",
     "pos": "det., pron.",
@@ -56,7 +56,6 @@
     "meaning": "to pick up",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "holt ab, hat abgeholt",
     "example_de": "Wann kann ich den Schrank bei dir abholen?",
     "example_en": "When can I pick up the cupboard from you?"
   },
@@ -65,7 +64,6 @@
     "meaning": "attention; watch out",
     "level": "A1",
     "pos": "interj.",
-    "plural": "(Sg.)",
     "example_de": "Achtung! Das dürfen Sie nicht tun.",
     "example_en": "Watch out! You're not allowed to do that."
   },
@@ -108,8 +106,8 @@
     "example_en": "When does this train arrive in Hamburg?"
   },
   {
-    "word": "all-",
-    "meaning": "everything",
+    "word": "alles",
+    "meaning": "everything; all",
     "level": "A1",
     "pos": "det., pron.",
     "example_de": "Alles Gute!",
@@ -120,7 +118,6 @@
     "meaning": "to turn on",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "macht an, hat angemacht",
     "example_de": "Mach bitte das Licht an!",
     "example_en": "Please turn on the light!"
   },
@@ -139,7 +136,6 @@
     "meaning": "to register; to sign up",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "meldet an, hat angemeldet",
     "example_de": "Wo kann ich mich anmelden?",
     "example_en": "Where can I register or sign up?"
   },
@@ -226,11 +222,9 @@
   },
   {
     "word": "Feier-",
-    "meaning": "celebration",
+    "meaning": "celebration- (compound prefix)",
     "level": "A1",
-    "pos": "n.",
-    "article": "die",
-    "plural": "-n",
+    "pos": "phrase",
     "example_de": "z. B. Feierabend, Feiertag",
     "example_en": "e.g. finishing time; public holiday"
   },
@@ -269,6 +263,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "¨-e",
     "example_de": "In Mannheim haben Sie Anschluss nach Saarbrücken.",
     "example_en": "In Mannheim you have a connection to Saarbrücken."
   },
@@ -277,6 +272,7 @@
     "meaning": "to be (switched) on; to be on",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "ist an, ist an gewesen",
     "example_de": "Heute Nacht war das Licht an.",
     "example_en": "The light was on last night."
   },
@@ -313,6 +309,7 @@
     "meaning": "to get dressed",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "zieht (sich) an, hat (sich) angezogen",
     "example_de": "Ich muss mich noch anziehen.",
     "example_en": "I still need to get dressed."
   },
@@ -324,7 +321,7 @@
     "article": "das",
     "plural": "-s",
     "example_de": "Wir haben ein Apartment gemietet.",
-    "example_en": "We rented a apartment."
+    "example_en": "We rented an apartment."
   },
   {
     "word": "Apfel",
@@ -332,7 +329,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "-Ä",
+    "plural": "¨-",
     "example_de": "Ein Pfund Äpfel bitte.",
     "example_en": "One pound of apples, please."
   },
@@ -342,6 +339,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Guten Appetit!",
     "example_en": "Bon appetit!"
   },
@@ -377,7 +375,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "-ä, e",
+    "plural": "¨-e",
     "example_de": "An meinem Arbeitsplatz fehlt ein Drucker.",
     "example_en": "There is no printer at my workplace."
   },
@@ -397,7 +395,8 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "-Ä, e",
+    "plural": "¨-e",
+    "fem": "die Ärztin, -nen",
     "example_de": "Morgen habe ich einen Termin bei meiner Ärztin.",
     "example_en": "Tomorrow I have an appointment with my doctor."
   },
@@ -440,6 +439,7 @@
     "meaning": "to get up",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "steht auf, ist aufgestanden",
     "example_de": "Ich muss immer um vier Uhr aufstehen.",
     "example_en": "I always need to get up at 4 am."
   },
@@ -449,7 +449,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "-ü, e",
+    "plural": "¨-e",
     "example_de": "In diesem Haus gibt es keinen Aufzug.",
     "example_en": "There is no elevator in this building."
   },
@@ -477,6 +477,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "¨-e",
     "example_de": "Morgen machen wir einen Ausflug nach Heidelberg.",
     "example_en": "Tomorrow we are going on an excursion to Heidelberg."
   },
@@ -494,6 +495,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "¨-e",
     "example_de": "Wo ist der Ausgang?",
     "example_en": "Where is the exit?"
   },
@@ -503,7 +505,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
-    "plural": "-ü, e",
+    "plural": "¨-e",
     "example_de": "Können Sie mir eine Auskunft geben?",
     "example_en": "Can you give me some information?"
   },
@@ -513,6 +515,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "(Sg.)",
     "example_de": "Fahren Sie ins Ausland?",
     "example_en": "Do you travel abroad?"
   },
@@ -523,7 +526,8 @@
     "pos": "n.",
     "article": "der",
     "plural": "-",
-    "example_de": "SInd Sie Ausländerin?",
+    "fem": "die Ausländerin, -nen",
+    "example_de": "Sind Sie Ausländerin?",
     "example_en": "Are you a foreigner?"
   },
   {
@@ -557,6 +561,7 @@
     "meaning": "to look",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "sieht aus, hat ausgesehen",
     "example_de": "Das sieht schön aus.",
     "example_en": "That looks beautiful."
   },
@@ -565,6 +570,7 @@
     "meaning": "to be (switched) off; to be out",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "ist aus, ist aus gewesen",
     "example_de": "Das Licht ist aus.",
     "example_en": "The light is off."
   },
@@ -573,6 +579,7 @@
     "meaning": "to get off",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "steigt aus, ist ausgestiegen",
     "example_de": "Wo muss ich aussteigen?",
     "example_en": "Where do I need to alight?"
   },
@@ -582,6 +589,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Hier ist mein Ausweis.",
     "example_en": "This is my identification."
   },
@@ -590,6 +598,7 @@
     "meaning": "to take off; to move out",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "zieht (sich) aus, hat (sich) ausgezogen",
     "example_de": "Zieh die Schuhe aus, bitte!",
     "example_en": "Please take off your shoes!"
   },
@@ -619,6 +628,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-en",
     "example_de": "Die Fahrkarten gibt es nur am Automaten.",
     "example_en": "Tickets are only available from the machine."
   },
@@ -646,6 +656,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-en",
     "example_de": "Ich geh mal schnell zur Bäckerei.",
     "example_en": "I’m just popping to the bakery."
   },
@@ -655,6 +666,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "¨-er",
     "example_de": "Wir haben kein großes Bad.",
     "example_en": "We don’t have a large bathroom."
   },
@@ -672,6 +684,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-en",
     "example_de": "Wir fahren lieber mit der Bahn.",
     "example_en": "We prefer to travel by train."
   },
@@ -681,6 +694,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "¨-e",
     "example_de": "Komme ich hier zum Bahnhof?",
     "example_en": "Is this the way to the train station?"
   },
@@ -690,6 +704,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Auf welchem Bahnsteig fährt der Zug?",
     "example_en": "From which platform does the train depart?"
   },
@@ -707,6 +722,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Die Wohnung hat auch einen kleinen Balkon.",
     "example_en": "The apartment also has a small balcony."
   },
@@ -726,6 +742,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-en",
     "example_de": "Die Bank schließt schon um vier Uhr.",
     "example_en": "The bank closes as early as four o'clock."
   },
@@ -743,6 +760,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "¨-e",
     "example_de": "Seit gestern tut mir der Bauch weh.",
     "example_en": "My stomach has been hurting since yesterday."
   },
@@ -752,7 +770,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "-ä, e",
+    "plural": "¨-e",
     "example_de": "Vorsicht, fahr nicht an den Baum!",
     "example_en": "Careful, don’t drive into the tree!"
   },
@@ -763,6 +781,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-n",
+    "fem": "die Beamtin, -nen",
     "example_de": "Fragen Sie die Beamtin an Schalter acht!",
     "example_en": "Ask the official at counter eight!"
   },
@@ -779,6 +798,7 @@
     "meaning": "to begin; to commence",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "beginnt, hat begonnen",
     "example_de": "Das Spiel beginnt um 15.30 Uhr.",
     "example_en": "The game begins at 3:30 pm."
   },
@@ -839,8 +859,9 @@
     "meaning": "acquaintance",
     "level": "A1",
     "pos": "n.",
-    "article": "der/die",
+    "article": "der",
     "plural": "-n",
+    "fem": "die Bekannte, -n",
     "example_de": "Ein Bekannter von mir heißt Klaus.",
     "example_en": "An acquaintance of mine is called Klaus."
   },
@@ -849,6 +870,7 @@
     "meaning": "to get; to receive",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "bekommt, hat bekommen",
     "example_de": "Haben Sie meinen Brief bekommen?",
     "example_en": "Did you receive my letter?"
   },
@@ -895,7 +917,7 @@
     "example_en": "I'm already feeling better."
   },
   {
-    "word": "best-",
+    "word": "beste",
     "meaning": "best",
     "level": "A1",
     "pos": "adj.",
@@ -942,6 +964,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "-e",
     "example_de": "Noch ein Bier bitte.",
     "example_en": "Another beer, please."
   },
@@ -1012,6 +1035,7 @@
     "meaning": "to ask someone; to request",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "bittet, hat gebeten",
     "example_de": "Darf ich Sie um etwas bitten?",
     "example_en": "May I ask something of you?"
   },
@@ -1028,6 +1052,7 @@
     "meaning": "to stay",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "bleibt, ist geblieben",
     "example_de": "Ich bleibe heute zu Hause.",
     "example_en": "I'm staying home today."
   },
@@ -1047,6 +1072,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Von diesem Hotel hat man einen guten Blick auf den Rhein.",
     "example_en": "From this hotel you have a good view of the Rhine."
   },
@@ -1066,6 +1092,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "¨-",
     "example_de": "Schreiben Sie Ihre Lösungen bitte auf den Antwortbogen.",
     "example_en": "Write your solutions on the answer sheet."
   },
@@ -1118,6 +1145,7 @@
     "meaning": "to bring; to take",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "bringt, hat gebracht",
     "example_de": "Bringen Sie mir bitte noch einen Kaffee!",
     "example_en": "Please bring me another coffee!"
   },
@@ -1137,7 +1165,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
-    "plural": "–",
+    "plural": "-",
     "example_de": "Möchtest du Brötchen zum Frühstück?",
     "example_en": "Would you like bread rolls for breakfast?"
   },
@@ -1147,7 +1175,8 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "-ü",
+    "plural": "¨-",
+    "fem": "die Schwester, -n",
     "example_de": "Sein Bruder arbeitet auch hier.",
     "example_en": "His brother also works here."
   },
@@ -1157,7 +1186,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
-    "plural": "-ü, er",
+    "plural": "¨-er",
     "example_de": "Gute Bücher sind oft sehr teuer.",
     "example_en": "Good books are often very expensive."
   },
@@ -1205,6 +1234,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "(Sg.)",
     "example_de": "Für mich bitte ein Brötchen mit Butter und Käse.",
     "example_en": "A bread roll with butter and cheese for me, please."
   },
@@ -1219,26 +1249,18 @@
     "example_en": "Should we meet at the cafe?"
   },
   {
-    "word": "CD",
-    "meaning": "CD",
-    "level": "A1",
-    "pos": "n.",
-    "article": "die",
-    "plural": "-s",
-    "example_de": "Bring bitte deine Lieblings-CD mit.",
-    "example_en": "Please bring your favorite CD with you."
-  },
-  {
     "word": "Chef",
     "meaning": "boss",
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-s",
+    "fem": "die Chefin, -nen",
     "example_de": "Wir haben eine neue Chefin.",
     "example_en": "We have a new boss."
   },
   {
-    "word": "circa/ca.",
+    "word": "circa",
     "meaning": "approximately",
     "level": "A1",
     "pos": "adv.",
@@ -1251,7 +1273,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "–",
+    "plural": "-",
     "example_de": "Wann bekommst du deinen neuen Computer?",
     "example_en": "When are you getting your new computer?"
   },
@@ -1295,6 +1317,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Vielen Dank!",
     "example_en": "Many thanks!"
   },
@@ -1320,6 +1343,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "Daten",
     "example_de": "Bitte schreiben Sie noch das Datum auf das Formular.",
     "example_en": "Please write the date on the form."
   },
@@ -1332,7 +1356,7 @@
     "example_en": "How long is the movie?"
   },
   {
-    "word": "dein-",
+    "word": "dein",
     "meaning": "your",
     "level": "A1",
     "pos": "det.",
@@ -1364,7 +1388,7 @@
     "example_en": "The flowers are for you."
   },
   {
-    "word": "dies-",
+    "word": "diese",
     "meaning": "this",
     "level": "A1",
     "pos": "det.",
@@ -1385,7 +1409,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
-    "plural": "Discos/Diskos/Diskotheken",
+    "plural": "-s",
     "example_de": "Heute abend gehen wir in die Disco tanzen.",
     "example_en": "This evening we’re going dancing in the disco."
   },
@@ -1395,6 +1419,8 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-en",
+    "fem": "die Doktorin, -nen",
     "example_de": "Meine Tochter ist krank. Wir gehen zum Doktor.",
     "example_en": "My daughter is ill. We're going to the doctor."
   },
@@ -1404,6 +1430,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "-",
     "example_de": "Wollen Sie ein Doppelzimmer oder ein Einzelzimmer?",
     "example_en": "Would you like a double room or a single room?"
   },
@@ -1413,7 +1440,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
-    "plural": "-ö, er",
+    "plural": "¨-er",
     "example_de": "Meine Familie lebt in einem Dorf.",
     "example_en": "My family lives in a village."
   },
@@ -1455,7 +1482,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "–",
+    "plural": "-",
     "example_de": "Mein Drucker ist kaputt.",
     "example_en": "My printer is broken."
   },
@@ -1490,6 +1517,7 @@
     "meaning": "to be allowed",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "darf, hat gedurft",
     "example_de": "Sie dürfen hier nicht rauchen.",
     "example_en": "You are not allowed to smoke here."
   },
@@ -1499,6 +1527,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Hast du etwas zu trinken? Ich habe großen Durst.",
     "example_en": "Do you have something to drink? I'm very thirsty."
   },
@@ -1516,6 +1545,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-n",
     "example_de": "Unsere Wohnung hat nur eine Dusche.",
     "example_en": "Our apartment only has a shower."
   },
@@ -1535,7 +1565,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
-    "plural": "-en/",
+    "plural": "-en",
     "example_de": "Das ist mein (Ehe-) Mann/meine (Ehe-) Frau.",
     "example_en": "This is my husband/wife."
   },
@@ -1545,7 +1575,8 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "ä, er",
+    "plural": "¨-er",
+    "fem": "die Ehefrau, -en",
     "example_de": "Das ist mein (Ehe-) Mann/meine (Ehe-) Frau.",
     "example_en": "This is my husband/wife."
   },
@@ -1568,7 +1599,7 @@
     "example_en": "Are you in a hurry?"
   },
   {
-    "word": "ein-",
+    "word": "ein",
     "meaning": "one; a; someone",
     "level": "A1",
     "pos": "det., pron.",
@@ -1589,6 +1620,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "¨-e",
     "example_de": "Der Eingang ist um die Ecke.",
     "example_en": "The entrance is round the corner."
   },
@@ -1605,6 +1637,7 @@
     "meaning": "to invite; treat",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "lädt ein, hat eingeladen",
     "example_de": "Darf ich Sie zu einem Kaffee einladen?",
     "example_en": "May I treat you to a coffee?"
   },
@@ -1614,6 +1647,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-en",
     "example_de": "Danke für die Einladung!",
     "example_en": "Thank you for the invitation!"
   },
@@ -1630,6 +1664,7 @@
     "meaning": "to get on (board)",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "steigt ein, ist eingestiegen",
     "example_de": "Schnell, steig ein, der Zug fährt gleich.",
     "example_en": "Quick, get on, the train is about to leave!"
   },
@@ -1639,6 +1674,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Der Preis für den Eintritt ist 5 Euro.",
     "example_en": "The price for entry is 5 euros."
   },
@@ -1648,6 +1684,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "-",
     "example_de": "Haben Sie noch ein Einzelzimmer?",
     "example_en": "Do you have another single room?"
   },
@@ -1659,7 +1696,7 @@
     "article": "die",
     "plural": "(Pl.)",
     "example_de": "Meine Eltern leben in Spanien.",
-    "example_en": "My parents live in spain."
+    "example_en": "My parents live in Spain."
   },
   {
     "word": "E-Mail",
@@ -1677,7 +1714,8 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "–",
+    "plural": "-",
+    "fem": "die Empfängerin, -nen",
     "example_de": "Auf dem Brief steht dein Name, also bist du der Empfänger.",
     "example_en": "Your name is on the letter, therefore you are the recipient."
   },
@@ -1686,6 +1724,7 @@
     "meaning": "to recommend",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "empfiehlt, hat empfohlen",
     "example_de": "Welchen Wein können Sie mir empfehlen?",
     "example_en": "Which wine can you recommend to me?"
   },
@@ -1703,6 +1742,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "-n",
     "example_de": "Sie wohnt am Ende der Straße.",
     "example_en": "She lives at the end of the street."
   },
@@ -1720,6 +1760,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-en",
     "example_de": "Entschuldigung! – Bitte.",
     "example_en": "Excuse me! - Please."
   },
@@ -1764,6 +1805,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-n",
+    "fem": "die Erwachsene, -n",
     "example_de": "Dieser Film ist nur für Erwachsene.",
     "example_en": "This movie is for adults only."
   },
@@ -1788,6 +1830,7 @@
     "meaning": "to eat",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "isst, hat gegessen",
     "example_de": "Was gibt es zu essen?",
     "example_en": "What is there to eat?"
   },
@@ -1797,6 +1840,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "-",
     "example_de": "Das Essen ist heute sehr gut.",
     "example_en": "The food is very good today."
   },
@@ -1813,6 +1857,7 @@
     "meaning": "to go or travel by vehicle; to drive",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "fährt, ist gefahren",
     "example_de": "Ich fahre mit dem Auto zur Arbeit.",
     "example_en": "I go to work by car."
   },
@@ -1822,6 +1867,8 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-",
+    "fem": "die Fahrerin, -nen",
     "example_de": "Bitte nicht mit dem Fahrer sprechen!",
     "example_en": "Please do not speak to the driver!"
   },
@@ -1841,7 +1888,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
-    "plural": "-ä, er",
+    "plural": "¨-er",
     "example_de": "Fährst du mit dem Fahrrad oder mit dem Auto?",
     "example_en": "Do you travel by bike or by car?"
   },
@@ -1869,6 +1916,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-n",
     "example_de": "Meine Familiennamen sind García González.",
     "example_en": "My surname is García González."
   },
@@ -1878,6 +1926,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Bei „Familienstand“ musst du „ledig“ ankreuzen.",
     "example_en": "Under “marital status”, tick “single”."
   },
@@ -1907,6 +1956,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Einen schönen Feierabend.",
     "example_en": "Have a pleasant evening after work."
   },
@@ -1942,7 +1992,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "–",
+    "plural": "-",
     "example_de": "Diesen Fehler mache ich immer.",
     "example_en": "I always make this mistake."
   },
@@ -1951,6 +2001,7 @@
     "meaning": "to watch TV",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "sieht fern, hat ferngesehen",
     "example_de": "Wollen wir heute Abend mal fernsehen?",
     "example_en": "Shall we watch TV this evening?"
   },
@@ -1968,6 +2019,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "-",
     "example_de": "Haben Sie Feuer?",
     "example_en": "Do you have a light?"
   },
@@ -1977,6 +2029,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "(Sg.)",
     "example_de": "Mein Mann hat noch immer Fieber.",
     "example_en": "My husband still has a fever."
   },
@@ -1995,6 +2048,7 @@
     "meaning": "to find",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "findet, hat gefunden",
     "example_de": "Wir müssen den Schlüssel finden.",
     "example_en": "We must find the key."
   },
@@ -2004,6 +2058,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "Firmen",
     "example_de": "Er arbeitet jetzt bei einer anderen Firma.",
     "example_en": "He works for another company now."
   },
@@ -2033,6 +2088,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "(Sg.)",
     "example_de": "Fleisch mag ich nicht.",
     "example_en": "I don’t like meat."
   },
@@ -2041,6 +2097,7 @@
     "meaning": "to fly",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "fliegt, ist geflogen",
     "example_de": "Ich fliege nicht gern. Deshalb fahre ich mit dem Zug.",
     "example_en": "I don't like flying. That's why I take the train."
   },
@@ -2049,6 +2106,7 @@
     "meaning": "to depart (by air)",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "fliegt ab, ist abgeflogen",
     "example_de": "Wann fliegst du ab?",
     "example_en": "When do you depart?"
   },
@@ -2058,6 +2116,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "¨-e",
     "example_de": "Der Abflug ist um 11.20 Uhr.",
     "example_en": "Departure is at 11:20 am."
   },
@@ -2067,6 +2126,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "¨-",
     "example_de": "Kannst du mich zum Flughafen bringen?",
     "example_en": "Can you take me to the airport?"
   },
@@ -2076,6 +2136,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "-e",
     "example_de": "Das Flugzeug aus Berlin kommt heute später an.",
     "example_en": "The plane from Berlin will arrive later today."
   },
@@ -2123,6 +2184,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-en",
     "example_de": "Das ist Frau Becker.",
     "example_en": "That is Ms Becker."
   },
@@ -2140,6 +2202,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "(Sg.)",
     "example_de": "In meiner Freizeit spiele ich oft Fußball.",
     "example_en": "I often play soccer in my free time."
   },
@@ -2152,7 +2215,7 @@
     "example_en": "I do not know; I am not from around here."
   },
   {
-    "word": "(sich) freuen",
+    "word": "sich freuen",
     "meaning": "to look forward to; to be happy about",
     "level": "A1",
     "pos": "v.",
@@ -2161,22 +2224,14 @@
   },
   {
     "word": "Freund",
-    "meaning": "friend",
+    "meaning": "friend; boyfriend",
     "level": "A1",
     "pos": "n.",
     "article": "der",
     "plural": "-e",
+    "fem": "die Freundin, -nen",
     "example_de": "Das ist ein Freund von mir.",
     "example_en": "That is a friend of mine."
-  },
-  {
-    "word": "Freundin",
-    "meaning": "friend; girlfriend",
-    "level": "A1",
-    "pos": "n.",
-    "article": "die",
-    "example_de": "Das ist meine Freundin Susanne.",
-    "example_en": "This is my friend Susanne."
   },
   {
     "word": "früher",
@@ -2200,6 +2255,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "-e",
     "example_de": "Möchtest du ein Ei zum Frühstück?",
     "example_en": "Would you like an egg for breakfast?"
   },
@@ -2209,6 +2265,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-en",
     "example_de": "Die Führung durch das Haus beginnt in 3 Minuten.",
     "example_en": "The tour of the house begins in 3 minutes."
   },
@@ -2226,7 +2283,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "-ü, e",
+    "plural": "¨-e",
     "example_de": "Der linke Fuß tut mir weh.",
     "example_en": "My left foot hurts."
   },
@@ -2236,6 +2293,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "¨-e",
     "example_de": "Spielt ihr gerne Fußball?",
     "example_en": "Do you like playing soccer?"
   },
@@ -2245,6 +2303,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "¨-",
     "example_de": "Wir haben leider keinen Garten.",
     "example_en": "Unfortunately we don't have a garden."
   },
@@ -2254,7 +2313,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "-ä, e",
+    "plural": "¨-e",
     "example_de": "Am Wochenende haben wir mehrere Gäste.",
     "example_en": "On the weekend we have several guests."
   },
@@ -2263,6 +2322,7 @@
     "meaning": "to give",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "gibt, hat gegeben",
     "example_de": "Kannst du mir bitte deinen Kugelschreiber geben?",
     "example_en": "Can you give me your pen, please?"
   },
@@ -2280,6 +2340,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "-e",
     "example_de": "Das Geburtsjahr Ihres Sohnes, bitte?",
     "example_en": "Your son's year of birth, please?"
   },
@@ -2289,6 +2350,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Bitte schreiben Sie Ihren Geburtsort auf das Formular.",
     "example_en": "Please write your birthplace on the form."
   },
@@ -2298,6 +2360,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Herzlichen Glückwunsch zum Geburtstag!",
     "example_en": "Best wishes on your birthday!"
   },
@@ -2306,6 +2369,7 @@
     "meaning": "to appeal to; to be pleasing to",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "gefällt, hat gefallen",
     "example_de": "Das gefällt mir.",
     "example_en": "I like that."
   },
@@ -2322,6 +2386,7 @@
     "meaning": "to work/function; to go; to be okay",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "geht, ist gegangen",
     "example_de": "Ich weiß nicht, wie das geht.",
     "example_en": "I don’t know how it works./I don't know how to do that."
   },
@@ -2339,6 +2404,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "(Sg.)",
     "example_de": "Hast du noch Geld?",
     "example_en": "Do you still have money?"
   },
@@ -2348,6 +2414,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "(Sg.)",
     "example_de": "Gemüse brauchen wir auch noch.",
     "example_en": "We also need vegetables."
   },
@@ -2357,6 +2424,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "(Sg.)",
     "example_de": "Wollen Sie Ihr Gepäck mitnehmen?",
     "example_en": "Do you want to take your luggage with you?"
   },
@@ -2377,7 +2445,7 @@
     "example_en": "Keep going straight on!"
   },
   {
-    "word": "gern(e)",
+    "word": "gern",
     "meaning": "gladly; to like doing something",
     "level": "A1",
     "pos": "adv.",
@@ -2433,14 +2501,6 @@
     "example_en": "Yesterday I was ill."
   },
   {
-    "word": "gestorben",
-    "meaning": "died",
-    "level": "A1",
-    "pos": "v.",
-    "example_de": "Meine Frau ist gestern gestorben.",
-    "example_en": "My wife died yesterday."
-  },
-  {
     "word": "Getränk",
     "meaning": "drink",
     "level": "A1",
@@ -2456,6 +2516,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "-e",
     "example_de": "Bei „Gewicht“ schreibst du: 62 Kilo.",
     "example_en": "For “weight”, write 62 kg."
   },
@@ -2464,6 +2525,7 @@
     "meaning": "to win",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "gewinnt, hat gewonnen",
     "example_de": "Wer gewinnt das Spiel?",
     "example_en": "Who is winning the game?"
   },
@@ -2473,7 +2535,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
-    "plural": "-ä, er",
+    "plural": "¨-er",
     "example_de": "Bitte noch ein Glas Wein!",
     "example_en": "Another glass of wine, please!"
   },
@@ -2509,6 +2571,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "(Sg.)",
     "example_de": "Viel Glück!",
     "example_en": "Good luck!"
   },
@@ -2526,15 +2589,17 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "¨-e",
     "example_de": "Herzlichen Glückwunsch zum Geburtstag.",
     "example_en": "Best wishes on your birthday!"
   },
   {
-    "word": "Grad (Celsius)",
+    "word": "Grad",
     "meaning": "degrees",
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Heute haben wir dreißig Grad.",
     "example_en": "Today it is thirty degrees."
   },
@@ -2568,6 +2633,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-n",
     "example_de": "Haben Sie das auch in Größe 40?",
     "example_en": "Do you also have that in size 40?"
   },
@@ -2587,6 +2653,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "¨-",
     "example_de": "Meine Großmutter heißt Eva.",
     "example_en": "My grandmother is called Eva."
   },
@@ -2596,6 +2663,8 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "¨-",
+    "fem": "die Großmutter, ¨-",
     "example_de": "Mein Großvater ist schon 80.",
     "example_en": "My grandfather is already 80."
   },
@@ -2615,7 +2684,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "-ü, e",
+    "plural": "¨-e",
     "example_de": "Viele Grüße an Ihre Frau.",
     "example_en": "Give my regards to your wife."
   },
@@ -2658,6 +2727,7 @@
     "meaning": "to have",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "hat, hat gehabt",
     "example_de": "Ich habe ein neues Auto.",
     "example_en": "I have a new car."
   },
@@ -2677,6 +2747,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "(Sg.)",
     "example_de": "Möchten Sie Vollpension oder Halbpension?",
     "example_en": "Would you like full or half-board?"
   },
@@ -2686,6 +2757,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-n",
     "example_de": "Wir treffen uns in Halle B",
     "example_en": "We'll meet in Hall B"
   },
@@ -2702,6 +2774,7 @@
     "meaning": "to stop; to hold",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "hält, hat gehalten",
     "example_de": "Dieser Zug hält nicht in Rüdesheim.",
     "example_en": "This train does not stop in Rüdesheim."
   },
@@ -2711,6 +2784,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-n",
     "example_de": "An der nächsten Haltestelle müssen Sie aussteigen.",
     "example_en": "At the next stop you must alight."
   },
@@ -2720,7 +2794,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
-    "plural": "-ä, e",
+    "plural": "¨-e",
     "example_de": "Er gibt mir die Hand.",
     "example_en": "He shakes my hand."
   },
@@ -2740,7 +2814,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
-    "plural": "-ä, er",
+    "plural": "¨-er",
     "example_de": "In welchem Haus wohnst du?",
     "example_en": "Which house do you live in?"
   },
@@ -2760,7 +2834,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
-    "plural": "-en/",
+    "plural": "-en",
     "example_de": "Die Hausfrau/der Hausmann wäscht, kocht und kauft ein.",
     "example_en": "The homemaker does the laundry, cooks and shops."
   },
@@ -2770,6 +2844,8 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "¨-er",
+    "fem": "die Hausfrau, -en",
     "example_de": "Die Hausfrau/der Hausmann wäscht, kocht und kauft ein.",
     "example_en": "The homemaker does the laundry, cooks and shops."
   },
@@ -2779,6 +2855,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "(Sg.)",
     "example_de": "Ich komme aus der Schweiz. Das ist meine Heimat.",
     "example_en": "I come from Switzerland. This is my home."
   },
@@ -2795,6 +2872,7 @@
     "meaning": "to be called",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "heißt, hat geheißen",
     "example_de": "Ich heiße Charlotte Meier.",
     "example_en": "I’m called Charlotte Meier."
   },
@@ -2803,6 +2881,7 @@
     "meaning": "to help",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "hilft, hat geholfen",
     "example_de": "Können Sie mir helfen, bitte?",
     "example_en": "Can you help me, please?"
   },
@@ -2820,6 +2899,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "In der neuen Küche fehlt noch der Herd.",
     "example_en": "The stove is still missing from the new kitchen."
   },
@@ -2830,6 +2910,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-en",
+    "fem": "die Dame, -n",
     "example_de": "Guten Tag, Herr Sommer!",
     "example_en": "Good day, Mr Sommer!"
   },
@@ -2863,6 +2944,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-n",
     "example_de": "Hilfe! Bitte helfen Sie mir!",
     "example_en": "Help! Please help me!"
   },
@@ -2898,6 +2980,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-en",
     "example_de": "Zur dieser Hochzeit kommen mehr als fünfzig Gäste.",
     "example_en": "More than fifty guests are coming to this wedding."
   },
@@ -2943,6 +3026,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Ich habe Hunger! Wann ist das Essen fertig?",
     "example_en": "I'm hungry! When is the food ready?"
   },
@@ -2955,12 +3039,20 @@
     "example_en": "I’m called Veronika."
   },
   {
-    "word": "ihm/ihr",
-    "meaning": "him/her",
+    "word": "ihm",
+    "meaning": "him (dative)",
     "level": "A1",
     "pos": "pron.",
-    "example_de": "Gib ihr/ihm bitte das Buch.",
-    "example_en": "Please give her/him the book."
+    "example_de": "Gib ihm bitte das Buch.",
+    "example_en": "Please give him the book."
+  },
+  {
+    "word": "ihr",
+    "meaning": "her (dative); you (plural)",
+    "level": "A1",
+    "pos": "pron.",
+    "example_de": "Gib ihr bitte das Buch.",
+    "example_en": "Please give her the book."
   },
   {
     "word": "immer",
@@ -3002,6 +3094,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "(Sg.)",
     "example_de": "Das findest du im Internet.",
     "example_en": "You will find that on the internet."
   },
@@ -3024,8 +3117,8 @@
     "example_en": "Put on a jacket. It's cold."
   },
   {
-    "word": "jed-",
-    "meaning": "every",
+    "word": "jeder",
+    "meaning": "every; everyone",
     "level": "A1",
     "pos": "det.",
     "example_de": "Blumen kannst du in jedem Bahnhof kaufen.",
@@ -3056,6 +3149,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-n",
+    "fem": "die Jugendliche, -n",
     "example_de": "Viele Jugendliche kaufen gern ein.",
     "example_en": "Many youths like shopping."
   },
@@ -3074,6 +3168,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-n",
+    "fem": "das Mädchen, -",
     "example_de": "Ich habe zwei Kinder. Einen Jungen und ein Mädchen.",
     "example_en": "I have two children. A boy and a girl."
   },
@@ -3083,6 +3178,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Zum Frühstück trinke ich immer Kaffee.",
     "example_en": "For breakfast I always drink coffee."
   },
@@ -3105,14 +3201,14 @@
     "example_en": "I’ll write my acquaintances a card from vacation."
   },
   {
-    "word": "(Kredit)-Karte",
-    "meaning": "(credit) card",
+    "word": "Kreditkarte",
+    "meaning": "credit card",
     "level": "A1",
     "pos": "n.",
     "article": "die",
     "plural": "-n",
-    "example_de": "Kann ich auch mit Karte (be-) zahlen?",
-    "example_en": "Can I also pay by card?"
+    "example_de": "Kann ich auch mit Kreditkarte bezahlen?",
+    "example_en": "Can I also pay by credit card?"
   },
   {
     "word": "Kartoffel",
@@ -3130,11 +3226,12 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-n",
     "example_de": "Zahlen Sie bitte an der Kasse.",
     "example_en": "Please pay at the till."
   },
   {
-    "word": "(sich etwas) kaufen",
+    "word": "kaufen",
     "meaning": "to buy",
     "level": "A1",
     "pos": "v.",
@@ -3154,6 +3251,7 @@
     "meaning": "to know or be familiar with a person/place",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "kennt, hat gekannt",
     "example_de": "Kennen Sie diese Frau? – Nein, leider nicht.",
     "example_en": "Do you know this woman? - No, unfortunately not."
   },
@@ -3181,6 +3279,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "¨-",
     "example_de": "Die kleine Laura geht schon in den Kindergarten.",
     "example_en": "Little Laura is already going to kindergarten."
   },
@@ -3200,14 +3299,15 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Am Kiosk bekommen Sie Getränke, Zigaretten und Zeitungen.",
     "example_en": "At the kiosk you can get drinks, cigarettes, and newspapers."
   },
   {
     "word": "klar",
-    "meaning": "of course; naturally",
+    "meaning": "clear; sure; of course",
     "level": "A1",
-    "pos": "interj.",
+    "pos": "adj., interj.",
     "example_de": "Kommst du mit? – Klar!",
     "example_en": "Are you coming with me? – Sure!"
   },
@@ -3217,6 +3317,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-n",
     "example_de": "In unserer Klasse sind fünfundzwanzig Schüler.",
     "example_en": "In our class there are twenty five pupils."
   },
@@ -3226,6 +3327,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "(Sg.)",
     "example_de": "Wo finde ich Kleidung? – Jacken im ersten, Jeans im zweiten Stock.",
     "example_en": "Where can I find clothes? – Jackets on the first floor, jeans on the third floor."
   },
@@ -3251,7 +3353,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "–",
+    "plural": "-",
     "example_de": "Ist das Ihr Koffer?",
     "example_en": "Is that your suitcase?"
   },
@@ -3262,6 +3364,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-n",
+    "fem": "die Kollegin, -nen",
     "example_de": "Wie heißt die neue Kollegin?",
     "example_en": "What’s the new colleague called?"
   },
@@ -3270,6 +3373,7 @@
     "meaning": "to come",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "kommt, ist gekommen",
     "example_de": "Woher kommen Sie? – Aus Frankreich.",
     "example_en": "Where are you from? – From France."
   },
@@ -3278,6 +3382,7 @@
     "meaning": "to be able to",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "kann, hat gekonnt",
     "example_de": "Ich kann Deutsch und Russisch.",
     "example_en": "I can speak German and Russian."
   },
@@ -3287,6 +3392,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "Konten",
     "example_de": "Das Geld überweisen wir am ersten März auf Ihr Konto.",
     "example_en": "We will transfer the money to your account on the first of March."
   },
@@ -3296,6 +3402,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "¨-e",
     "example_de": "Mein Kopf tut weh!",
     "example_en": "My head hurts!"
   },
@@ -3329,6 +3436,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-n",
     "example_de": "Der neue Herd kommt in die Küche.",
     "example_en": "The new stove goes in the kitchen."
   },
@@ -3338,6 +3446,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-",
     "example_de": "Ich nehme ein Stück Kuchen.",
     "example_en": "I’ll have a piece of cake."
   },
@@ -3347,6 +3456,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-",
     "example_de": "Hast du einen Kugelschreiber für mich?",
     "example_en": "Do you have a pen I can borrow?"
   },
@@ -3356,6 +3466,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "¨-e",
     "example_de": "Haben wir noch Milch? – Ja, im Kühlschrank.",
     "example_en": "Do we still have milk? – Yes, in the fridge."
   },
@@ -3382,6 +3493,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-n",
+    "fem": "die Kundin, -nen",
     "example_de": "Einen Moment, bitte. Ich habe eine Kundin.",
     "example_en": "One moment, please. I am serving a customer."
   },
@@ -3417,7 +3529,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "-ä",
+    "plural": "¨-",
     "example_de": "Im Buchladen können Sie Bücher kaufen.",
     "example_en": "In the bookshop you can buy books."
   },
@@ -3427,7 +3539,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
-    "plural": "-ä, er",
+    "plural": "¨-er",
     "example_de": "Italien ist ein schönes Land.",
     "example_en": "Italy is a beautiful country."
   },
@@ -3460,6 +3572,7 @@
     "meaning": "to walk; to run",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "läuft, ist gelaufen",
     "example_de": "Ich möchte nicht Auto fahren, ich möchte laufen.",
     "example_en": "I don’t want to go by car, I want to walk."
   },
@@ -3485,6 +3598,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "-",
     "example_de": "Das Leben in diesem Land ist teuer.",
     "example_en": "Life in this country is expensive."
   },
@@ -3520,7 +3634,8 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "–",
+    "plural": "-",
+    "fem": "die Lehrerin, -nen",
     "example_de": "Unsere Deutschlehrerin heißt Frau Müller.",
     "example_en": "Our German teacher is called Ms Müller."
   },
@@ -3561,11 +3676,12 @@
     "meaning": "to read",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "liest, hat gelesen",
     "example_de": "Ich lese ein Buch von García Márquez.",
     "example_en": "I’m reading a book by García Márquez."
   },
   {
-    "word": "letzt-",
+    "word": "letzte",
     "meaning": "last",
     "level": "A1",
     "pos": "adj.",
@@ -3588,6 +3704,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "-er",
     "example_de": "Wo macht man hier das Licht an?",
     "example_en": "Where do you switch on the light here?"
   },
@@ -3638,6 +3755,7 @@
     "meaning": "to lie; to be located",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "liegt, hat gelegen",
     "example_de": "Um neun Uhr liegt Judith noch im Bett.",
     "example_en": "At 9 am Judith is still (lying) in bed."
   },
@@ -3656,8 +3774,8 @@
     "pos": "n.",
     "article": "der",
     "plural": "-s",
-    "example_de": "Dieser Lastkraftwagen ist sehr groß.",
-    "example_en": "That heavy goods vehicle is very large."
+    "example_de": "Dieser Lkw ist sehr groß.",
+    "example_en": "This truck is very large."
   },
   {
     "word": "Lokal",
@@ -3665,6 +3783,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "-e",
     "example_de": "In unserer Straße gibt es ein neues Lokal.",
     "example_en": "There is a new pub on our street."
   },
@@ -3700,7 +3819,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
-    "plural": "–",
+    "plural": "-",
     "example_de": "Familie Kurz bekommt ein Baby. – Junge oder Mädchen?",
     "example_en": "The Kurz family are expecting a baby. – Boy or girl?"
   },
@@ -3718,7 +3837,8 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "-ä, er",
+    "plural": "¨-er",
+    "fem": "die Frau, -en",
     "example_de": "Mein Mann arbeitet bei der Polizei.",
     "example_en": "My husband works for the police."
   },
@@ -3746,6 +3866,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "-e",
     "example_de": "Wir machen Urlaub am Meer.",
     "example_en": "We are holidaying by the sea."
   },
@@ -3753,7 +3874,7 @@
     "word": "mehr",
     "meaning": "more",
     "level": "A1",
-    "pos": "adv.",
+    "pos": "adv., pron.",
     "example_de": "Dieses Auto kostet 1.000 Euro mehr als das andere.",
     "example_en": "This car costs 1000 euros more than the other."
   },
@@ -3766,7 +3887,7 @@
     "example_en": "My father is a doctor."
   },
   {
-    "word": "meist-",
+    "word": "meiste",
     "meaning": "most",
     "level": "A1",
     "pos": "det.",
@@ -3797,6 +3918,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-n",
     "example_de": "Die Miete für diese Wohnung ist 600 Euro.",
     "example_en": "The rent for this apartment is 600 euros."
   },
@@ -3806,6 +3928,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "(Sg.)",
     "example_de": "Die Milch steht im Kühlschrank.",
     "example_en": "The milk is in the fridge."
   },
@@ -3822,6 +3945,7 @@
     "meaning": "to bring along",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "bringt mit, hat mitgebracht",
     "example_de": "Ich gehe einkaufen. Soll ich dir was mitbringen?",
     "example_en": "I am going shopping. Do you want me to bring you something?"
   },
@@ -3830,6 +3954,7 @@
     "meaning": "to come with",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "kommt mit, ist mitgekommen",
     "example_de": "Ich gehe ins Kino. Kommst du mit?",
     "example_en": "I am going to the movie theater. Are you coming with me?"
   },
@@ -3846,6 +3971,7 @@
     "meaning": "to take with",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "nimmt mit, hat mitgenommen",
     "example_de": "Nehmen wir meine Schwester ins Kino mit?",
     "example_en": "Are we taking my sister with us to the movie theater?"
   },
@@ -3855,6 +3981,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "(Sg.)",
     "example_de": "Der Lehrer steht in der Mitte des Klassenzimmers.",
     "example_en": "The teacher stands in the middle of the classroom."
   },
@@ -3873,6 +4000,7 @@
     "meaning": "would like to",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "möchte, hat gewollt",
     "example_de": "Was möchten Sie trinken?",
     "example_en": "What would you like to drink?"
   },
@@ -3881,6 +4009,7 @@
     "meaning": "to like",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "mag, hat gemocht",
     "example_de": "Magst du Kaffee oder Tee?",
     "example_en": "Do you like coffee or tea?"
   },
@@ -3898,6 +4027,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Moment mal bitte!",
     "example_en": "Just a moment, please!"
   },
@@ -3923,6 +4053,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "¨-er",
     "example_de": "Öffnen Sie den Mund.",
     "example_en": "Open your mouth."
   },
@@ -3931,6 +4062,7 @@
     "meaning": "to have to",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "muss, hat gemusst",
     "example_de": "Ich muss jeden Tag von 8 Uhr bis 18 Uhr arbeiten.",
     "example_en": "I have to work from 8 am to 6 pm every day."
   },
@@ -3940,7 +4072,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
-    "plural": "-ü",
+    "plural": "¨-",
     "example_de": "Frau Berghäuser ist die Mutter von Michaela.",
     "example_en": "Ms Berghäuser is the mother of Michaela."
   },
@@ -3953,7 +4085,7 @@
     "example_en": "I’m going home now."
   },
   {
-    "word": "nächst-",
+    "word": "nächste",
     "meaning": "next",
     "level": "A1",
     "pos": "adj.",
@@ -3975,6 +4107,7 @@
     "meaning": "to have (food/drink); to take",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "nimmt, hat genommen",
     "example_de": "Heute gibt es Hähnchen. Das nehme ich.",
     "example_en": "Today we have chicken. I'll take that."
   },
@@ -4056,6 +4189,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "(Sg.)",
     "example_de": "Im Sommer ist das Obst billig.",
     "example_en": "In summer fruit is cheap."
   },
@@ -4105,6 +4239,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "-e",
     "example_de": "Den Salat machen wir ohne Öl.",
     "example_en": "We make the salad without oil."
   },
@@ -4125,6 +4260,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-s",
+    "fem": "die Oma, -s",
     "example_de": "Mein Opa heißt Hans.",
     "example_en": "My grandfather is called Hans."
   },
@@ -4134,6 +4270,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "(Sg.)",
     "example_de": "Das ist in Ordnung.",
     "example_en": "That is in order/acceptable/fine."
   },
@@ -4153,6 +4290,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "-e",
     "example_de": "Hier sind Papier und Bleistift.",
     "example_en": "Here is a pencil and paper."
   },
@@ -4168,23 +4306,14 @@
   },
   {
     "word": "Partner",
-    "meaning": "(male) partner",
+    "meaning": "partner",
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "-/",
-    "example_de": "Sie ist meine Partnerin.",
-    "example_en": "She is my partner."
-  },
-  {
-    "word": "Partnerin",
-    "meaning": "(female) partner",
-    "level": "A1",
-    "pos": "n.",
-    "article": "die",
-    "plural": "-nen",
-    "example_de": "Sie ist meine Partnerin.",
-    "example_en": "She is my partner."
+    "plural": "-",
+    "fem": "die Partnerin, -nen",
+    "example_de": "Er ist mein Partner.",
+    "example_en": "He is my partner."
   },
   {
     "word": "Party",
@@ -4192,6 +4321,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-s",
     "example_de": "Heute Abend machen wir eine Party.",
     "example_en": "This evening we are having a party."
   },
@@ -4201,7 +4331,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "-ä, e",
+    "plural": "¨-e",
     "example_de": "Im Hotel brauchst du deinen Pass.",
     "example_en": "In the hotel you need your passport."
   },
@@ -4221,7 +4351,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "-ä, e",
+    "plural": "¨-e",
     "example_de": "Ich kaufe mir einen Stadtplan.",
     "example_en": "I will buy myself a map of the town."
   },
@@ -4231,7 +4361,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "-ä, e",
+    "plural": "¨-e",
     "example_de": "Tut mir leid, der Platz ist besetzt.",
     "example_en": "I’m sorry, this seat is taken."
   },
@@ -4241,6 +4371,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "(Sg.)",
     "example_de": "Holen Sie die Polizei!",
     "example_en": "Call the police!"
   },
@@ -4260,6 +4391,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "(Sg.)",
     "example_de": "Wo ist die Post, bitte?",
     "example_en": "Where is the post office, please?"
   },
@@ -4269,6 +4401,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-en",
     "example_de": "Wie ist Ihre Postleitzahl?",
     "example_en": "What is your ZIP code?"
   },
@@ -4278,6 +4411,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "Praktika",
     "example_de": "Ich mache ein Praktikum bei Siemens.",
     "example_en": "I am doing an internship at Siemens."
   },
@@ -4287,6 +4421,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "Praxen",
     "example_de": "Die Praxis ist ab acht Uhr geöffnet.",
     "example_en": "The practice is open from 8 am."
   },
@@ -4326,6 +4461,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-en",
     "example_de": "Die Prüfung ist am Montag um 8.00 Uhr.",
     "example_en": "The exam is on Monday at 8:00 a.m."
   },
@@ -4342,6 +4478,7 @@
     "meaning": "to cycle",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "fährt Rad, ist Rad gefahren",
     "example_de": "Das Kind kann schon Rad fahren.",
     "example_en": "The child can already ride a bike."
   },
@@ -4359,7 +4496,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "-ä, e",
+    "plural": "¨-e",
     "example_de": "Der Unterricht ist in Raum 332.",
     "example_en": "The class is in room 332."
   },
@@ -4395,6 +4532,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Bei diesem Regen gehe ich nicht raus.",
     "example_en": "I’m not going out in this rain."
   },
@@ -4404,6 +4542,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Ich esse gern Reis.",
     "example_en": "I like eating rice."
   },
@@ -4412,6 +4551,7 @@
     "meaning": "to travel",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "reist, ist gereist",
     "example_de": "Ich reise gern.",
     "example_en": "I like to travel."
   },
@@ -4421,6 +4561,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-n",
     "example_de": "Wir machen eine Reise nach Österreich.",
     "example_en": "We are going on a trip to Austria."
   },
@@ -4440,6 +4581,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-",
     "example_de": "Ich kaufe mir einen Reiseführer von Berlin.",
     "example_en": "I will buy myself a travel guide for Berlin."
   },
@@ -4457,6 +4599,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-en",
     "example_de": "Die Reparatur ist sehr teuer.",
     "example_en": "The repair is very expensive."
   },
@@ -4493,6 +4636,7 @@
     "meaning": "to smell",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "riecht, hat gerochen",
     "example_de": "Dieser Wein riecht gut.",
     "example_en": "This wine smells good."
   },
@@ -4510,6 +4654,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "¨-e",
     "example_de": "Möchtest du einen Apfelsaft?",
     "example_en": "Would you like an apple juice?"
   },
@@ -4527,6 +4672,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Wie schmeckt dir der Salat?",
     "example_en": "How does the salad taste?"
   },
@@ -4536,6 +4682,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "(Sg.)",
     "example_de": "Herr Ober, kann ich bitte Salz haben?",
     "example_en": "Waiter, can I have some salt please?"
   },
@@ -4545,7 +4692,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "-ä, e",
+    "plural": "¨-e",
     "example_de": "Dieser Satz ist sehr einfach.",
     "example_en": "This sentence is very simple."
   },
@@ -4555,6 +4702,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-en",
     "example_de": "Ich nehme lieber die S-Bahn.",
     "example_en": "I prefer to take the commuter train."
   },
@@ -4564,6 +4712,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-",
     "example_de": "Gehen Sie bitte zum Schalter drei!",
     "example_en": "Please go to counter 3!"
   },
@@ -4572,6 +4721,7 @@
     "meaning": "to shine",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "scheint, hat geschienen",
     "example_de": "Die Sonne scheint.",
     "example_en": "The sun is shining."
   },
@@ -4599,7 +4749,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "–",
+    "plural": "-",
     "example_de": "Ich möchte gern ein Schinkenbrot.",
     "example_en": "I would like a ham roll."
   },
@@ -4608,6 +4758,7 @@
     "meaning": "to sleep",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "schläft, hat geschlafen",
     "example_de": "Ich schlafe meistens acht Stunden.",
     "example_en": "I usually sleep for eight hours."
   },
@@ -4624,6 +4775,7 @@
     "meaning": "to close",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "schließt, hat geschlossen",
     "example_de": "Bitte, schließen Sie die Tür.",
     "example_en": "Please close the door."
   },
@@ -4641,6 +4793,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Ich muss jetzt Schluss machen.",
     "example_en": "I need to finish/wrap up now."
   },
@@ -4650,7 +4803,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "–",
+    "plural": "-",
     "example_de": "Ich gebe Ihnen noch den Zimmerschlüssel.",
     "example_en": "I’ll give you the room key as well."
   },
@@ -4692,7 +4845,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "-ä, e",
+    "plural": "¨-e",
     "example_de": "Die Gläser stehen im Schrank.",
     "example_en": "The glasses are in the cupboard."
   },
@@ -4701,6 +4854,7 @@
     "meaning": "to write",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "schreibt, hat geschrieben",
     "example_de": "Er schreibt jeden Tag fünfzig E-Mails.",
     "example_en": "He writes fifty emails a day."
   },
@@ -4720,6 +4874,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-n",
     "example_de": "Meine Tochter geht schon in die Schule.",
     "example_en": "My daughter is already going to school."
   },
@@ -4729,7 +4884,8 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "–",
+    "plural": "-",
+    "fem": "die Schülerin, -nen",
     "example_de": "In meinem Kurs sind acht Schülerinnen und fünf Schüler.",
     "example_en": "There are eight female and five male students in my course."
   },
@@ -4756,6 +4912,7 @@
     "meaning": "to swim",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "schwimmt, ist geschwommen",
     "example_de": "Ich schwimme jeden Tag einen Kilometer.",
     "example_en": "I swim a kilometer every day."
   },
@@ -4765,6 +4922,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "¨-er",
     "example_de": "Kommst du mit ins Schwimmbad?",
     "example_en": "Are you coming to the swimming pool with us?"
   },
@@ -4774,6 +4932,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-n",
     "example_de": "Komm, wir fahren zum Starnberger See.",
     "example_en": "Come, we’re going to Starnberg lake."
   },
@@ -4782,6 +4941,7 @@
     "meaning": "to see",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "sieht, hat gesehen",
     "example_de": "Ich kann dich nicht sehen.",
     "example_en": "I can’t see you."
   },
@@ -4808,6 +4968,7 @@
     "meaning": "to be",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "ist, ist gewesen",
     "example_de": "Herr Müller ist in seinem Zimmer.",
     "example_en": "Mr. Müller is in his room."
   },
@@ -4816,6 +4977,7 @@
     "meaning": "to be open",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "ist auf, ist auf gewesen",
     "example_de": "Du brauchst den Schlüssel nicht. Die Wohnung ist auf.",
     "example_en": "You don't need the key. The apartment is unlocked."
   },
@@ -4824,6 +4986,7 @@
     "meaning": "to be gone",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "ist weg, ist weg gewesen",
     "example_de": "Herr Meier ist schon weg.",
     "example_en": "Mr Meier is already gone."
   },
@@ -4832,6 +4995,7 @@
     "meaning": "to be closed",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "ist zu, ist zu gewesen",
     "example_de": "Die Tür ist zu.",
     "example_en": "The door is closed."
   },
@@ -4872,6 +5036,7 @@
     "meaning": "to sit",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "sitzt, hat gesessen",
     "example_de": "Wo sitzen Sie?",
     "example_en": "Where are you sitting?"
   },
@@ -4889,6 +5054,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "-s",
     "example_de": "Das Sofa ist neu.",
     "example_en": "The sofa is new."
   },
@@ -4906,7 +5072,8 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "-ö, e",
+    "plural": "¨-e",
+    "fem": "die Tochter, ¨-",
     "example_de": "Das ist Hans, mein Sohn.",
     "example_en": "That is Hans, my son."
   },
@@ -4915,6 +5082,7 @@
     "meaning": "should",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "soll, hat gesollt",
     "example_de": "Soll ich kommen?",
     "example_en": "Should I come?"
   },
@@ -4924,6 +5092,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "(Sg.)",
     "example_de": "Die Sonne scheint.",
     "example_en": "The sun is shining."
   },
@@ -4949,6 +5118,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-n",
     "example_de": "Bringen Sie mir die Speisekarte, bitte.",
     "example_en": "Bring me the menu, please."
   },
@@ -4966,6 +5136,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Ich mache viel Sport.",
     "example_en": "I do a lot of sport."
   },
@@ -4984,6 +5155,7 @@
     "meaning": "to speak",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "spricht, hat gesprochen",
     "example_de": "Kann ich (mit) Herrn Klein sprechen?",
     "example_en": "Can I speak with Mr Klein?"
   },
@@ -4993,7 +5165,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
-    "plural": "-ä, e",
+    "plural": "¨-e",
     "example_de": "Heidelberg ist eine alte Stadt.",
     "example_en": "Heidelberg is an old town."
   },
@@ -5002,6 +5174,7 @@
     "meaning": "to stand; to be written; to be located",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "steht, hat gestanden",
     "example_de": "Ich glaube es nicht, aber es steht in der Zeitung.",
     "example_en": "I don’t believe it, but it says so in the paper."
   },
@@ -5029,6 +5202,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Unsere Wohnung liegt im ersten Stock.",
     "example_en": "Our apartment is on the second floor."
   },
@@ -5048,6 +5222,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-en",
     "example_de": "Wo fährt die Straßenbahn ab?",
     "example_en": "From where does the tram depart?"
   },
@@ -5065,6 +5240,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "Studien",
     "example_de": "Das Studium beginnt im Oktober.",
     "example_en": "The degree course begins in October."
   },
@@ -5075,6 +5251,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-en",
+    "fem": "die Studentin, -nen",
     "example_de": "Ich bin Studentin.",
     "example_en": "I am a student."
   },
@@ -5120,6 +5297,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Ich trinke morgens immer Tee.",
     "example_en": "I always drink tea in the morning."
   },
@@ -5147,6 +5325,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "-e",
     "example_de": "Haben Sie Telefon?",
     "example_en": "Do you have a telephone?"
   },
@@ -5166,6 +5345,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-s",
     "example_de": "Der Test war einfach.",
     "example_en": "The test was simple."
   },
@@ -5193,6 +5373,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "Themen",
     "example_de": "Wir sprechen heute über das Thema „Essen und Trinken“.",
     "example_en": "Today we are talking about the topic “Food and Drink”."
   },
@@ -5222,7 +5403,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
-    "plural": "-ö",
+    "plural": "¨-",
     "example_de": "Das ist meine Tochter Katharina.",
     "example_en": "That is my daughter Katharina."
   },
@@ -5232,7 +5413,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
-    "plural": "-en",
+    "plural": "-n",
     "example_de": "Wo ist die Toilette, bitte?",
     "example_en": "Where is the toilet, please?"
   },
@@ -5259,6 +5440,7 @@
     "meaning": "to meet",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "trifft (sich), hat (sich) getroffen",
     "example_de": "Ich treffe in der Stadt einen Kollegen.",
     "example_en": "I am meeting a colleague in town."
   },
@@ -5277,6 +5459,7 @@
     "meaning": "to drink",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "trinkt, hat getrunken",
     "example_de": "Möchtest du etwas trinken?",
     "example_en": "Would you like something to drink?"
   },
@@ -5293,6 +5476,7 @@
     "meaning": "to do",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "tut, hat getan",
     "example_de": "Ich habe noch etwas zu tun.",
     "example_en": "I still have something to do."
   },
@@ -5317,6 +5501,7 @@
     "meaning": "to transfer",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "überweist, hat überwiesen",
     "example_de": "Sie können das Geld auch überweisen.",
     "example_en": "You can also transfer the money."
   },
@@ -5326,6 +5511,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-en",
     "example_de": "Es ist vier Uhr.",
     "example_en": "It is four o’clock."
   },
@@ -5342,6 +5528,7 @@
     "meaning": "to move (residence)",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "zieht um, ist umgezogen",
     "example_de": "Nächsten Monat ziehen wir um.",
     "example_en": "Next month we are moving."
   },
@@ -5354,7 +5541,7 @@
     "example_en": "Peter and Helmut are my sons."
   },
   {
-    "word": "unser-",
+    "word": "unser",
     "meaning": "our",
     "level": "A1",
     "pos": "det.",
@@ -5383,6 +5570,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Wir haben Unterricht von 8.00 bis 12.00 Uhr.",
     "example_en": "We have classes from 8 a.m. to 12 p.m."
   },
@@ -5391,6 +5579,7 @@
     "meaning": "to sign",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "unterschreibt, hat unterschrieben",
     "example_de": "Wo muss ich unterschreiben?",
     "example_en": "Where do I need to sign?"
   },
@@ -5400,6 +5589,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-en",
     "example_de": "Hier fehlt noch Ihre Unterschrift.",
     "example_en": "Your signature is missing here."
   },
@@ -5409,6 +5599,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Ich nehme im September Urlaub.",
     "example_en": "I’m taking vacation in September."
   },
@@ -5418,7 +5609,8 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "-ä",
+    "plural": "¨-",
+    "fem": "die Mutter, ¨-",
     "example_de": "Mein Vater ist Arbeiter.",
     "example_en": "My father is a worker."
   },
@@ -5444,6 +5636,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Es gibt einen neuen Sportverein in der Stadt.",
     "example_en": "There is a new sports club in the town."
   },
@@ -5469,7 +5662,8 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "–",
+    "plural": "-",
+    "fem": "die Verkäuferin, -nen",
     "example_de": "Meine Mutter ist Verkäuferin im Kaufhaus.",
     "example_en": "My mother is a saleswoman in a department store."
   },
@@ -5487,6 +5681,8 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-",
+    "fem": "die Vermieterin, -nen",
     "example_de": "Unser Vermieter heißt Huber. Er wohnt auch hier.",
     "example_en": "Our landlord is called Huber. He lives here too."
   },
@@ -5495,6 +5691,7 @@
     "meaning": "to understand",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "versteht, hat verstanden",
     "example_de": "Können Sie mich verstehen?",
     "example_en": "Can you understand me?"
   },
@@ -5505,6 +5702,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-n",
+    "fem": "die Verwandte, -n",
     "example_de": "Peter besucht seine Verwandten in Polen.",
     "example_en": "Peter visits his relatives in Poland."
   },
@@ -5556,6 +5754,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "(Sg.)",
     "example_de": "Vorsicht! Da kommt ein Auto.",
     "example_en": "Caution! There's a car coming."
   },
@@ -5573,6 +5772,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-en",
     "example_de": "Wie ist die Vorwahl von München?",
     "example_en": "What is the area code for Munich?"
   },
@@ -5581,6 +5781,7 @@
     "meaning": "to hike",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "wandert, ist gewandert",
     "example_de": "Wir wandern um den Chiemsee.",
     "example_en": "We are hiking around the Chiem lake."
   },
@@ -5629,6 +5830,7 @@
     "meaning": "to wash",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "wäscht (sich), hat (sich) gewaschen",
     "example_de": "Wo kann ich mir die Hände waschen?",
     "example_en": "Where can I wash my hands?"
   },
@@ -5638,6 +5840,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "(Sg.)",
     "example_de": "Ein Glas Wasser, bitte.",
     "example_en": "A glass of water, please."
   },
@@ -5664,6 +5867,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Nein danke, ich möchte keinen Wein.",
     "example_en": "No thank you, I don’t want any wine."
   },
@@ -5684,8 +5888,8 @@
     "example_en": "The bus doesn’t go any further."
   },
   {
-    "word": "welch-",
-    "meaning": "which",
+    "word": "welcher",
+    "meaning": "which; which one",
     "level": "A1",
     "pos": "det.",
     "example_de": "Welches Buch möchtest du?",
@@ -5697,6 +5901,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-en",
     "example_de": "Es gibt viele Probleme auf der Welt.",
     "example_en": "There are many problems in the world."
   },
@@ -5721,6 +5926,7 @@
     "meaning": "to become",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "wird, ist geworden",
     "example_de": "Mein Sohn will Arzt werden.",
     "example_en": "My son wants to become a doctor."
   },
@@ -5730,6 +5936,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "(Sg.)",
     "example_de": "Wir hatten schlechtes Wetter.",
     "example_en": "We had bad weather."
   },
@@ -5762,7 +5969,6 @@
     "meaning": "goodbye (on the phone)",
     "level": "A1",
     "pos": "phrase",
-    "article": "das",
     "example_de": "Wir müssen jetzt Schluss machen. Also auf Wiederhören!",
     "example_en": "We have to stop now. So goodbye!"
   },
@@ -5771,7 +5977,6 @@
     "meaning": "goodbye",
     "level": "A1",
     "pos": "phrase",
-    "article": "das",
     "example_de": "Auf Wiedersehen!",
     "example_en": "Goodbye!"
   },
@@ -5797,6 +6002,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Der Wind kommt aus Osten.",
     "example_en": "The wind is coming from the east."
   },
@@ -5813,6 +6019,7 @@
     "meaning": "to know a fact",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "weiß, hat gewusst",
     "example_de": "Weißt du, wie er heißt?",
     "example_en": "Do you know what he is called?"
   },
@@ -5863,6 +6070,7 @@
     "meaning": "to want",
     "level": "A1",
     "pos": "v.",
+    "verb_forms": "will, hat gewollt",
     "example_de": "Wollen Sie einen Kaffee trinken?",
     "example_en": "Do you want to get a coffee?"
   },
@@ -5872,7 +6080,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
-    "plural": "-ö, er/-e",
+    "plural": "¨-er",
     "example_de": "Ich kenne das Wort nicht.",
     "example_en": "I don’t know that word."
   },
@@ -5898,6 +6106,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-en",
     "example_de": "Ich habe heute keine Zeit.",
     "example_en": "I have no time today"
   },
@@ -5935,7 +6144,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
-    "plural": "–",
+    "plural": "-",
     "example_de": "Das Zimmer ist groß.",
     "example_en": "The room is large."
   },
@@ -5945,6 +6154,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Wir müssen noch durch den Zoll.",
     "example_en": "We still need to go through customs."
   },
@@ -5970,7 +6180,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "plural": "-ü, e",
+    "plural": "¨-e",
     "example_de": "Ich fahre gern mit dem Zug.",
     "example_en": "I like to travel by train."
   },
@@ -5999,262 +6209,6 @@
     "example_en": "Heidelberg is located between Frankfurt and Stuttgart."
   },
   {
-    "word": "eins",
-    "meaning": "one",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist eins.",
-    "example_en": "The answer is one."
-  },
-  {
-    "word": "zwei",
-    "meaning": "two",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist zwei.",
-    "example_en": "The answer is two."
-  },
-  {
-    "word": "drei",
-    "meaning": "three",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist drei.",
-    "example_en": "The answer is three."
-  },
-  {
-    "word": "vier",
-    "meaning": "four",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist vier.",
-    "example_en": "The answer is four."
-  },
-  {
-    "word": "fünf",
-    "meaning": "five",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist fünf.",
-    "example_en": "The answer is five."
-  },
-  {
-    "word": "sechs",
-    "meaning": "six",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist sechs.",
-    "example_en": "The answer is six."
-  },
-  {
-    "word": "sieben",
-    "meaning": "seven",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist sieben.",
-    "example_en": "The answer is seven."
-  },
-  {
-    "word": "acht",
-    "meaning": "eight",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist acht.",
-    "example_en": "The answer is eight."
-  },
-  {
-    "word": "neun",
-    "meaning": "nine",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist neun.",
-    "example_en": "The answer is nine."
-  },
-  {
-    "word": "zehn",
-    "meaning": "ten",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist zehn.",
-    "example_en": "The answer is ten."
-  },
-  {
-    "word": "elf",
-    "meaning": "eleven",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist elf.",
-    "example_en": "The answer is eleven."
-  },
-  {
-    "word": "zwölf",
-    "meaning": "twelve",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist zwölf.",
-    "example_en": "The answer is twelve."
-  },
-  {
-    "word": "dreizehn",
-    "meaning": "thirteen",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist dreizehn.",
-    "example_en": "The answer is thirteen."
-  },
-  {
-    "word": "vierzehn",
-    "meaning": "fourteen",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist vierzehn.",
-    "example_en": "The answer is fourteen."
-  },
-  {
-    "word": "fünfzehn",
-    "meaning": "fifteen",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist fünfzehn.",
-    "example_en": "The answer is fifteen."
-  },
-  {
-    "word": "sechzehn",
-    "meaning": "sixteen",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist sechzehn.",
-    "example_en": "The answer is sixteen."
-  },
-  {
-    "word": "siebzehn",
-    "meaning": "seventeen",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist siebzehn.",
-    "example_en": "The answer is seventeen."
-  },
-  {
-    "word": "achtzehn",
-    "meaning": "eighteen",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist achtzehn.",
-    "example_en": "The answer is eighteen."
-  },
-  {
-    "word": "neunzehn",
-    "meaning": "nineteen",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist neunzehn.",
-    "example_en": "The answer is nineteen."
-  },
-  {
-    "word": "zwanzig",
-    "meaning": "twenty",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist zwanzig.",
-    "example_en": "The answer is twenty."
-  },
-  {
-    "word": "einundzwanzig",
-    "meaning": "twenty-one",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist einundzwanzig.",
-    "example_en": "The answer is twenty-one."
-  },
-  {
-    "word": "dreißig",
-    "meaning": "thirty",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist dreißig.",
-    "example_en": "The answer is thirty."
-  },
-  {
-    "word": "vierzig",
-    "meaning": "forty",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist vierzig.",
-    "example_en": "The answer is forty."
-  },
-  {
-    "word": "fünfzig",
-    "meaning": "fifty",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist fünfzig.",
-    "example_en": "The answer is fifty."
-  },
-  {
-    "word": "sechzig",
-    "meaning": "sixty",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist sechzig.",
-    "example_en": "The answer is sixty."
-  },
-  {
-    "word": "siebzig",
-    "meaning": "seventy",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist siebzig.",
-    "example_en": "The answer is seventy."
-  },
-  {
-    "word": "achtzig",
-    "meaning": "eighty",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist achtzig.",
-    "example_en": "The answer is eighty."
-  },
-  {
-    "word": "neunzig",
-    "meaning": "ninety",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Antwort ist neunzig.",
-    "example_en": "The answer is ninety."
-  },
-  {
-    "word": "(ein)hundert",
-    "meaning": "(one) hundred",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Form „(ein)hundert“ bezeichnet die Zahl 100.",
-    "example_en": "The form “(ein)hundert” denotes the number 100."
-  },
-  {
-    "word": "hunderteins",
-    "meaning": "one hundred and one",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Zahl ist hunderteins.",
-    "example_en": "The number is one hundred and one."
-  },
-  {
-    "word": "zweihundert",
-    "meaning": "two hundred",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Das kostet zweihundert Euro.",
-    "example_en": "That costs two hundred euros."
-  },
-  {
-    "word": "(ein)tausend",
-    "meaning": "(one) thousand",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Die Form „(ein)tausend“ bezeichnet die Zahl 1000.",
-    "example_en": "The form “(ein)tausend” denotes the number 1000."
-  },
-  {
     "word": "Million",
     "meaning": "one million",
     "level": "A1",
@@ -6275,7 +6229,7 @@
     "example_en": "One billion is one thousand million."
   },
   {
-    "word": "erst-",
+    "word": "erste",
     "meaning": "first",
     "level": "A1",
     "pos": "adj.",
@@ -6286,7 +6240,7 @@
     "word": "zweite",
     "meaning": "second",
     "level": "A1",
-    "pos": "",
+    "pos": "adj.",
     "example_de": "Die zweite Antwort ist richtig.",
     "example_en": "The second answer is correct."
   },
@@ -6294,7 +6248,7 @@
     "word": "dritte",
     "meaning": "third",
     "level": "A1",
-    "pos": "",
+    "pos": "adj.",
     "example_de": "Die dritte Antwort ist richtig.",
     "example_en": "The third answer is correct."
   },
@@ -6302,15 +6256,15 @@
     "word": "vierte",
     "meaning": "fourth",
     "level": "A1",
-    "pos": "",
+    "pos": "adj.",
     "example_de": "Heute ist der vierte Mai.",
     "example_en": "Today is May fourth."
   },
   {
     "word": "vierundzwanzig Uhr",
-    "meaning": "time: 24:00",
+    "meaning": "24:00; midnight",
     "level": "A1",
-    "pos": "",
+    "pos": "phrase",
     "example_de": "Der Zug kommt um vierundzwanzig Uhr an.",
     "example_en": "The train arrives at midnight."
   },
@@ -6360,7 +6314,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
-    "plural": "-e",
+    "plural": "-n",
     "example_de": "Ich arbeite fünf Tage pro Woche.",
     "example_en": "I work five days a week."
   },
@@ -6378,15 +6332,15 @@
     "word": "ein Uhr",
     "meaning": "one o'clock",
     "level": "A1",
-    "pos": "",
+    "pos": "phrase",
     "example_de": "Wir treffen uns um ein Uhr.",
     "example_en": "We are meeting at one o'clock."
   },
   {
-    "word": "fünf Minuten vor/nach eins (ein Uhr)",
-    "meaning": "five to/past one (one o’clock)",
+    "word": "fünf Minuten nach eins",
+    "meaning": "five past one",
     "level": "A1",
-    "pos": "",
+    "pos": "phrase",
     "example_de": "Es ist fünf Minuten nach eins.",
     "example_en": "It is five minutes past one."
   },
@@ -6394,41 +6348,27 @@
     "word": "halb drei",
     "meaning": "half past two",
     "level": "A1",
-    "pos": "",
+    "pos": "phrase",
     "example_de": "Der Film beginnt um halb drei.",
     "example_en": "The movie starts at half past two."
   },
   {
-    "word": "ein halb; halb",
-    "meaning": "one half; half",
+    "word": "halb",
+    "meaning": "half",
     "level": "A1",
-    "pos": "",
-    "example_de": "„Ein halb; halb“ bezeichnet die Hälfte.",
-    "example_en": "“Ein halb; halb” denotes one half."
+    "pos": "adj.",
+    "example_de": "Wir treffen uns in einer halben Stunde.",
+    "example_en": "We are meeting in half an hour."
   },
   {
-    "word": "ein Viertel; Viertel",
-    "meaning": "one quarter; quarter",
+    "word": "Viertel",
+    "meaning": "quarter",
     "level": "A1",
-    "pos": "",
-    "example_de": "Ich warte noch ein Viertel Stunde.",
+    "pos": "n.",
+    "article": "das",
+    "plural": "-",
+    "example_de": "Ich warte noch eine Viertelstunde.",
     "example_en": "I will wait another quarter of an hour."
-  },
-  {
-    "word": "neunzehnhundertneunundneunzig",
-    "meaning": "nineteen ninety-nine",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Er wurde neunzehnhundertneunundneunzig geboren.",
-    "example_en": "He was born in nineteen ninety-nine."
-  },
-  {
-    "word": "zweitausendvierzehn",
-    "meaning": "two thousand and fourteen",
-    "level": "A1",
-    "pos": "",
-    "example_de": "Sie wurde zweitausendvierzehn geboren.",
-    "example_en": "She was born in two thousand fourteen."
   },
   {
     "word": "Wochentag",
@@ -6446,6 +6386,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Am Sonntag habe ich frei.",
     "example_en": "I have Sunday off."
   },
@@ -6455,6 +6396,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Am Montag habe ich frei.",
     "example_en": "I have Monday off."
   },
@@ -6464,6 +6406,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Am Dienstag habe ich frei.",
     "example_en": "I have Tuesday off."
   },
@@ -6473,6 +6416,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Am Mittwoch habe ich frei.",
     "example_en": "I have Wednesday off."
   },
@@ -6482,6 +6426,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Am Donnerstag habe ich frei.",
     "example_en": "I have Thursday off."
   },
@@ -6491,17 +6436,19 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Am Freitag habe ich frei.",
     "example_en": "I have Friday off."
   },
   {
-    "word": "Samstag/Sonnabend",
+    "word": "Samstag",
     "meaning": "Saturday",
     "level": "A1",
     "pos": "n.",
     "article": "der",
-    "example_de": "„Samstag/Sonnabend“ bezeichnet denselben Wochentag.",
-    "example_en": "“Samstag/Sonnabend” denotes the same day of the week."
+    "plural": "-e",
+    "example_de": "Am Samstag habe ich frei.",
+    "example_en": "I have Saturday off."
   },
   {
     "word": "Wochenende",
@@ -6509,6 +6456,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
+    "plural": "-n",
     "example_de": "Am Wochenende besuche ich meine Eltern.",
     "example_en": "I visit my parents on the weekend."
   },
@@ -6516,7 +6464,7 @@
     "word": "am Wochenende",
     "meaning": "on the weekend",
     "level": "A1",
-    "pos": "",
+    "pos": "phrase",
     "example_de": "Am Wochenende habe ich frei.",
     "example_en": "I have the weekend off."
   },
@@ -6526,6 +6474,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-",
     "example_de": "Am Morgen trinke ich Kaffee.",
     "example_en": "I drink coffee in the morning."
   },
@@ -6545,6 +6494,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Wir essen um zwölf Uhr zu Mittag.",
     "example_en": "We have lunch at twelve."
   },
@@ -6584,6 +6534,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Mein Geburtstag ist im Januar.",
     "example_en": "My birthday is in January."
   },
@@ -6593,6 +6544,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Mein Geburtstag ist im Februar.",
     "example_en": "My birthday is in February."
   },
@@ -6602,6 +6554,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Mein Geburtstag ist im März.",
     "example_en": "My birthday is in March."
   },
@@ -6611,6 +6564,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Mein Geburtstag ist im April.",
     "example_en": "My birthday is in April."
   },
@@ -6620,6 +6574,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Mein Geburtstag ist im Mai.",
     "example_en": "My birthday is in May."
   },
@@ -6629,6 +6584,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Mein Geburtstag ist im Juni.",
     "example_en": "My birthday is in June."
   },
@@ -6638,6 +6594,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Mein Geburtstag ist im Juli.",
     "example_en": "My birthday is in July."
   },
@@ -6647,6 +6604,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Mein Geburtstag ist im August.",
     "example_en": "My birthday is in August."
   },
@@ -6656,6 +6614,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Mein Geburtstag ist im September.",
     "example_en": "My birthday is in September."
   },
@@ -6665,6 +6624,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Mein Geburtstag ist im Oktober.",
     "example_en": "My birthday is in October."
   },
@@ -6674,6 +6634,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Mein Geburtstag ist im November.",
     "example_en": "My birthday is in November."
   },
@@ -6683,15 +6644,17 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Mein Geburtstag ist im Dezember.",
     "example_en": "My birthday is in December."
   },
   {
-    "word": "Frühling/das Frühjahr",
+    "word": "Frühling",
     "meaning": "spring",
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Im Frühling sind wir oft draußen.",
     "example_en": "We are often outdoors in spring."
   },
@@ -6701,6 +6664,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-",
     "example_de": "Im Sommer sind wir oft draußen.",
     "example_en": "We are often outdoors in summer."
   },
@@ -6710,6 +6674,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Im Herbst sind wir oft draußen.",
     "example_en": "We are often outdoors in fall."
   },
@@ -6719,6 +6684,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-",
     "example_de": "Im Winter sind wir oft draußen.",
     "example_en": "We are often outdoors in winter."
   },
@@ -6743,14 +6709,6 @@
     "example_en": "The book is twenty centimeters wide."
   },
   {
-    "word": "ein Meter fünfzehn",
-    "meaning": "one meter fifteen",
-    "level": "A1",
-    "pos": "phrase",
-    "example_de": "Das Kind ist ein Meter fünfzehn groß.",
-    "example_en": "The child is one meter fifteen tall."
-  },
-  {
     "word": "Kilometer",
     "meaning": "kilometer",
     "level": "A1",
@@ -6771,16 +6729,16 @@
     "example_en": "The room is twenty square meters."
   },
   {
-    "word": "ein Grad unter Null/minus ein Grad",
-    "meaning": "one degree below zero/minus one degree",
+    "word": "minus ein Grad",
+    "meaning": "minus one degree; one degree below zero",
     "level": "A1",
     "pos": "phrase",
     "example_de": "Heute sind es minus ein Grad.",
     "example_en": "It is minus one degree today."
   },
   {
-    "word": "vier Grad über Null/plus vier Grad",
-    "meaning": "four degrees above zero/plus four degrees",
+    "word": "plus vier Grad",
+    "meaning": "plus four degrees; four degrees above zero",
     "level": "A1",
     "pos": "phrase",
     "example_de": "Heute sind es plus vier Grad.",
@@ -6801,7 +6759,7 @@
     "meaning": "liter",
     "level": "A1",
     "pos": "n.",
-    "article": "der/das",
+    "article": "der",
     "plural": "-",
     "example_de": "Ich kaufe zwei Liter Milch.",
     "example_en": "I'm buying two liters of milk."
@@ -6832,7 +6790,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "das",
-    "plural": "-/-e",
+    "plural": "-",
     "example_de": "Das Paket wiegt drei Kilogramm.",
     "example_en": "The package weighs three kilograms."
   },
@@ -6840,7 +6798,7 @@
     "word": "schwarz",
     "meaning": "black",
     "level": "A1",
-    "pos": "",
+    "pos": "adj.",
     "example_de": "Meine Lieblingsfarbe ist Schwarz.",
     "example_en": "My favorite color is black."
   },
@@ -6848,7 +6806,7 @@
     "word": "grau",
     "meaning": "gray",
     "level": "A1",
-    "pos": "",
+    "pos": "adj.",
     "example_de": "Meine Lieblingsfarbe ist Grau.",
     "example_en": "My favorite color is gray."
   },
@@ -6856,7 +6814,7 @@
     "word": "blau",
     "meaning": "blue",
     "level": "A1",
-    "pos": "",
+    "pos": "adj.",
     "example_de": "Meine Lieblingsfarbe ist Blau.",
     "example_en": "My favorite color is blue."
   },
@@ -6864,7 +6822,7 @@
     "word": "grün",
     "meaning": "green",
     "level": "A1",
-    "pos": "",
+    "pos": "adj.",
     "example_de": "Meine Lieblingsfarbe ist Grün.",
     "example_en": "My favorite color is green."
   },
@@ -6872,7 +6830,7 @@
     "word": "weiß",
     "meaning": "white",
     "level": "A1",
-    "pos": "",
+    "pos": "adj.",
     "example_de": "Meine Lieblingsfarbe ist Weiß.",
     "example_en": "My favorite color is white."
   },
@@ -6880,7 +6838,7 @@
     "word": "rot",
     "meaning": "red",
     "level": "A1",
-    "pos": "",
+    "pos": "adj.",
     "example_de": "Meine Lieblingsfarbe ist Rot.",
     "example_en": "My favorite color is red."
   },
@@ -6888,7 +6846,7 @@
     "word": "gelb",
     "meaning": "yellow",
     "level": "A1",
-    "pos": "",
+    "pos": "adj.",
     "example_de": "Meine Lieblingsfarbe ist Gelb.",
     "example_en": "My favorite color is yellow."
   },
@@ -6896,7 +6854,7 @@
     "word": "braun",
     "meaning": "brown",
     "level": "A1",
-    "pos": "",
+    "pos": "adj.",
     "example_de": "Meine Lieblingsfarbe ist Braun.",
     "example_en": "My favorite color is brown."
   },
@@ -6906,6 +6864,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Wir fahren in den Norden.",
     "example_en": "We are traveling north."
   },
@@ -6915,6 +6874,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Wir fahren in den Süden.",
     "example_en": "We are traveling south."
   },
@@ -6924,6 +6884,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Wir fahren in den Westen.",
     "example_en": "We are traveling west."
   },
@@ -6933,6 +6894,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Wir fahren in den Osten.",
     "example_en": "We are traveling east."
   },
@@ -6952,6 +6914,8 @@
     "level": "A1",
     "pos": "n.",
     "article": "der",
+    "plural": "-",
+    "fem": "die Absenderin, -nen",
     "example_de": "Da ist ein Brief für dich ohne Absender.",
     "example_en": "There is a letter for you with no return address."
   },
@@ -6977,6 +6941,7 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "-n",
     "example_de": "Schreiben Sie auch eine Anrede und einen Gruß.",
     "example_en": "Also write a salutation and a greeting."
   },
@@ -6989,28 +6954,12 @@
     "example_en": "We need bread, milk, cheese, etc."
   },
   {
-    "word": "Viertel vor/nach zwei",
-    "meaning": "quarter to/past two",
+    "word": "Viertel nach zwei",
+    "meaning": "quarter past two",
     "level": "A1",
     "pos": "phrase",
-    "example_de": "„Viertel vor/nach zwei“ ist eine umgangssprachliche Zeitangabe.",
-    "example_en": "“Viertel vor/nach zwei” is a colloquial way of telling time."
-  },
-  {
-    "word": "Deutschland",
-    "meaning": "Germany",
-    "level": "A1",
-    "pos": "n.",
-    "example_de": "Sie kommt aus Deutschland.",
-    "example_en": "She is from Germany."
-  },
-  {
-    "word": "Europa",
-    "meaning": "Europe",
-    "level": "A1",
-    "pos": "n.",
-    "example_de": "Deutschland liegt in Europa.",
-    "example_en": "Germany is in Europe."
+    "example_de": "Es ist schon Viertel nach zwei.",
+    "example_en": "It is already quarter past two."
   },
   {
     "word": "Türkei",
@@ -7018,24 +6967,9 @@
     "level": "A1",
     "pos": "n.",
     "article": "die",
+    "plural": "(Sg.)",
     "example_de": "Sie kommt aus der Türkei.",
     "example_en": "She is from Turkey."
-  },
-  {
-    "word": "Finnland",
-    "meaning": "Finland",
-    "level": "A1",
-    "pos": "n.",
-    "example_de": "Sie kommt aus Finnland.",
-    "example_en": "She is from Finland."
-  },
-  {
-    "word": "Mexiko",
-    "meaning": "Mexico",
-    "level": "A1",
-    "pos": "n.",
-    "example_de": "Sie kommt aus Mexiko.",
-    "example_en": "She is from Mexico."
   },
   {
     "word": "anders",
@@ -7050,7 +6984,6 @@
     "meaning": "to change",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "ändert, hat geändert",
     "example_de": "Das Wetter hat sich geändert.",
     "example_en": "The weather has changed."
   },
@@ -7171,7 +7104,6 @@
     "meaning": "to be annoyed; to get angry",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "ärgert, hat geärgert",
     "example_de": "Warum ärgerst du dich? - Ich ärgere mich, weil das Wetter schlecht ist.",
     "example_en": "Why are you angry? - I'm annoyed because the weather is bad."
   },
@@ -7216,7 +7148,6 @@
     "meaning": "to unpack",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "packt aus, hat ausgepackt",
     "example_de": "Packst du bitte den Koffer aus?",
     "example_en": "Could you please unpack the suitcase?"
   },
@@ -7225,7 +7156,6 @@
     "meaning": "to rest",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "ruht aus, hat ausgeruht",
     "example_de": "Ruh dich erst mal aus! Du bist sicher müde.",
     "example_en": "Get some rest first! You're probably tired."
   },
@@ -7242,7 +7172,6 @@
     "meaning": "to open",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "macht auf, hat aufgemacht",
     "example_de": "Kannst du bitte die Tür aufmachen?",
     "example_en": "Can you please open the door?"
   },
@@ -7275,9 +7204,8 @@
     "meaning": "to pay attention; to look after; to watch out",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "passt auf, hat aufgepasst",
     "example_de": "Pass auf, der Teller fällt gleich auf den Boden!",
-    "example_en": "Watch, the plate falls to the ground!"
+    "example_en": "Watch out, the plate is about to fall on the floor!"
   },
   {
     "word": "aussprechen",
@@ -7293,7 +7221,6 @@
     "meaning": "to clean up",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "räumt auf, hat aufgeräumt",
     "example_de": "Die Kinder müssen ihr Zimmer aufräumen.",
     "example_en": "The children have to clean their room."
   },
@@ -7331,6 +7258,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-",
+    "fem": "die Babysitterin, -nen",
     "example_de": "Meine Tochter arbeitet als Babysitter bei einer Familie mit vier Kindern.",
     "example_en": "My daughter works as a babysitter in a family with four children."
   },
@@ -7339,7 +7267,6 @@
     "meaning": "to finish; to end",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "beendet, hat beendet",
     "example_de": "Du musst deine Ausbildung auf jeden Fall beenden.",
     "example_en": "You must definitely finish your education."
   },
@@ -7348,7 +7275,6 @@
     "meaning": "to justify",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "begründet, hat begründet",
     "example_de": "Bitte begründen Sie Ihre Meinung.",
     "example_en": "Please justify your opinion."
   },
@@ -7357,7 +7283,7 @@
     "meaning": "to bake",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "bäckt, backt, hat gebacken",
+    "verb_forms": "bäckt/backt, hat gebacken",
     "example_de": "Wenn du kommst, backe ich einen Kuchen.",
     "example_en": "When you come, I bake a cake."
   },
@@ -7431,7 +7357,6 @@
     "meaning": "to make things; to do crafts",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "bastelt, hat gebastelt",
     "example_de": "Die Kinder haben etwas gebastelt.",
     "example_en": "The children made something."
   },
@@ -7440,7 +7365,6 @@
     "meaning": "to build",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "baut, hat gebaut",
     "example_de": "Unsere Nachbarn bauen ein neues Haus.",
     "example_en": "Our neighbors build a new house."
   },
@@ -7449,7 +7373,6 @@
     "meaning": "to report",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "berichtet, hat berichtet",
     "example_de": "Alle Zeitungen berichten von dem Unfall.",
     "example_en": "All the newspapers report on the accident."
   },
@@ -7495,7 +7418,6 @@
     "meaning": "to answer",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "beantwortet, hat beantwortet",
     "example_de": "Können Sie meine Frage bitte beantworten?",
     "example_en": "Can you answer my question, please?"
   },
@@ -7504,7 +7426,6 @@
     "meaning": "to thank someone for something",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "bedankt, hat bedankt",
     "example_de": "Ich möchte mich noch einmal sehr herzlich für Ihre Hilfe bedanken.",
     "example_en": "I would like to thank you again very much for your help."
   },
@@ -7513,7 +7434,6 @@
     "meaning": "to complain",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "beschwert, hat beschwert",
     "example_de": "Hier ist es zu laut. Wo können wir uns beschweren?",
     "example_en": "It's too loud here. Where can we complain?"
   },
@@ -7522,7 +7442,6 @@
     "meaning": "to hurry up",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "beeilt, hat beeilt",
     "example_de": "Kannst du dich bitte beeilen? Der Bus fährt gleich ab!",
     "example_en": "Can you please hurry? The bus leaves immediately!"
   },
@@ -7539,7 +7458,6 @@
     "meaning": "to confirm",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "bestätigt, hat bestätigt",
     "example_de": "Ich kann bestätigen, dass er hier war.",
     "example_en": "I can confirm that he was here."
   },
@@ -7622,7 +7540,7 @@
     "meaning": "to apply for something",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "bewirbt, hat beworben",
+    "verb_forms": "bewirbt sich, hat sich beworben",
     "example_de": "Ich möchte mich um diese Stelle bewerben.",
     "example_en": "I would like to apply for this position."
   },
@@ -7679,7 +7597,6 @@
     "meaning": "to book",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "bucht, hat gebucht",
     "example_de": "Morgen buche ich unsere Urlaubsreise.",
     "example_en": "Tomorrow I book our vacation trip."
   },
@@ -7726,7 +7643,6 @@
     "meaning": "to chat",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "chattet, hat gechattet",
     "example_de": "Luis chattet gern mit seinen Freunden im Internet.",
     "example_en": "Luis likes to chat with his friends on the Internet."
   },
@@ -7738,16 +7654,6 @@
     "verb_forms": "denkt, hat gedacht",
     "example_de": "Ich denke, du hast recht.",
     "example_en": "I think you are right."
-  },
-  {
-    "word": "Chefin",
-    "meaning": "female boss",
-    "level": "A2",
-    "pos": "n.",
-    "article": "die",
-    "plural": "-nen",
-    "example_de": "Wir haben eine neue Chefin.",
-    "example_en": "We have a new boss."
   },
   {
     "word": "Club",
@@ -7764,7 +7670,7 @@
     "meaning": "comic",
     "level": "A2",
     "pos": "n.",
-    "article": "das",
+    "article": "der",
     "plural": "-s",
     "example_de": "Mein Sohn liest immer nur Comics.",
     "example_en": "My son always reads comics."
@@ -7791,7 +7697,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "die",
-    "plural": "-s/-n",
+    "plural": "-s",
     "example_de": "Ich suche eine Creme für die Hände.",
     "example_en": "I'm looking for a cream for the hands."
   },
@@ -7826,7 +7732,6 @@
     "meaning": "to discuss",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "diskutiert, hat diskutiert",
     "example_de": "Ich möchte das mit meinen Kollegen diskutieren.",
     "example_en": "I would like to discuss this with my colleagues."
   },
@@ -7851,7 +7756,7 @@
     "meaning": "to be against",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "ist dagegen, war dagegen, ist dagegen gewesen",
+    "verb_forms": "ist dagegen, ist dagegen gewesen",
     "example_de": "Ich bin dafür/dagegen.",
     "example_en": "I'm for/against."
   },
@@ -7911,7 +7816,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "das",
-    "plural": "-en",
+    "plural": "Einkaufszentren",
     "example_de": "Kommst du morgen mit ins Einkaufszentrum?",
     "example_en": "Are you coming to the shopping center tomorrow?"
   },
@@ -7936,8 +7841,7 @@
     "meaning": "to wrap; to pack",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "packt ein, hat eingepackt",
-    "example_de": "Pack bitte die Handtücher ein !",
+    "example_de": "Pack bitte die Handtücher ein!",
     "example_en": "Please pack the towels!"
   },
   {
@@ -7953,7 +7857,7 @@
     "meaning": "to enter one's name/details",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "trägt ein, hat eingetragen",
+    "verb_forms": "trägt (sich) ein, hat (sich) eingetragen",
     "example_de": "Tragen Sie sich bitte in diese Liste ein!",
     "example_en": "Please enter your name on this list."
   },
@@ -7962,7 +7866,7 @@
     "meaning": "to agree",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "ist einverstanden, war einverstanden, ist einverstanden gewesen",
+    "verb_forms": "ist einverstanden, ist einverstanden gewesen",
     "example_de": "Als Termin schlage ich den 11. Juni vor. - Gut, (ich bin) einverstanden.",
     "example_en": "I suggest June 11th as the date. - Well, (I agree)."
   },
@@ -8026,11 +7930,12 @@
     "pos": "n.",
     "article": "der",
     "plural": "-",
-    "example_de": "Das ist mein Ehemann/meine Ehefrau.",
-    "example_en": "This is my husband/wife."
+    "fem": "die Ehepartnerin, -nen",
+    "example_de": "Mein Ehepartner und ich wohnen in Berlin.",
+    "example_en": "My spouse and I live in Berlin."
   },
   {
-    "word": "eigen-",
+    "word": "eigen",
     "meaning": "own",
     "level": "A2",
     "pos": "adj.",
@@ -8062,7 +7967,7 @@
     "example_en": "These trousers are too tight. Do you have them one size larger?"
   },
   {
-    "word": "einig-",
+    "word": "einige",
     "meaning": "some; a few",
     "level": "A2",
     "pos": "det.",
@@ -8094,7 +7999,6 @@
     "meaning": "to remember",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "erinnert, hat erinnert",
     "example_de": "Erinnerst du dich an José? - Nein, ich erinnere mich nicht an ihn, tut mir leid.",
     "example_en": "Do you remember José? - No, I do not remember him, I'm sorry."
   },
@@ -8103,7 +8007,7 @@
     "meaning": "to have a cold",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "ist erkältet, war erkältet, ist erkältet gewesen",
+    "verb_forms": "ist erkältet, ist erkältet gewesen",
     "example_de": "Lisa ist erkältet. Sie kann heute nicht zur Schule gehen.",
     "example_en": "Lisa's got a cold. She cannot go to school today."
   },
@@ -8124,15 +8028,6 @@
     "plural": "-s",
     "example_de": "Er ist ein großer Fußballfan.",
     "example_en": "He is a big soccer fan."
-  },
-  {
-    "word": "erlaubt sein",
-    "meaning": "to be allowed",
-    "level": "A2",
-    "pos": "v.",
-    "verb_forms": "ist erlaubt, war erlaubt, ist erlaubt gewesen",
-    "example_de": "Parken ist hier nicht erlaubt.",
-    "example_en": "Parking is not allowed here."
   },
   {
     "word": "Erlaubnis",
@@ -8175,7 +8070,6 @@
     "meaning": "to reach",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "erreicht, hat erreicht",
     "example_de": "Wenn wir uns beeilen, erreichen wir noch den Zug um acht Uhr.",
     "example_en": "If we hurry, we can still catch the eight o'clock train."
   },
@@ -8215,7 +8109,7 @@
     "article": "der",
     "plural": "-",
     "example_de": "Der Fernseher ist kaputt.",
-    "example_en": "The tv is broken."
+    "example_en": "The TV is broken."
   },
   {
     "word": "etwas",
@@ -8224,15 +8118,6 @@
     "pos": "pron.",
     "example_de": "Ich muss dir etwas erzählen!",
     "example_en": "I have to tell you something!"
-  },
-  {
-    "word": "fertig sein",
-    "meaning": "to be ready",
-    "level": "A2",
-    "pos": "v.",
-    "verb_forms": "ist fertig, war fertig, ist fertig gewesen",
-    "example_de": "Das Essen ist gleich fertig. Kommst du?",
-    "example_en": "The food will be ready soon. Are you coming?"
   },
   {
     "word": "Fest",
@@ -8289,14 +8174,14 @@
     "pos": "v.",
     "verb_forms": "fällt, ist gefallen",
     "example_de": "Pass auf, das Glas fällt gleich vom Tisch.",
-    "example_en": "Watch, the glass falls off the table."
+    "example_en": "Watch out, the glass is about to fall off the table."
   },
   {
     "word": "fit sein",
     "meaning": "to be fit",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "ist fit, war fit, ist fit gewesen",
+    "verb_forms": "ist fit, ist fit gewesen",
     "example_de": "Tom will fit sein. Er geht jeden Tag ins Fitnessstudio.",
     "example_en": "Tom wants to be fit. He goes to the gym every day."
   },
@@ -8313,7 +8198,6 @@
     "meaning": "to feel",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "fühlt , hat gefühlt",
     "example_de": "Wie fühlen Sie sich?",
     "example_en": "How do you feel?"
   },
@@ -8390,7 +8274,6 @@
     "meaning": "to take photos",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "fotografiert, hat fotografiert",
     "example_de": "Ich fotografiere gern.",
     "example_en": "I like to take pictures."
   },
@@ -8431,7 +8314,7 @@
     "example_en": "Here is a garage for your car."
   },
   {
-    "word": "geehrt-",
+    "word": "geehrte",
     "meaning": "dear (formal salutation)",
     "level": "A2",
     "pos": "adj.",
@@ -8452,7 +8335,7 @@
     "level": "A2",
     "pos": "adj.",
     "example_de": "Du darfst nicht bei Rot über die Straße gehen. Das ist gefährlich.",
-    "example_en": "You must not cross the street in red. This is dangerous."
+    "example_en": "You must not cross the street on a red light. That is dangerous."
   },
   {
     "word": "frisch",
@@ -8476,7 +8359,7 @@
     "level": "A2",
     "pos": "adj.",
     "example_de": "Geht es auch später? Sechs Uhr ist mir zu früh.",
-    "example_en": "Is it also later? Six o'clock is too early for me."
+    "example_en": "Could we meet later? Six o'clock is too early for me."
   },
   {
     "word": "Gegenteil",
@@ -8583,15 +8466,6 @@
     "example_en": "My favorite dish is pizza."
   },
   {
-    "word": "gültig sein",
-    "meaning": "to be valid",
-    "level": "A2",
-    "pos": "v.",
-    "verb_forms": "ist gültig, war gültig, ist gültig gewesen",
-    "example_de": "Der Pass ist nicht mehr gültig.",
-    "example_en": "The pass is no longer valid."
-  },
-  {
     "word": "Geschichte",
     "meaning": "story",
     "level": "A2",
@@ -8662,7 +8536,6 @@
     "meaning": "to produce",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "stellt her, hat hergestellt",
     "example_de": "In unserer Firma stellen wir Möbel her.",
     "example_en": "In our company we produce furniture."
   },
@@ -8700,7 +8573,7 @@
     "meaning": "to hang",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "hängt, hat gehangen, gehängt",
+    "verb_forms": "hängt, hat gehangen/gehängt",
     "example_de": "Im Museum hängen moderne Bilder.",
     "example_en": "The museum houses modern paintings."
   },
@@ -8741,12 +8614,12 @@
     "example_en": "Today is so great weather: The sky is blue and there are no clouds."
   },
   {
-    "word": "hin/hin-/-hin",
+    "word": "hin",
     "meaning": "(to go) there",
     "level": "A2",
     "pos": "adv.",
-    "example_de": "Wo gehst du hin?/Wohin gehst du?",
-    "example_en": "Where are you going?/Where are you going?"
+    "example_de": "Wo gehst du hin?",
+    "example_en": "Where are you going?"
   },
   {
     "word": "Haushalt",
@@ -8781,7 +8654,6 @@
     "meaning": "to hope",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "hofft, hat gehofft",
     "example_de": "Ich hoffe, dass es dir gut geht.",
     "example_en": "I hope that you are alright."
   },
@@ -8846,15 +8718,14 @@
     "meaning": "out (towards the speaker)",
     "level": "A2",
     "pos": "adv.",
-    "example_de": "Möchtet ihr nicht rauskommen? Das Wetter ist so schön.",
-    "example_en": "Don't you want to come outside? The weather is lovely."
+    "example_de": "Komm bitte heraus! Das Wetter ist so schön.",
+    "example_en": "Please come out! The weather is so lovely."
   },
   {
     "word": "husten",
     "meaning": "to cough",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "hustet, hat gehustet",
     "example_de": "Sie hustet seit zwei Tagen. Sie ist krank.",
     "example_en": "She has been coughing for two days. She is ill."
   },
@@ -8939,7 +8810,6 @@
     "meaning": "to be interested in",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "interessiert, hat interessiert",
     "example_de": "Ich interessiere mich für Fußball.",
     "example_en": "I am interested in soccer."
   },
@@ -9034,7 +8904,7 @@
     "meaning": "to jog",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "joggt, ist gejoggt, hat gejoggt",
+    "verb_forms": "joggt, ist gejoggt",
     "example_de": "Ich jogge gern im Park.",
     "example_en": "I like to jog in the park."
   },
@@ -9081,7 +8951,6 @@
     "meaning": "to work",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "klappt, hat geklappt",
     "example_de": "Können wir uns heute Mittag treffen? – Ja, das klappt.",
     "example_en": "Can we meet at lunchtime today? — Yes, that works."
   },
@@ -9182,16 +9051,6 @@
     "example_en": "It's cool outside. Put on a jacket."
   },
   {
-    "word": "Kollegin",
-    "meaning": "female colleague; co-worker",
-    "level": "A2",
-    "pos": "n.",
-    "article": "die",
-    "plural": "-nen",
-    "example_de": "Wie heißt die neue Kollegin?",
-    "example_en": "What is the name of the new colleague?"
-  },
-  {
     "word": "Kultur",
     "meaning": "culture",
     "level": "A2",
@@ -9214,19 +9073,8 @@
     "meaning": "to quit; to resign",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "kündigt, hat gekündigt",
     "example_de": "Meine Arbeit gefällt mir nicht mehr. Ich habe heute gekündigt.",
     "example_en": "I do not like my work anymore. I quit today."
-  },
-  {
-    "word": "Kundin",
-    "meaning": "female customer",
-    "level": "A2",
-    "pos": "n.",
-    "article": "die",
-    "plural": "-nen",
-    "example_de": "Einen Moment, bitte. Ich habe eine Kundin.",
-    "example_en": "One moment, please. I am serving a customer."
   },
   {
     "word": "Kunst",
@@ -9253,7 +9101,6 @@
     "meaning": "to check; to inspect",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "kontrolliert, hat kontrolliert",
     "example_de": "Können Sie bei meinem Auto bitte das Öl kontrollieren?",
     "example_en": "Can you check the oil in my car?"
   },
@@ -9443,7 +9290,6 @@
     "meaning": "to paint",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "malt, hat gemalt",
     "example_de": "Mein Sohn kann gut malen.",
     "example_en": "My son can paint well."
   },
@@ -9457,7 +9303,7 @@
     "example_en": "Can you lend me five euros?"
   },
   {
-    "word": "manch-",
+    "word": "manche",
     "meaning": "some; certain",
     "level": "A2",
     "pos": "det.",
@@ -9508,6 +9354,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "das",
+    "plural": "-e",
     "example_de": "Nehmen Sie dieses Medikament dreimal pro Tag!",
     "example_en": "Take this medicine three times a day!"
   },
@@ -9516,7 +9363,6 @@
     "meaning": "to mean; to think",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "meint, hat gemeint",
     "example_de": "Wie meinst du das? Erklär mir das bitte genauer!",
     "example_en": "What do you mean? Please explain it to me more precisely."
   },
@@ -9535,7 +9381,6 @@
     "meaning": "to deliver",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "liefert, hat geliefert",
     "example_de": "Wir liefern Ihnen den Schrank nach Hause.",
     "example_en": "We will deliver the wardrobe to your home."
   },
@@ -9582,7 +9427,6 @@
     "meaning": "to notice; to remember",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "merkt, hat gemerkt",
     "example_de": "Ich kann mir keine Zahlen merken. Ich vergesse sie sofort.",
     "example_en": "I cannot remember any numbers. I'll forget them right away."
   },
@@ -9622,7 +9466,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "das",
-    "plural": "-een",
+    "plural": "Museen",
     "example_de": "Im Kunstmuseum gibt es eine neue Ausstellung.",
     "example_en": "There is a new exhibition at the art museum."
   },
@@ -9666,21 +9510,12 @@
   },
   {
     "word": "Nachbar",
-    "meaning": "male neighbor",
+    "meaning": "neighbor",
     "level": "A2",
     "pos": "n.",
     "article": "der",
     "plural": "-n",
-    "example_de": "Mein Nachbar kommt aus Brasilien und meine Nachbarin ist Italienerin.",
-    "example_en": "My neighbor is from Brazil and my neighbor is Italian."
-  },
-  {
-    "word": "Nachbarin",
-    "meaning": "female neighbor",
-    "level": "A2",
-    "pos": "n.",
-    "article": "die",
-    "plural": "-nen",
+    "fem": "die Nachbarin, -nen",
     "example_de": "Mein Nachbar kommt aus Brasilien und meine Nachbarin ist Italienerin.",
     "example_en": "My neighbor is from Brazil and my neighbor is Italian."
   },
@@ -9701,6 +9536,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-",
+    "fem": "die Mitarbeiterin, -nen",
     "example_de": "Unsere Firma hat sieben Mitarbeiter.",
     "example_en": "Our company has seven employees."
   },
@@ -9894,7 +9730,6 @@
     "meaning": "to organise",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "organisiert, hat organisiert",
     "example_de": "Frau Gomez organisiert unseren Ausflug.",
     "example_en": "Mrs Gomez is organizing our trip."
   },
@@ -9913,7 +9748,6 @@
     "meaning": "to note",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "notiert, hat notiert",
     "example_de": "Notieren Sie bitte alle wichtigen Informationen.",
     "example_en": "Please write down all important information."
   },
@@ -9958,7 +9792,6 @@
     "meaning": "to pack",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "packt, hat gepackt",
     "example_de": "Ich muss noch meinen Koffer packen.",
     "example_en": "I have to pack my suitcase."
   },
@@ -9989,7 +9822,7 @@
     "pos": "n.",
     "article": "das",
     "plural": "-s",
-    "example_de": "Ich suche ein Parfum als Geschenk für meine Frau.",
+    "example_de": "Ich suche ein Parfüm als Geschenk für meine Frau.",
     "example_en": "I am looking for a perfume as a present for my wife."
   },
   {
@@ -10007,7 +9840,6 @@
     "meaning": "to park",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "parkt, hat geparkt",
     "example_de": "Darf ich hier parken?",
     "example_en": "May I park here?"
   },
@@ -10024,7 +9856,6 @@
     "meaning": "to fit; to suit",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "passt, hat gepasst",
     "example_de": "Die Bluse passt mir nicht.",
     "example_en": "The blouse does not suit me."
   },
@@ -10072,7 +9903,6 @@
     "meaning": "to check; to test; to examine",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "prüft, hat geprüft",
     "example_de": "Bitte prüfen Sie die Rechnung sofort.",
     "example_en": "Please check the invoice immediately."
   },
@@ -10094,7 +9924,7 @@
     "article": "die",
     "plural": "-n",
     "example_de": "Können Sie sich bitte um unsere Pflanzen kümmern? Wir sind nächste Woche im Urlaub.",
-    "example_en": "Can you please take care of our plants? We are next week on vacation."
+    "example_en": "Could you please take care of our plants? We are on vacation next week."
   },
   {
     "word": "Pullover",
@@ -10112,7 +9942,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "die",
-    "plural": "-s/Pizzen",
+    "plural": "-s",
     "example_de": "Mein Lieblingsessen ist Pizza.",
     "example_en": "My favorite food is pizza."
   },
@@ -10131,7 +9961,6 @@
     "meaning": "to clean",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "putzt, hat geputzt",
     "example_de": "Ich muss heute noch das Bad putzen.",
     "example_en": "I have to clean the bathroom today."
   },
@@ -10140,7 +9969,6 @@
     "meaning": "to plan",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "plant, hat geplant",
     "example_de": "Wir sollen zusammen eine Klassenparty planen.",
     "example_en": "We should plan a class party together."
   },
@@ -10254,7 +10082,6 @@
     "meaning": "to calculate",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "rechnet, hat gerechnet",
     "example_de": "Sarah kann gut rechnen.",
     "example_en": "Sarah is good at arithmetic."
   },
@@ -10263,7 +10090,7 @@
     "meaning": "to be right",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "hat recht, hatte recht, hat recht gehabt",
+    "verb_forms": "hat recht, hat recht gehabt",
     "example_de": "Du hast (nicht) recht.",
     "example_en": "You are (not) right."
   },
@@ -10288,7 +10115,6 @@
     "meaning": "to talk; to speak",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "redet, hat geredet",
     "example_de": "Mit meiner Freundin kann ich über alles reden.",
     "example_en": "I can talk about everything with my girlfriend."
   },
@@ -10305,7 +10131,6 @@
     "meaning": "to try; to taste",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "probiert, hat probiert",
     "example_de": "Möchten Sie den Käse probieren?",
     "example_en": "Would you like to taste the cheese?"
   },
@@ -10409,36 +10234,25 @@
     "meaning": "to renovate",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "renoviert, hat renoviert",
     "example_de": "Wir renovieren das ganze Haus.",
     "example_en": "We are renovating the whole house."
   },
   {
     "word": "Rentner",
-    "meaning": "male pensioner",
+    "meaning": "pensioner; retiree",
     "level": "A2",
     "pos": "n.",
     "article": "der",
     "plural": "-",
+    "fem": "die Rentnerin, -nen",
     "example_de": "Mein Onkel arbeitet nicht mehr. Er ist Rentner.",
     "example_en": "My uncle is no longer working. He is a pensioner."
-  },
-  {
-    "word": "Rentnerin",
-    "meaning": "female pensioner",
-    "level": "A2",
-    "pos": "n.",
-    "article": "die",
-    "plural": "-nen",
-    "example_de": "Mein Onkel arbeitet nicht mehr. Er ist Rentner.",
-    "example_en": "My uncle doesn't work anymore. He is retired."
   },
   {
     "word": "sammeln",
     "meaning": "to collect",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "sammelt, hat gesammelt",
     "example_de": "Peter sammelt Briefmarken.",
     "example_en": "Peter collects stamps."
   },
@@ -10455,7 +10269,6 @@
     "meaning": "to reserve",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "reserviert, reservierte, hat reserviert",
     "example_de": "Reservieren Sie bitte ein Doppelzimmer.",
     "example_en": "Please reserve a double room."
   },
@@ -10498,7 +10311,6 @@
     "meaning": "to manage; to accomplish",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "schafft, hat geschafft",
     "example_de": "Kannst du mir bitte helfen? Ich schaffe das nicht alleine.",
     "example_en": "Can you please help me? I cannot do it alone."
   },
@@ -10522,10 +10334,11 @@
   },
   {
     "word": "Rind",
-    "meaning": "beef",
+    "meaning": "cattle; cow; beef",
     "level": "A2",
     "pos": "n.",
     "article": "das",
+    "plural": "-er",
     "example_de": "Ich esse nur Fleisch vom Rind.",
     "example_en": "I only eat beef."
   },
@@ -10554,7 +10367,6 @@
     "meaning": "to give as a present",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "schenkt, hat geschenkt",
     "example_de": "Was schenken wir Michael zum Geburtstag?",
     "example_en": "What do we give Michael for his birthday?"
   },
@@ -10621,7 +10433,6 @@
     "meaning": "to moan/complain (about); to tell someone off",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "schimpft, hat geschimpft",
     "example_de": "Warum schimpfst du denn so laut? – Ich ärgere mich über mein Auto.",
     "example_en": "Why are you complaining so loudly? — I'm annoyed about my car."
   },
@@ -10650,6 +10461,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "der",
+    "plural": "-e",
     "example_de": "Nimm den Schirm mit, es regnet.",
     "example_en": "Take the umbrella, it's raining."
   },
@@ -10662,16 +10474,6 @@
     "plural": "-",
     "example_de": "Hier ist das Schlafzimmer.",
     "example_en": "Here is the bedroom."
-  },
-  {
-    "word": "Schülerin",
-    "meaning": "female student; pupil",
-    "level": "A2",
-    "pos": "n.",
-    "article": "die",
-    "plural": "-nen",
-    "example_de": "In meinem Kurs sind acht Schülerinnen und fünf Schüler.",
-    "example_en": "There are eight female and five male students in my course."
   },
   {
     "word": "schwach",
@@ -10758,7 +10560,7 @@
     "meaning": "to cut oneself",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "schneidet, hat geschnitten",
+    "verb_forms": "schneidet (sich), hat (sich) geschnitten",
     "example_de": "Das Messer schneidet nicht gut.",
     "example_en": "The knife does not cut well."
   },
@@ -10767,7 +10569,6 @@
     "meaning": "to snow",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "schneit, hat geschneit",
     "example_de": "Morgen schneit es.",
     "example_en": "Tomorrow it snows."
   },
@@ -10850,7 +10651,6 @@
     "meaning": "to sit down",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "setzt, hat gesetzt",
     "example_de": "Setz dich doch!",
     "example_en": "Take a seat!"
   },
@@ -10905,7 +10705,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "der",
-    "plural": "- / -er",
+    "plural": "-er",
     "example_de": "Gehen wir am Wochenende Ski fahren?",
     "example_en": "Are we going skiing on weekends?"
   },
@@ -10993,7 +10793,6 @@
     "meaning": "to save",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "spart, hat gespart",
     "example_de": "Ein neues Auto ist sehr teuer. Ich muss sparen.",
     "example_en": "A new car is very expensive. I need to save money."
   },
@@ -11018,7 +10817,7 @@
   },
   {
     "word": "Stiefel",
-    "meaning": "boots",
+    "meaning": "boot",
     "level": "A2",
     "pos": "n.",
     "article": "der",
@@ -11042,7 +10841,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "das",
-    "plural": "-en",
+    "plural": "Stipendien",
     "example_de": "Wenn ich ein gutes Zeugnis habe, bekomme ich ein Stipendium.",
     "example_en": "If I get a good school report, I will receive a scholarship."
   },
@@ -11080,7 +10879,6 @@
     "meaning": "to disturb",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "stört, hat gestört",
     "example_de": "Störe ich?",
     "example_en": "Am I disturbing you?"
   },
@@ -11099,7 +10897,6 @@
     "meaning": "to save or store data",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "speichert, hat gespeichert",
     "example_de": "Sie müssen die Datei speichern.",
     "example_en": "You must save the file."
   },
@@ -11118,7 +10915,7 @@
     "meaning": "to have a fight",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "streitet, hat gestritten",
+    "verb_forms": "streitet (sich), hat (sich) gestritten",
     "example_de": "Die Kinder streiten (sich) oft.",
     "example_en": "The children often argue."
   },
@@ -11166,16 +10963,6 @@
     "plural": "-e",
     "example_de": "Möchten Sie noch ein Stück Kuchen?",
     "example_en": "Would you like another piece of cake?"
-  },
-  {
-    "word": "Studentin",
-    "meaning": "female student",
-    "level": "A2",
-    "pos": "n.",
-    "article": "die",
-    "plural": "-nen",
-    "example_de": "Ich bin Studentin.",
-    "example_en": "I am a student."
   },
   {
     "word": "Teller",
@@ -11268,7 +11055,7 @@
     "meaning": "to surf",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "surft, hat gesurft, ist gesurft",
+    "verb_forms": "surft, ist/hat gesurft",
     "example_de": "Ich möchte gern surfen lernen.",
     "example_en": "I would like to learn how to surf."
   },
@@ -11334,7 +11121,7 @@
     "article": "der",
     "plural": "¨-e",
     "example_de": "Hast du keinen größeren Topf? Ich möchte Kartoffeln kochen.",
-    "example_en": "Do not you have a bigger pot? I want to cook potatoes."
+    "example_en": "Don't you have a bigger pot? I want to cook potatoes."
   },
   {
     "word": "Tablet",
@@ -11396,23 +11183,14 @@
   },
   {
     "word": "Tourist",
-    "meaning": "male tourist",
+    "meaning": "tourist",
     "level": "A2",
     "pos": "n.",
     "article": "der",
     "plural": "-en",
+    "fem": "die Touristin, -nen",
     "example_de": "Im Sommer kommen viele Touristen in diese Stadt.",
     "example_en": "In the summer many tourists come to this city."
-  },
-  {
-    "word": "Touristin",
-    "meaning": "female tourist",
-    "level": "A2",
-    "pos": "n.",
-    "article": "die",
-    "plural": "-nen",
-    "example_de": "Im Sommer kommen viele Touristen in diese Stadt.",
-    "example_en": "Many tourists come to this city in summer."
   },
   {
     "word": "tragen",
@@ -11438,7 +11216,6 @@
     "meaning": "to train; to work out",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "trainiert, hat trainiert",
     "example_de": "Wir trainieren einmal pro Woche im Sportverein.",
     "example_en": "We train once a week in the sports club."
   },
@@ -11457,7 +11234,6 @@
     "meaning": "to exchange",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "tauscht, hat getauscht",
     "example_de": "Können wir bitte die Plätze tauschen?",
     "example_en": "Can we change seats?"
   },
@@ -11486,7 +11262,6 @@
     "meaning": "to dream",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "träumt, hat geträumt",
     "example_de": "Ich habe schlecht geträumt.",
     "example_en": "I had a bad dream."
   },
@@ -11513,7 +11288,6 @@
     "meaning": "to share",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "teilt, hat geteilt",
     "example_de": "Wollen wir die Pizza teilen?",
     "example_en": "Shall we share the pizza?"
   },
@@ -11568,7 +11342,7 @@
     "meaning": "to talk",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "unterhält, hat unterhalten",
+    "verb_forms": "unterhält sich, hat sich unterhalten",
     "example_de": "Andreas und Nessrin unterhalten sich.",
     "example_en": "Andreas and Nessrin are talking."
   },
@@ -11614,7 +11388,6 @@
     "meaning": "to practice",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "übt, hat geübt",
     "example_de": "Ich lerne gerade Gitarre spielen. Ich übe jeden Tag zwei Stunden.",
     "example_en": "I'm just learning to play guitar. I practice two hours every day."
   },
@@ -11649,7 +11422,6 @@
     "meaning": "to examine",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "untersucht, hat untersucht",
     "example_de": "Der Arzt hat mich untersucht.",
     "example_en": "The doctor has examined me."
   },
@@ -11658,7 +11430,7 @@
     "meaning": "to be on the move; to be out",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "ist unterwegs, war unterwegs, ist unterwegs gewesen",
+    "verb_forms": "ist unterwegs, ist unterwegs gewesen",
     "example_de": "Warte bitte auf mich. Ich bin unterwegs und komme gleich.",
     "example_en": "Please wait for me. I'm on the road and I'll be right there."
   },
@@ -11667,7 +11439,6 @@
     "meaning": "to translate",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "übersetzt, hat übersetzt",
     "example_de": "Können Sie mir den Brief bitte übersetzen?",
     "example_en": "Could you please translate the letter for me?"
   },
@@ -11686,7 +11457,7 @@
     "meaning": "to have plans",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "ist verabredet, war verabredet, ist verabredet gewesen",
+    "verb_forms": "ist verabredet, ist verabredet gewesen",
     "example_de": "Ich bin mit meiner Freundin verabredet.",
     "example_en": "I am meeting my girlfriend."
   },
@@ -11714,6 +11485,7 @@
     "meaning": "to forbid; to prohibit; to be forbidden/prohibited",
     "level": "A2",
     "pos": "v.",
+    "verb_forms": "verbietet, hat verboten",
     "example_de": "Hier ist Rauchen verboten.",
     "example_en": "Smoking is prohibited here."
   },
@@ -11722,7 +11494,6 @@
     "meaning": "to arrange",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "vereinbart, hat vereinbart",
     "example_de": "Können wir einen Termin vereinbaren?",
     "example_en": "Can we make an appointment?"
   },
@@ -11797,7 +11568,6 @@
     "meaning": "to prepare",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "bereitet vor, hat vorbereitet",
     "example_de": "Morgen mache ich eine Party. Ich muss noch viel dafür vorbereiten.",
     "example_en": "Tomorrow I'll have a party. I still have to prepare a lot for it."
   },
@@ -11806,7 +11576,6 @@
     "meaning": "to hurt oneself",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "verletzt, hat verletzt",
     "example_de": "Sind Sie verletzt? – Ja, am Bein.",
     "example_en": "Are you injured? — Yes, my leg."
   },
@@ -11815,7 +11584,6 @@
     "meaning": "to fall in love",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "verliebt, hat verliebt",
     "example_de": "Ich bin total verliebt.",
     "example_en": "I am totally in love."
   },
@@ -11833,7 +11601,7 @@
     "level": "A2",
     "pos": "adv.",
     "example_de": "Ich komme mit ins Café. Vorher muss ich aber noch zur Bank.",
-    "example_en": "I'm coming to the cafe. Before I have to go to the bank."
+    "example_en": "I'm coming to the cafe. Before that, I have to go to the bank."
   },
   {
     "word": "verlieren",
@@ -11863,21 +11631,10 @@
     "example_en": "Be careful!"
   },
   {
-    "word": "Vermieterin",
-    "meaning": "landlady",
-    "level": "A2",
-    "pos": "n.",
-    "article": "die",
-    "plural": "-nen",
-    "example_de": "Unser Vermieter ist nett.",
-    "example_en": "Our landlord is nice."
-  },
-  {
     "word": "verpassen",
     "meaning": "to miss",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "verpasst, hat verpasst",
     "example_de": "Ich habe den Zug verpasst.",
     "example_en": "I missed the train."
   },
@@ -11930,7 +11687,6 @@
     "meaning": "to choose; to select; to dial; to vote",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "wählt, hat gewählt",
     "example_de": "Sie müssen erst eine Null wählen.",
     "example_en": "You have to dial zero first."
   },
@@ -11973,7 +11729,6 @@
     "meaning": "to try; to attempt",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "versucht, hat versucht",
     "example_de": "Kann ich es auch einmal versuchen?",
     "example_en": "Can I try it once?"
   },
@@ -12076,7 +11831,6 @@
     "meaning": "to change; to switch",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "wechselt, hat gewechselt",
     "example_de": "Wir müssen den Reifen wechseln.",
     "example_en": "We have to change the tire."
   },
@@ -12085,15 +11839,14 @@
     "meaning": "to wake someone up",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "weckt, hat geweckt",
     "example_de": "Bitte wecken Sie mich morgen früh um fünf.",
     "example_en": "Please wake me up at five in the morning."
   },
   {
-    "word": "weg/weg-",
-    "meaning": "off; away",
+    "word": "weg",
+    "meaning": "away; gone; off",
     "level": "A2",
-    "pos": "v.",
+    "pos": "adv.",
     "example_de": "Meine Brille ist weg. Ich finde sie nicht mehr.",
     "example_en": "My glasses are gone. I cannot find them anymore."
   },
@@ -12160,17 +11913,8 @@
     "meaning": "to cry",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "weint, hat geweint",
     "example_de": "Warum weint das Baby?",
     "example_en": "Why does the baby cry?"
-  },
-  {
-    "word": "welcher",
-    "meaning": "which one",
-    "level": "A2",
-    "pos": "det.",
-    "example_de": "Welcher Tag ist heute?",
-    "example_en": "What day is it today?"
   },
   {
     "word": "Witz",
@@ -12265,8 +12009,8 @@
     "pos": "n.",
     "article": "der",
     "plural": "¨-e",
-    "example_de": "Ich wünsche Ihnen alles Gute!",
-    "example_en": "I wish you all the best!"
+    "example_de": "Ich habe noch einen großen Wunsch.",
+    "example_en": "I still have one big wish."
   },
   {
     "word": "(sich) wünschen",
@@ -12309,7 +12053,6 @@
     "meaning": "to listen",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "hört zu, hat zugehört",
     "example_de": "Hör mir doch mal zu! Ich rede mit dir.",
     "example_en": "Listen to me! I'm talking to you."
   },
@@ -12346,7 +12089,6 @@
     "meaning": "to draw",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "zeichnet, hat gezeichnet",
     "example_de": "Caterina kann gut zeichnen. Sieh mal das Bild hier.",
     "example_en": "Caterina can draw well. Look at the picture here."
   },
@@ -12355,7 +12097,6 @@
     "meaning": "to close; to shut",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "macht zu, hat zugemacht",
     "example_de": "Machst du bitte das Fenster zu?",
     "example_en": "Could you please close the window?"
   },
@@ -12364,7 +12105,6 @@
     "meaning": "to show; to demonstrate",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "zeigt, hat gezeigt",
     "example_de": "Können Sie mir bitte den Weg zum Bahnhof zeigen?",
     "example_en": "Can you please show me the way to the station?"
   },
@@ -12394,7 +12134,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "das",
-    "plural": "-en",
+    "plural": "Zentren",
     "example_de": "Der Bahnhof ist im Stadtzentrum.",
     "example_en": "The station is in the city center."
   },
@@ -12430,19 +12170,19 @@
   },
   {
     "word": "am liebsten",
-    "meaning": "like best",
+    "meaning": "most of all; like best",
     "level": "A2",
-    "pos": "v.",
-    "example_de": "Kaffee oder Tee? - Ich trinke lieber einen Tee.",
-    "example_en": "Coffee or tea? - I'd rather drink some tea."
+    "pos": "adv.",
+    "example_de": "Kaffee oder Tee? – Am liebsten trinke ich Tee.",
+    "example_en": "Coffee or tea? – Most of all, I like to drink tea."
   },
   {
     "word": "am besten",
-    "meaning": "preferably",
+    "meaning": "best; preferably",
     "level": "A2",
-    "pos": "v.",
-    "example_de": "Ich komme um 17 Uhr. – Gut!",
-    "example_en": "I'll come at 5 p.m. - Good!"
+    "pos": "adv.",
+    "example_de": "Am besten kommen wir schon um 17 Uhr.",
+    "example_en": "It's best if we come at 5 p.m."
   },
   {
     "word": "dabei",
@@ -12453,7 +12193,7 @@
     "example_en": "Do you have a pen with you?"
   },
   {
-    "word": "her/her-/-her",
+    "word": "her",
     "meaning": "towards the speaker",
     "level": "A2",
     "pos": "adv.",
@@ -12467,14 +12207,6 @@
     "pos": "v.",
     "example_de": "Ich möchte mich vor der Reise über das Land informieren.",
     "example_en": "I would like to find out more about the country before traveling."
-  },
-  {
-    "word": "jeder",
-    "meaning": "everyone",
-    "level": "A2",
-    "pos": "det.",
-    "example_de": "Das Restaurant hat jeden Tag geöffnet.",
-    "example_en": "The restaurant is open every day."
   },
   {
     "word": "vorn",
@@ -12493,46 +12225,6 @@
     "example_en": "The course starts at nine; that is, we meet at a quarter to nine."
   },
   {
-    "word": "ICE",
-    "meaning": "ICE",
-    "level": "A2",
-    "pos": "n.",
-    "article": "der",
-    "plural": "-s",
-    "example_de": "Wir fahren mit dem ICE nach Berlin.",
-    "example_en": "We're taking the ICE train to Berlin."
-  },
-  {
-    "word": "PC",
-    "meaning": "PC",
-    "level": "A2",
-    "pos": "n.",
-    "article": "der",
-    "plural": "-s",
-    "example_de": "Mein PC ist heute sehr langsam.",
-    "example_en": "My PC is very slow today."
-  },
-  {
-    "word": "SMS",
-    "meaning": "SMS",
-    "level": "A2",
-    "pos": "n.",
-    "article": "die",
-    "plural": "-",
-    "example_de": "Ich schicke dir später eine SMS.",
-    "example_en": "I'll send you a text message later."
-  },
-  {
-    "word": "WC",
-    "meaning": "WC",
-    "level": "A2",
-    "pos": "n.",
-    "article": "das",
-    "plural": "-s",
-    "example_de": "Wo ist bitte das WC?",
-    "example_en": "Where is the restroom, please?"
-  },
-  {
     "word": "Antwortbogen",
     "meaning": "answer sheet",
     "level": "A2",
@@ -12547,7 +12239,6 @@
     "meaning": "to mark",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "markiert, markierte, hat markiert",
     "example_de": "Hier ist unser Hotel. Ich markiere Ihnen auf dem Plan den Weg zum Bahnhof.",
     "example_en": "Here is our hotel. I will mark the way to the station on the map for you."
   },
@@ -12558,6 +12249,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-",
+    "fem": "die Prüferin, -nen",
     "example_de": "Der Prüfer erklärt zuerst die Aufgabe.",
     "example_en": "The examiner explains the task first."
   },
@@ -12572,24 +12264,26 @@
     "example_en": "The concert starts at exactly 8 pm."
   },
   {
-    "word": "Angestellter",
+    "word": "Angestellte",
     "meaning": "salaried employee",
     "level": "A2",
     "pos": "n.",
     "article": "der",
-    "plural": "-e",
-    "example_de": "Björn ist Angestellter in einem Reisebüro.",
+    "plural": "-n",
+    "fem": "die Angestellte, -n",
+    "example_de": "Björn ist ein Angestellter in einem Reisebüro.",
     "example_en": "Björn is an employee at a travel agency."
   },
   {
-    "word": "Auszubildender",
+    "word": "Auszubildende",
     "meaning": "trainee; apprentice",
     "level": "A2",
     "pos": "n.",
     "article": "der",
-    "plural": "-e",
-    "example_de": "Er arbeitet als Auszubildender.",
-    "example_en": "He works as a trainee."
+    "plural": "-n",
+    "fem": "die Auszubildende, -n",
+    "example_de": "Er arbeitet als Auszubildender in einer Bank.",
+    "example_en": "He works as a trainee at a bank."
   },
   {
     "word": "Autor",
@@ -12598,6 +12292,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-en",
+    "fem": "die Autorin, -nen",
     "example_de": "Diese Autorin hat in diesem Jahr schon zwei Bücher geschrieben.",
     "example_en": "This author has already written two books this year."
   },
@@ -12608,6 +12303,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-",
+    "fem": "die Bäckerin, -nen",
     "example_de": "Er arbeitet als Bäcker.",
     "example_en": "He works as a baker."
   },
@@ -12618,6 +12314,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-e",
+    "fem": "die Friseurin, -nen",
     "example_de": "Du siehst toll aus! Wer ist dein Friseur?",
     "example_en": "You look great! Who is your hairdresser?"
   },
@@ -12628,6 +12325,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-",
+    "fem": "die Handwerkerin, -nen",
     "example_de": "Morgen sind bei uns die Handwerker. Wir bekommen eine neue Badewanne.",
     "example_en": "The tradespeople are coming tomorrow. We are getting a new bath."
   },
@@ -12638,6 +12336,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-en",
+    "fem": "die Journalistin, -nen",
     "example_de": "Meine Tochter möchte Journalistin werden.",
     "example_en": "My daughter would like to become a journalist."
   },
@@ -12648,6 +12347,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "Kaufleute",
+    "fem": "die Kauffrau, -en",
     "example_de": "Er arbeitet als Kaufmann.",
     "example_en": "He works as a businessman."
   },
@@ -12658,6 +12358,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-",
+    "fem": "die Kellnerin, -nen",
     "example_de": "Ich bin Kellnerin von Beruf.",
     "example_en": "I am a waitress by profession."
   },
@@ -12668,6 +12369,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "¨-e",
+    "fem": "die Köchin, -nen",
     "example_de": "Ein Freund von mir ist Koch in einem teuren Restaurant.",
     "example_en": "A friend of mine is a chef in an expensive restaurant."
   },
@@ -12678,6 +12380,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-",
+    "fem": "die Krankenpflegerin, -nen",
     "example_de": "Mein Bruder arbeitet als Krankenpfleger im Krankenhaus.",
     "example_en": "My brother works as a nurse at the hospital."
   },
@@ -12688,6 +12391,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-",
+    "fem": "die Künstlerin, -nen",
     "example_de": "In diesem Stadtteil wohnen viele Künstlerinnen. Neben uns wohnt eine Musikerin.",
     "example_en": "Many artists live in this part of town. A musician lives next door to us."
   },
@@ -12698,6 +12402,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-",
+    "fem": "die Mechanikerin, -nen",
     "example_de": "Das kann nur ein Mechaniker reparieren.",
     "example_en": "Only a mechanic can repair that."
   },
@@ -12718,6 +12423,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-",
+    "fem": "die Musikerin, -nen",
     "example_de": "Mein Bruder möchte Musiker werden.",
     "example_en": "My brother would like to become a musician."
   },
@@ -12728,6 +12434,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-en",
+    "fem": "die Polizistin, -nen",
     "example_de": "Die Ampel war kaputt. Ein Polizist hat den Verkehr geregelt.",
     "example_en": "The traffic lights were broken. A police officer directed the traffic."
   },
@@ -12738,6 +12445,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-",
+    "fem": "die Sängerin, -nen",
     "example_de": "Wie findest du diesen Sänger? − Ich finde seine Stimme toll.",
     "example_en": "What do you think of this singer? − I think his voice is great."
   },
@@ -12748,6 +12456,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-",
+    "fem": "die Schauspielerin, -nen",
     "example_de": "Der Film war toll. Die Schauspieler waren sehr gut.",
     "example_en": "The movie was great. The actors were very good."
   },
@@ -12758,6 +12467,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-",
+    "fem": "die Technikerin, -nen",
     "example_de": "Er arbeitet als Techniker.",
     "example_en": "He works as a technician."
   },
@@ -12768,7 +12478,8 @@
     "pos": "n.",
     "article": "der",
     "plural": "-s",
-    "example_de": "Meine Cousine wohnt jetzt in Brasilien.",
+    "fem": "die Cousine, -n",
+    "example_de": "Mein Cousin wohnt jetzt in Brasilien.",
     "example_en": "My cousin now lives in Brazil."
   },
   {
@@ -12783,21 +12494,12 @@
   },
   {
     "word": "Enkel",
-    "meaning": "grandson",
+    "meaning": "grandson; grandchild",
     "level": "A2",
     "pos": "n.",
     "article": "der",
     "plural": "-",
-    "example_de": "Alle meine Enkel gehen schon zur Schule.",
-    "example_en": "All my grandchildren already go to school."
-  },
-  {
-    "word": "Enkelin",
-    "meaning": "granddaughter",
-    "level": "A2",
-    "pos": "n.",
-    "article": "die",
-    "plural": "-nen",
+    "fem": "die Enkelin, -nen",
     "example_de": "Alle meine Enkel gehen schon zur Schule.",
     "example_en": "All my grandchildren already go to school."
   },
@@ -12808,6 +12510,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-",
+    "fem": "die Tante, -n",
     "example_de": "Nächste Woche fahre ich zu meinem Onkel nach Berlin.",
     "example_en": "Next week I am going to visit my uncle in Berlin."
   },
@@ -12822,8 +12525,16 @@
     "example_en": "My mother's family is very large, so I have many aunts."
   },
   {
-    "word": "getrennt / geschieden",
-    "meaning": "separated; divorced",
+    "word": "getrennt",
+    "meaning": "separated",
+    "level": "A2",
+    "pos": "adj.",
+    "example_de": "Wir leben seit einem Jahr getrennt.",
+    "example_en": "We have been living separated for a year."
+  },
+  {
+    "word": "geschieden",
+    "meaning": "divorced",
     "level": "A2",
     "pos": "adj.",
     "example_de": "Ich bin seit drei Jahren geschieden.",
@@ -12854,29 +12565,14 @@
     "example_en": "My favorite color is pink."
   },
   {
-    "word": "Österreich",
-    "meaning": "Austria",
-    "level": "A2",
-    "pos": "n.",
-    "example_de": "Sie kommt aus Österreich.",
-    "example_en": "She is from Austria."
-  },
-  {
     "word": "Schweiz",
     "meaning": "Switzerland",
     "level": "A2",
     "pos": "n.",
     "article": "die",
+    "plural": "(Sg.)",
     "example_de": "Sie kommt aus der Schweiz.",
     "example_en": "She is from Switzerland."
-  },
-  {
-    "word": "Luxemburg",
-    "meaning": "Luxembourg",
-    "level": "A2",
-    "pos": "n.",
-    "example_de": "Sie kommt aus Luxemburg.",
-    "example_en": "She is from Luxembourg."
   },
   {
     "word": "Abitur",
@@ -12895,6 +12591,7 @@
     "pos": "n.",
     "article": "der",
     "plural": "-en",
+    "fem": "die Direktorin, -nen",
     "example_de": "Ich möchte gern mit dem Direktor sprechen.",
     "example_en": "I would like to speak to the director."
   },
@@ -12934,6 +12631,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "die",
+    "plural": "(Sg.)",
     "example_de": "Meine Freundin studiert Biologie.",
     "example_en": "My friend is studying biology."
   },
@@ -12943,6 +12641,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "die",
+    "plural": "(Sg.)",
     "example_de": "Mein Lieblingsfach ist Chemie.",
     "example_en": "My favorite subject is chemistry."
   },
@@ -12952,6 +12651,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "das",
+    "plural": "(Sg.)",
     "example_de": "Mein Lieblingsfach ist Deutsch.",
     "example_en": "My favorite subject is German."
   },
@@ -12961,6 +12661,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "das",
+    "plural": "(Sg.)",
     "example_de": "Mein Lieblingsfach ist Englisch.",
     "example_en": "My favorite subject is English."
   },
@@ -12970,6 +12671,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "das",
+    "plural": "(Sg.)",
     "example_de": "Mein Lieblingsfach ist Französisch.",
     "example_en": "My favorite subject is French."
   },
@@ -12979,6 +12681,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "die",
+    "plural": "(Sg.)",
     "example_de": "Mein Lieblingsfach ist Geografie.",
     "example_en": "My favorite subject is geography."
   },
@@ -12988,6 +12691,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "das",
+    "plural": "(Sg.)",
     "example_de": "Mein Lieblingsfach ist Latein.",
     "example_en": "My favorite subject is Latin."
   },
@@ -12997,6 +12701,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "die",
+    "plural": "(Sg.)",
     "example_de": "Mein Lieblingsfach ist Mathematik.",
     "example_en": "My favorite subject is math."
   },
@@ -13006,6 +12711,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "die",
+    "plural": "(Sg.)",
     "example_de": "Mein Lieblingsfach ist Physik.",
     "example_en": "My favorite subject is physics."
   },
@@ -13025,6 +12731,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "die",
+    "plural": "(Sg.)",
     "example_de": "Mein Lieblingsfach ist Sozialkunde.",
     "example_en": "My favorite subject is social studies."
   },
@@ -13034,6 +12741,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "der",
+    "plural": "(Sg.)",
     "example_de": "Dort hängt mein Kostüm für den Karnevals(um)zug.",
     "example_en": "My costume for the carnival parade is hanging over there."
   },
@@ -13043,6 +12751,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "das",
+    "plural": "(Sg.)",
     "example_de": "Zu Ostern besuchen wir unsere Familie.",
     "example_en": "We visit our family at Easter."
   },
@@ -13052,6 +12761,7 @@
     "level": "A2",
     "pos": "n.",
     "article": "das",
+    "plural": "(Sg.)",
     "example_de": "An Weihnachten sind wir zu Hause.",
     "example_en": "We are at home at Christmas."
   },
@@ -13060,7 +12770,8 @@
     "meaning": "New Year's Eve",
     "level": "A2",
     "pos": "n.",
-    "article": "das/der",
+    "article": "das",
+    "plural": "(Sg.)",
     "example_de": "An Silvester feiern wir das neue Jahr.",
     "example_en": "We celebrate the new year on New Year's Eve."
   },
@@ -13070,67 +12781,68 @@
     "level": "A2",
     "pos": "n.",
     "article": "die",
+    "plural": "(Sg.)",
     "example_de": "Um Mitternacht beginnt das neue Jahr.",
     "example_en": "The new year begins at midnight."
   },
   {
-    "word": "montags, am Montag",
-    "meaning": "montags = on Mondays; am Montag = on Monday",
+    "word": "montags",
+    "meaning": "on Mondays",
     "level": "A2",
     "pos": "adv.",
     "example_de": "Ich habe montags einen Deutschkurs.",
     "example_en": "I have a German course on Mondays."
   },
   {
-    "word": "dienstags, am Dienstag",
-    "meaning": "dienstags = on Tuesdays; am Dienstag = on Tuesday",
+    "word": "dienstags",
+    "meaning": "on Tuesdays",
     "level": "A2",
     "pos": "adv.",
     "example_de": "Ich habe dienstags einen Deutschkurs.",
     "example_en": "I have a German course on Tuesdays."
   },
   {
-    "word": "mittwochs, am Mittwoch",
-    "meaning": "mittwochs = on Wednesdays; am Mittwoch = on Wednesday",
+    "word": "mittwochs",
+    "meaning": "on Wednesdays",
     "level": "A2",
     "pos": "adv.",
     "example_de": "Ich habe mittwochs einen Deutschkurs.",
     "example_en": "I have a German course on Wednesdays."
   },
   {
-    "word": "donnerstags, am Donnerstag",
-    "meaning": "donnerstags = on Thursdays; am Donnerstag = on Thursday",
+    "word": "donnerstags",
+    "meaning": "on Thursdays",
     "level": "A2",
     "pos": "adv.",
     "example_de": "Ich habe donnerstags einen Deutschkurs.",
     "example_en": "I have a German course on Thursdays."
   },
   {
-    "word": "freitags, am Freitag",
-    "meaning": "freitags = on Fridays; am Freitag = on Friday",
+    "word": "freitags",
+    "meaning": "on Fridays",
     "level": "A2",
     "pos": "adv.",
     "example_de": "Ich habe freitags einen Deutschkurs.",
     "example_en": "I have a German course on Fridays."
   },
   {
-    "word": "samstags, am Samstag",
-    "meaning": "samstags = on Saturdays; am Samstag = on Saturday",
+    "word": "samstags",
+    "meaning": "on Saturdays",
     "level": "A2",
     "pos": "adv.",
     "example_de": "Ich habe samstags einen Deutschkurs.",
     "example_en": "I have a German course on Saturdays."
   },
   {
-    "word": "sonntags, am Sonntag",
-    "meaning": "sonntags = on Sundays; am Sonntag = on Sunday",
+    "word": "sonntags",
+    "meaning": "on Sundays",
     "level": "A2",
     "pos": "adv.",
     "example_de": "Ich habe sonntags einen Deutschkurs.",
     "example_en": "I have a German course on Sundays."
   },
   {
-    "word": "Arbeitstag/Werktag",
+    "word": "Arbeitstag",
     "meaning": "working day; weekday",
     "level": "A2",
     "pos": "n.",
@@ -13140,7 +12852,7 @@
     "example_en": "Monday is a normal workday for me."
   },
   {
-    "word": "1. erstens",
+    "word": "erstens",
     "meaning": "firstly",
     "level": "A2",
     "pos": "adv.",
@@ -13148,7 +12860,7 @@
     "example_en": "First, we need a plan."
   },
   {
-    "word": "2. zweitens",
+    "word": "zweitens",
     "meaning": "secondly",
     "level": "A2",
     "pos": "adv.",
@@ -13156,7 +12868,7 @@
     "example_en": "Second, we need to check the costs."
   },
   {
-    "word": "3. drittens",
+    "word": "drittens",
     "meaning": "thirdly",
     "level": "A2",
     "pos": "adv.",
@@ -13164,7 +12876,7 @@
     "example_en": "Third, we need more time."
   },
   {
-    "word": "4. viertens",
+    "word": "viertens",
     "meaning": "fourthly",
     "level": "A2",
     "pos": "adv.",
@@ -13204,27 +12916,12 @@
     "example_en": "Not all together. Can you please speak individually?"
   },
   {
-    "word": "klar",
-    "meaning": "sure; of course; clear",
-    "level": "A2",
-    "pos": "adj., interj.",
-    "example_de": "Kommst du mit? – Klar!",
-    "example_en": "Are you coming along? – Of course!"
-  },
-  {
-    "word": "mehr",
-    "meaning": "more",
-    "level": "A2",
-    "pos": "pron.",
-    "example_de": "Dieses Auto kostet 1.000 Euro mehr als das andere.",
-    "example_en": "This car costs 1000 euros more than the other."
-  },
-  {
     "word": "Neujahr",
     "meaning": "New Year's Day",
     "level": "A2",
     "pos": "n.",
     "article": "das",
+    "plural": "(Sg.)",
     "example_de": "Neujahr fällt in diesem Jahr auf einen Mittwoch.",
     "example_en": "New Year's Day falls on a Wednesday this year."
   },
@@ -13234,15 +12931,15 @@
     "level": "A2",
     "pos": "n.",
     "article": "die",
-    "example_de": "Wann hast du Feierabend?",
-    "example_en": "When do you finish work?"
+    "plural": "-n",
+    "example_de": "Vielen Dank für die schöne Feier!",
+    "example_en": "Thank you very much for the lovely celebration!"
   },
   {
     "word": "Geburts-",
     "meaning": "birth- (compound first element)",
     "level": "A2",
-    "pos": "n.",
-    "article": "die",
+    "pos": "phrase",
     "example_de": "Das Geburtsjahr Ihres Sohnes, bitte?",
     "example_en": "Your son's year of birth, please?"
   },
@@ -13275,6 +12972,7 @@
     "meaning": "to change clothes",
     "level": "A2",
     "pos": "v.",
+    "verb_forms": "zieht sich um, hat sich umgezogen",
     "example_de": "Warte bitte, ich muss mich noch umziehen.",
     "example_en": "Please wait, I still need to change clothes."
   }

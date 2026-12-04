@@ -1430,8 +1430,8 @@
         </div>
         <div class="apple-pill-bg rounded-2xl p-3.5 space-y-1.5 text-muted">
           <div><strong class="text-main">Learn New Words:</strong> desbloquea palabras nuevas directamente a Apprentice 1.</div>
-          <div><strong class="text-main">Reviews (EN → DE):</strong> único modo que sube o baja niveles SRS.</div>
-          <div><strong class="text-accent">DE → EN, Der/Die/Das y Free Practice:</strong> practican palabras ya estudiadas sin modificar el SRS.</div>
+          <div><strong class="text-main">Reviews (DE → EN y EN → DE):</strong> repasa solo palabras pendientes y sube o baja niveles SRS.</div>
+          <div><strong class="text-accent">Der/Die/Das y Free Practice:</strong> practican palabras ya estudiadas sin modificar el SRS.</div>
         </div>
       </div>
     </div>
@@ -1773,9 +1773,9 @@
     // =========================================================================
 
     const SEPARABLE_PREFIXES = [
-      'zusammen', 'zurück', 'weiter', 'fern', 'fest', 'nach',
-      'auf', 'aus', 'bei', 'ein', 'her', 'hin', 'los', 'mit', 'vor', 'weg',
-      'ab', 'an', 'zu'
+      'zusammen', 'herunter', 'zurück', 'weiter', 'kennen', 'statt', 'fern', 'fest',
+      'nach', 'teil', 'leid', 'auf', 'aus', 'bei', 'ein', 'her', 'hin', 'los',
+      'mit', 'vor', 'weg', 'weh', 'ab', 'an', 'um', 'zu'
     ];
 
     const INSEPARABLE_EXCEPTIONS = new Set([
@@ -1800,28 +1800,27 @@
     function formatSeparableVerb(wordObj) {
       const pos = (wordObj.pos || '').toLowerCase();
       if (!pos.startsWith('v')) return null;
-      const w = (wordObj.word || '').trim();
+      const raw = (wordObj.word || '').trim();
+      const leadMatch = raw.match(/^(\(sich\)\s+|sich\s+)(.+)$/i);
+      const lead = leadMatch ? leadMatch[1] : '';
+      const w = leadMatch ? leadMatch[2] : raw;
       const lower = w.toLowerCase();
       if (!w || w.includes(' ') || NON_SEPARABLE_VERBS.has(lower)) return null;
 
-      // 1. Check verb_forms first for 100% certainty (e.g., "fängt an", "holt ab", "kauft ein")
       const vf = (wordObj.verb_forms || '').toLowerCase();
       for (const prefix of SEPARABLE_PREFIXES) {
         if (lower.startsWith(prefix) && lower.length > prefix.length + 2) {
-          const splitPattern = new RegExp(`\\b${prefix}(,|\\b)`);
           if (vf && (vf.includes(` ${prefix},`) || vf.includes(` ${prefix} `) || vf.includes(`${prefix}ge`))) {
-            return `${w.slice(0, prefix.length)}·${w.slice(prefix.length)}`;
+            return `${lead}${w.slice(0, prefix.length)}·${w.slice(prefix.length)}`;
           }
         }
       }
 
-      // 2. Fallback heuristic for verbs without verb_forms
       for (const prefix of SEPARABLE_PREFIXES) {
         if (lower.startsWith(prefix)) {
           const rest = lower.slice(prefix.length);
-          // Avoid splitting stems that don't look like valid German infinitives
           if (rest.length >= 4 && (rest.endsWith('en') || rest.endsWith('eln') || rest.endsWith('ern') || rest === 'tun' || rest === 'sein')) {
-            return `${w.slice(0, prefix.length)}·${w.slice(prefix.length)}`;
+            return `${lead}${w.slice(0, prefix.length)}·${w.slice(prefix.length)}`;
           }
         }
       }
@@ -1964,7 +1963,6 @@
         if (!getGenderColorKey(wordObj)) issues.push('missing article');
         if (!wordObj.plural) issues.push('missing plural');
       }
-      if (cat === 'VERB' && !wordObj.verb_forms) issues.push('missing verb forms');
       return issues;
     }
 
@@ -2106,15 +2104,21 @@
         // EN -> DE
         const w = (wordObj.word || '').trim();
         const art = (wordObj.article || '').trim();
-        const nWord = normalizeAnswer(w, true);
-        if (nWord) {
-          set.add(nWord);
-          set.add(foldGermanAscii(nWord));
-        }
+        const addDe = (str) => {
+          const n = normalizeAnswer(str, true);
+          if (n) {
+            set.add(n);
+            set.add(foldGermanAscii(n));
+          }
+        };
+        addDe(w);
+        const noParens = w.replace(/\([^)]*\)/g, '').trim();
+        addDe(noParens);
+        const noSich = noParens.replace(/^(sich|jemanden)\s+/i, '').trim();
+        addDe(noSich);
         if (art) {
-          const withArt = normalizeAnswer(`${art} ${w}`, true);
-          set.add(withArt);
-          set.add(foldGermanAscii(withArt));
+          addDe(`${art} ${w}`);
+          addDe(`${art} ${noParens}`);
         }
       }
 
@@ -2534,25 +2538,21 @@
       // Due, Studied & New summary (strictly separated)
       const { due, overdue, fresh } = getDueAndNewPools();
       const studiedInFilter = getFilteredVocab().filter((w) => (app.progress[w.id]?.stage || 0) >= 1);
-      const isEnDe = app.settings.direction === 'EN_DE';
-      const reviewPoolCount = isEnDe ? due.length : studiedInFilter.length;
       const learnBatchCount = Math.min(fresh.length, app.settings.newPerDay);
 
       document.getElementById('studyModeBadge').textContent = app.settings.inputMode === 'typing' ? 'Typing' : 'Flip';
       const srsBadge = document.getElementById('reviewSrsBadge');
-      srsBadge.textContent = isEnDe ? 'Updates SRS' : 'No SRS impact';
-      srsBadge.style.color = isEnDe ? 'var(--accent)' : 'var(--text-secondary)';
+      srsBadge.textContent = 'Updates SRS';
+      srsBadge.style.color = 'var(--accent)';
 
-      document.getElementById('dueCountNumber').textContent = String(reviewPoolCount);
-      document.getElementById('dueSummaryText').textContent = isEnDe
-        ? `${due.length} due now · ${studiedInFilter.length} studying`
-        : `${studiedInFilter.length} studied words · Practice DE → EN`;
+      document.getElementById('dueCountNumber').textContent = String(due.length);
+      document.getElementById('dueSummaryText').textContent = `${due.length} due now · ${studiedInFilter.length} studying`;
 
       const startBtn = document.getElementById('startStudyBtn');
       const startLabel = document.getElementById('startStudyBtnLabel');
-      if (reviewPoolCount > 0) {
-        const count = Math.min(reviewPoolCount, app.settings.sessionSize);
-        startLabel.textContent = isEnDe ? `Start Reviews (${count} cards)` : `Practice DE → EN (${count} cards)`;
+      if (due.length > 0) {
+        const count = Math.min(due.length, app.settings.sessionSize);
+        startLabel.textContent = `Start Reviews (${count} cards)`;
         startBtn.style.opacity = '1';
       } else if (studiedInFilter.length === 0) {
         startLabel.textContent = 'Unlock Words in Learn First';
@@ -2617,24 +2617,18 @@
         }
         queue = shuffleArray(studied).slice(0, app.settings.sessionSize);
       } else {
-        // mode === 'review' (studied words ONLY)
+        // mode === 'review' (due review words ONLY, for both DE -> EN and EN -> DE)
         const { due } = getDueAndNewPools();
         const studied = filtered.filter((w) => (app.progress[w.id]?.stage || 0) >= 1);
         if (studied.length === 0) {
           showToast('Unlock words in Learn New Words first');
           return;
         }
-        if (app.settings.direction === 'EN_DE') {
-          if (due.length === 0) {
-            startStudySession('free');
-            return;
-          }
-          queue = shuffleArray(due).slice(0, app.settings.sessionSize);
-        } else {
-          // DE -> EN: studied words, no SRS impact
-          const rest = studied.filter((w) => !due.includes(w));
-          queue = [...shuffleArray(due), ...shuffleArray(rest)].slice(0, app.settings.sessionSize);
+        if (due.length === 0) {
+          startStudySession('free');
+          return;
         }
+        queue = shuffleArray(due).slice(0, app.settings.sessionSize);
       }
 
       app.session = {
@@ -2659,9 +2653,6 @@
         freeTag.classList.remove('hidden');
       } else if (mode === 'free') {
         freeTag.textContent = 'Free Practice · No SRS impact';
-        freeTag.classList.remove('hidden');
-      } else if (app.settings.direction === 'DE_EN') {
-        freeTag.textContent = 'DE → EN · No SRS impact';
         freeTag.classList.remove('hidden');
       } else {
         freeTag.classList.add('hidden');
@@ -2924,6 +2915,9 @@
         const pluralStr = formatPlural(wordObj);
         chips.push(`<span class="px-2.5 py-1 rounded-lg apple-pill-bg text-main font-medium">Pl: ${escapeHtml(pluralStr)}</span>`);
       }
+      if (wordObj.fem) {
+        chips.push(`<span class="px-2.5 py-1 rounded-lg gender-die-pill font-medium">Fem: ${escapeHtml(wordObj.fem)}</span>`);
+      }
       const sep = formatSeparableVerb(wordObj);
       if (sep) {
         chips.push(`<span class="px-2.5 py-1 rounded-lg bg-accent-soft text-accent font-semibold">Separable: ${escapeHtml(sep)}</span>`);
@@ -2984,7 +2978,7 @@
         app.session.completedCount++;
 
         // Update SRS only in Reviews with EN -> DE
-        if (app.session.mode === 'review' && app.settings.direction === 'EN_DE') {
+        if (app.session.mode === 'review') {
           const wasNew = prog.stage === 0;
           const oldStage = prog.stage;
 
@@ -3030,7 +3024,7 @@
         playSound('wrong');
 
         // Drop SRS stage (WaniKani penalty: -2 if Guru+, -1 otherwise, min 1)
-        if (app.session.mode === 'review' && app.settings.direction === 'EN_DE') {
+        if (app.session.mode === 'review') {
           const oldStage = prog.stage;
           const penalty = oldStage >= 5 ? 2 : 1;
           const newStage = oldStage === 0 ? 1 : Math.max(1, oldStage - penalty);
@@ -3374,6 +3368,7 @@
       // Grammar chips
       const gChips = [];
       if (w.plural) gChips.push(`<span class="px-2.5 py-1 rounded-lg apple-pill-bg text-main font-medium">Plural: ${escapeHtml(formatPlural(w))}</span>`);
+      if (w.fem) gChips.push(`<span class="px-2.5 py-1 rounded-lg gender-die-pill font-medium">Fem: ${escapeHtml(w.fem)}</span>`);
       if (w.verb_forms) gChips.push(`<span class="px-2.5 py-1 rounded-lg apple-pill-bg text-main font-medium">${escapeHtml(w.verb_forms)}</span>`);
       document.getElementById('inspectGrammar').innerHTML = gChips.join('');
 
@@ -3446,6 +3441,7 @@
           pos,
           article,
           plural,
+          fem: cleanText(raw.fem || ''),
           verb_forms: cleanText(raw.verb_forms || ''),
           example_de: cleanText(raw.example_de || ''),
           example_en: cleanText(raw.example_en || ''),
