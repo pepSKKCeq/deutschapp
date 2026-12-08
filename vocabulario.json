@@ -20,7 +20,7 @@
     "meaning": "to offer",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "bietet an, hat angeboten",
+    "verb_forms": "bietet an, bot an, hat angeboten",
     "example_de": "Was darf ich dir anbieten?",
     "example_en": "What can I offer you?"
   },
@@ -47,7 +47,7 @@
     "meaning": "to hand in; to hand over; to deliver",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "gibt ab, hat abgegeben",
+    "verb_forms": "gibt ab, gab ab, hat abgegeben",
     "example_de": "Ich muss meine Schlüssel abgeben.",
     "example_en": "I have to hand over my keys."
   },
@@ -82,7 +82,7 @@
     "meaning": "to start; to begin",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "fängt an, hat angefangen",
+    "verb_forms": "fängt an, fing an, hat angefangen",
     "example_de": "Hier fängt die Bahnhofstraße an.",
     "example_en": "This is where the Bahnhofstraße starts."
   },
@@ -101,7 +101,7 @@
     "meaning": "to arrive",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "kommt an, ist angekommen",
+    "verb_forms": "kommt an, kam an, ist angekommen",
     "example_de": "Wann kommt dieser Zug in Hamburg an?",
     "example_en": "When does this train arrive in Hamburg?"
   },
@@ -164,7 +164,7 @@
     "meaning": "to call; to phone",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "ruft an, hat angerufen",
+    "verb_forms": "ruft an, rief an, hat angerufen",
     "example_de": "Kann man Sie anrufen?",
     "example_en": "Can people call you?"
   },
@@ -233,7 +233,7 @@
     "meaning": "to depart",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "fährt ab, ist abgefahren",
+    "verb_forms": "fährt ab, fuhr ab, ist abgefahren",
     "example_de": "Wir fahren um zwölf Uhr ab.",
     "example_en": "We leave at twelve o'clock."
   },
@@ -272,7 +272,7 @@
     "meaning": "to be (switched) on; to be on",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "ist an, ist an gewesen",
+    "verb_forms": "ist an, war an, ist an gewesen",
     "example_de": "Heute Nacht war das Licht an.",
     "example_en": "The light was on last night."
   },
@@ -309,7 +309,7 @@
     "meaning": "to get dressed",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "zieht (sich) an, hat (sich) angezogen",
+    "verb_forms": "zieht (sich) an, zog (sich) an, hat (sich) angezogen",
     "example_de": "Ich muss mich noch anziehen.",
     "example_en": "I still need to get dressed."
   },
@@ -439,7 +439,7 @@
     "meaning": "to get up",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "steht auf, ist aufgestanden",
+    "verb_forms": "steht auf, stand auf, ist aufgestanden",
     "example_de": "Ich muss immer um vier Uhr aufstehen.",
     "example_en": "I always need to get up at 4 am."
   },
@@ -561,7 +561,7 @@
     "meaning": "to look",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "sieht aus, hat ausgesehen",
+    "verb_forms": "sieht aus, sah aus, hat ausgesehen",
     "example_de": "Das sieht schön aus.",
     "example_en": "That looks beautiful."
   },
@@ -570,7 +570,7 @@
     "meaning": "to be (switched) off; to be out",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "ist aus, ist aus gewesen",
+    "verb_forms": "ist aus, war aus, ist aus gewesen",
     "example_de": "Das Licht ist aus.",
     "example_en": "The light is off."
   },
@@ -579,7 +579,7 @@
     "meaning": "to get off",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "steigt aus, ist ausgestiegen",
+    "verb_forms": "steigt aus, stieg aus, ist ausgestiegen",
     "example_de": "Wo muss ich aussteigen?",
     "example_en": "Where do I need to alight?"
   },
@@ -598,7 +598,7 @@
     "meaning": "to take off; to move out",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "zieht (sich) aus, hat (sich) ausgezogen",
+    "verb_forms": "zieht (sich) aus, zog (sich) aus, hat (sich) ausgezogen",
     "example_de": "Zieh die Schuhe aus, bitte!",
     "example_en": "Please take off your shoes!"
   },
@@ -798,7 +798,7 @@
     "meaning": "to begin; to commence",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "beginnt, hat begonnen",
+    "verb_forms": "beginnt, begann, hat begonnen",
     "example_de": "Das Spiel beginnt um 15.30 Uhr.",
     "example_en": "The game begins at 3:30 pm."
   },
@@ -870,7 +870,7 @@
     "meaning": "to get; to receive",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "bekommt, hat bekommen",
+    "verb_forms": "bekommt, bekam, hat bekommen",
     "example_de": "Haben Sie meinen Brief bekommen?",
     "example_en": "Did you receive my letter?"
   },
@@ -1035,7 +1035,7 @@
     "meaning": "to ask someone; to request",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "bittet, hat gebeten",
+    "verb_forms": "bittet, bat, hat gebeten",
     "example_de": "Darf ich Sie um etwas bitten?",
     "example_en": "May I ask something of you?"
   },
@@ -1052,7 +1052,7 @@
     "meaning": "to stay",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "bleibt, ist geblieben",
+    "verb_forms": "bleibt, blieb, ist geblieben",
     "example_de": "Ich bleibe heute zu Hause.",
     "example_en": "I'm staying home today."
   },
@@ -1109,6 +1109,7 @@
     "meaning": "to need",
     "level": "A1",
     "pos": "v.",
+    "konj2": "bräuchte",
     "example_de": "Brauchst du die Zeitung noch?",
     "example_en": "Do you still need the newspaper?"
   },
@@ -1145,7 +1146,7 @@
     "meaning": "to bring; to take",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "bringt, hat gebracht",
+    "verb_forms": "bringt, brachte, hat gebracht",
     "example_de": "Bringen Sie mir bitte noch einen Kaffee!",
     "example_en": "Please bring me another coffee!"
   },
@@ -1517,7 +1518,8 @@
     "meaning": "to be allowed",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "darf, hat gedurft",
+    "verb_forms": "darf, durfte, hat gedurft",
+    "konj2": "dürfte",
     "example_de": "Sie dürfen hier nicht rauchen.",
     "example_en": "You are not allowed to smoke here."
   },
@@ -1637,7 +1639,7 @@
     "meaning": "to invite; treat",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "lädt ein, hat eingeladen",
+    "verb_forms": "lädt ein, lud ein, hat eingeladen",
     "example_de": "Darf ich Sie zu einem Kaffee einladen?",
     "example_en": "May I treat you to a coffee?"
   },
@@ -1664,7 +1666,7 @@
     "meaning": "to get on (board)",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "steigt ein, ist eingestiegen",
+    "verb_forms": "steigt ein, stieg ein, ist eingestiegen",
     "example_de": "Schnell, steig ein, der Zug fährt gleich.",
     "example_en": "Quick, get on, the train is about to leave!"
   },
@@ -1724,7 +1726,7 @@
     "meaning": "to recommend",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "empfiehlt, hat empfohlen",
+    "verb_forms": "empfiehlt, empfahl, hat empfohlen",
     "example_de": "Welchen Wein können Sie mir empfehlen?",
     "example_en": "Which wine can you recommend to me?"
   },
@@ -1830,7 +1832,7 @@
     "meaning": "to eat",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "isst, hat gegessen",
+    "verb_forms": "isst, aß, hat gegessen",
     "example_de": "Was gibt es zu essen?",
     "example_en": "What is there to eat?"
   },
@@ -1857,7 +1859,7 @@
     "meaning": "to go or travel by vehicle; to drive",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "fährt, ist gefahren",
+    "verb_forms": "fährt, fuhr, ist gefahren",
     "example_de": "Ich fahre mit dem Auto zur Arbeit.",
     "example_en": "I go to work by car."
   },
@@ -2001,7 +2003,7 @@
     "meaning": "to watch TV",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "sieht fern, hat ferngesehen",
+    "verb_forms": "sieht fern, sah fern, hat ferngesehen",
     "example_de": "Wollen wir heute Abend mal fernsehen?",
     "example_en": "Shall we watch TV this evening?"
   },
@@ -2048,7 +2050,8 @@
     "meaning": "to find",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "findet, hat gefunden",
+    "verb_forms": "findet, fand, hat gefunden",
+    "konj2": "fände",
     "example_de": "Wir müssen den Schlüssel finden.",
     "example_en": "We must find the key."
   },
@@ -2097,7 +2100,7 @@
     "meaning": "to fly",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "fliegt, ist geflogen",
+    "verb_forms": "fliegt, flog, ist geflogen",
     "example_de": "Ich fliege nicht gern. Deshalb fahre ich mit dem Zug.",
     "example_en": "I don't like flying. That's why I take the train."
   },
@@ -2106,7 +2109,7 @@
     "meaning": "to depart (by air)",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "fliegt ab, ist abgeflogen",
+    "verb_forms": "fliegt ab, flog ab, ist abgeflogen",
     "example_de": "Wann fliegst du ab?",
     "example_en": "When do you depart?"
   },
@@ -2322,7 +2325,8 @@
     "meaning": "to give",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "gibt, hat gegeben",
+    "verb_forms": "gibt, gab, hat gegeben",
+    "konj2": "gäbe",
     "example_de": "Kannst du mir bitte deinen Kugelschreiber geben?",
     "example_en": "Can you give me your pen, please?"
   },
@@ -2369,7 +2373,7 @@
     "meaning": "to appeal to; to be pleasing to",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "gefällt, hat gefallen",
+    "verb_forms": "gefällt, gefiel, hat gefallen",
     "example_de": "Das gefällt mir.",
     "example_en": "I like that."
   },
@@ -2386,7 +2390,8 @@
     "meaning": "to work/function; to go; to be okay",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "geht, ist gegangen",
+    "verb_forms": "geht, ging, ist gegangen",
+    "konj2": "ginge",
     "example_de": "Ich weiß nicht, wie das geht.",
     "example_en": "I don’t know how it works./I don't know how to do that."
   },
@@ -2525,7 +2530,7 @@
     "meaning": "to win",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "gewinnt, hat gewonnen",
+    "verb_forms": "gewinnt, gewann, hat gewonnen",
     "example_de": "Wer gewinnt das Spiel?",
     "example_en": "Who is winning the game?"
   },
@@ -2727,7 +2732,8 @@
     "meaning": "to have",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "hat, hat gehabt",
+    "verb_forms": "hat, hatte, hat gehabt",
+    "konj2": "hätte",
     "example_de": "Ich habe ein neues Auto.",
     "example_en": "I have a new car."
   },
@@ -2774,7 +2780,7 @@
     "meaning": "to stop; to hold",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "hält, hat gehalten",
+    "verb_forms": "hält, hielt, hat gehalten",
     "example_de": "Dieser Zug hält nicht in Rüdesheim.",
     "example_en": "This train does not stop in Rüdesheim."
   },
@@ -2872,7 +2878,7 @@
     "meaning": "to be called",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "heißt, hat geheißen",
+    "verb_forms": "heißt, hieß, hat geheißen",
     "example_de": "Ich heiße Charlotte Meier.",
     "example_en": "I’m called Charlotte Meier."
   },
@@ -2881,7 +2887,7 @@
     "meaning": "to help",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "hilft, hat geholfen",
+    "verb_forms": "hilft, half, hat geholfen",
     "example_de": "Können Sie mir helfen, bitte?",
     "example_en": "Can you help me, please?"
   },
@@ -3251,7 +3257,7 @@
     "meaning": "to know or be familiar with a person/place",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "kennt, hat gekannt",
+    "verb_forms": "kennt, kannte, hat gekannt",
     "example_de": "Kennen Sie diese Frau? – Nein, leider nicht.",
     "example_en": "Do you know this woman? - No, unfortunately not."
   },
@@ -3373,7 +3379,8 @@
     "meaning": "to come",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "kommt, ist gekommen",
+    "verb_forms": "kommt, kam, ist gekommen",
+    "konj2": "käme",
     "example_de": "Woher kommen Sie? – Aus Frankreich.",
     "example_en": "Where are you from? – From France."
   },
@@ -3382,7 +3389,8 @@
     "meaning": "to be able to",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "kann, hat gekonnt",
+    "verb_forms": "kann, konnte, hat gekonnt",
+    "konj2": "könnte",
     "example_de": "Ich kann Deutsch und Russisch.",
     "example_en": "I can speak German and Russian."
   },
@@ -3572,7 +3580,7 @@
     "meaning": "to walk; to run",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "läuft, ist gelaufen",
+    "verb_forms": "läuft, lief, ist gelaufen",
     "example_de": "Ich möchte nicht Auto fahren, ich möchte laufen.",
     "example_en": "I don’t want to go by car, I want to walk."
   },
@@ -3676,7 +3684,7 @@
     "meaning": "to read",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "liest, hat gelesen",
+    "verb_forms": "liest, las, hat gelesen",
     "example_de": "Ich lese ein Buch von García Márquez.",
     "example_en": "I’m reading a book by García Márquez."
   },
@@ -3755,7 +3763,7 @@
     "meaning": "to lie; to be located",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "liegt, hat gelegen",
+    "verb_forms": "liegt, lag, hat gelegen",
     "example_de": "Um neun Uhr liegt Judith noch im Bett.",
     "example_en": "At 9 am Judith is still (lying) in bed."
   },
@@ -3945,7 +3953,7 @@
     "meaning": "to bring along",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "bringt mit, hat mitgebracht",
+    "verb_forms": "bringt mit, brachte mit, hat mitgebracht",
     "example_de": "Ich gehe einkaufen. Soll ich dir was mitbringen?",
     "example_en": "I am going shopping. Do you want me to bring you something?"
   },
@@ -3954,7 +3962,7 @@
     "meaning": "to come with",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "kommt mit, ist mitgekommen",
+    "verb_forms": "kommt mit, kam mit, ist mitgekommen",
     "example_de": "Ich gehe ins Kino. Kommst du mit?",
     "example_en": "I am going to the movie theater. Are you coming with me?"
   },
@@ -3971,7 +3979,7 @@
     "meaning": "to take with",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "nimmt mit, hat mitgenommen",
+    "verb_forms": "nimmt mit, nahm mit, hat mitgenommen",
     "example_de": "Nehmen wir meine Schwester ins Kino mit?",
     "example_en": "Are we taking my sister with us to the movie theater?"
   },
@@ -4000,7 +4008,7 @@
     "meaning": "would like to",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "möchte, hat gewollt",
+    "verb_forms": "möchte, wollte, hat gewollt",
     "example_de": "Was möchten Sie trinken?",
     "example_en": "What would you like to drink?"
   },
@@ -4009,7 +4017,8 @@
     "meaning": "to like",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "mag, hat gemocht",
+    "verb_forms": "mag, mochte, hat gemocht",
+    "konj2": "möchte",
     "example_de": "Magst du Kaffee oder Tee?",
     "example_en": "Do you like coffee or tea?"
   },
@@ -4062,7 +4071,8 @@
     "meaning": "to have to",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "muss, hat gemusst",
+    "verb_forms": "muss, musste, hat gemusst",
+    "konj2": "müsste",
     "example_de": "Ich muss jeden Tag von 8 Uhr bis 18 Uhr arbeiten.",
     "example_en": "I have to work from 8 am to 6 pm every day."
   },
@@ -4107,7 +4117,7 @@
     "meaning": "to have (food/drink); to take",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "nimmt, hat genommen",
+    "verb_forms": "nimmt, nahm, hat genommen",
     "example_de": "Heute gibt es Hähnchen. Das nehme ich.",
     "example_en": "Today we have chicken. I'll take that."
   },
@@ -4478,7 +4488,7 @@
     "meaning": "to cycle",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "fährt Rad, ist Rad gefahren",
+    "verb_forms": "fährt Rad, fuhr Rad, ist Rad gefahren",
     "example_de": "Das Kind kann schon Rad fahren.",
     "example_en": "The child can already ride a bike."
   },
@@ -4551,7 +4561,7 @@
     "meaning": "to travel",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "reist, ist gereist",
+    "verb_forms": "reist, reiste, ist gereist",
     "example_de": "Ich reise gern.",
     "example_en": "I like to travel."
   },
@@ -4636,7 +4646,7 @@
     "meaning": "to smell",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "riecht, hat gerochen",
+    "verb_forms": "riecht, roch, hat gerochen",
     "example_de": "Dieser Wein riecht gut.",
     "example_en": "This wine smells good."
   },
@@ -4721,7 +4731,7 @@
     "meaning": "to shine",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "scheint, hat geschienen",
+    "verb_forms": "scheint, schien, hat geschienen",
     "example_de": "Die Sonne scheint.",
     "example_en": "The sun is shining."
   },
@@ -4758,7 +4768,7 @@
     "meaning": "to sleep",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "schläft, hat geschlafen",
+    "verb_forms": "schläft, schlief, hat geschlafen",
     "example_de": "Ich schlafe meistens acht Stunden.",
     "example_en": "I usually sleep for eight hours."
   },
@@ -4775,7 +4785,7 @@
     "meaning": "to close",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "schließt, hat geschlossen",
+    "verb_forms": "schließt, schloss, hat geschlossen",
     "example_de": "Bitte, schließen Sie die Tür.",
     "example_en": "Please close the door."
   },
@@ -4854,7 +4864,7 @@
     "meaning": "to write",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "schreibt, hat geschrieben",
+    "verb_forms": "schreibt, schrieb, hat geschrieben",
     "example_de": "Er schreibt jeden Tag fünfzig E-Mails.",
     "example_en": "He writes fifty emails a day."
   },
@@ -4912,7 +4922,7 @@
     "meaning": "to swim",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "schwimmt, ist geschwommen",
+    "verb_forms": "schwimmt, schwamm, ist geschwommen",
     "example_de": "Ich schwimme jeden Tag einen Kilometer.",
     "example_en": "I swim a kilometer every day."
   },
@@ -4941,7 +4951,7 @@
     "meaning": "to see",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "sieht, hat gesehen",
+    "verb_forms": "sieht, sah, hat gesehen",
     "example_de": "Ich kann dich nicht sehen.",
     "example_en": "I can’t see you."
   },
@@ -4968,7 +4978,8 @@
     "meaning": "to be",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "ist, ist gewesen",
+    "verb_forms": "ist, war, ist gewesen",
+    "konj2": "wäre",
     "example_de": "Herr Müller ist in seinem Zimmer.",
     "example_en": "Mr. Müller is in his room."
   },
@@ -4977,7 +4988,7 @@
     "meaning": "to be open",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "ist auf, ist auf gewesen",
+    "verb_forms": "ist auf, war auf, ist auf gewesen",
     "example_de": "Du brauchst den Schlüssel nicht. Die Wohnung ist auf.",
     "example_en": "You don't need the key. The apartment is unlocked."
   },
@@ -4986,7 +4997,7 @@
     "meaning": "to be gone",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "ist weg, ist weg gewesen",
+    "verb_forms": "ist weg, war weg, ist weg gewesen",
     "example_de": "Herr Meier ist schon weg.",
     "example_en": "Mr Meier is already gone."
   },
@@ -4995,7 +5006,7 @@
     "meaning": "to be closed",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "ist zu, ist zu gewesen",
+    "verb_forms": "ist zu, war zu, ist zu gewesen",
     "example_de": "Die Tür ist zu.",
     "example_en": "The door is closed."
   },
@@ -5036,7 +5047,7 @@
     "meaning": "to sit",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "sitzt, hat gesessen",
+    "verb_forms": "sitzt, saß, hat gesessen",
     "example_de": "Wo sitzen Sie?",
     "example_en": "Where are you sitting?"
   },
@@ -5082,7 +5093,8 @@
     "meaning": "should",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "soll, hat gesollt",
+    "verb_forms": "soll, sollte, hat gesollt",
+    "konj2": "sollte",
     "example_de": "Soll ich kommen?",
     "example_en": "Should I come?"
   },
@@ -5155,7 +5167,7 @@
     "meaning": "to speak",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "spricht, hat gesprochen",
+    "verb_forms": "spricht, sprach, hat gesprochen",
     "example_de": "Kann ich (mit) Herrn Klein sprechen?",
     "example_en": "Can I speak with Mr Klein?"
   },
@@ -5174,7 +5186,7 @@
     "meaning": "to stand; to be written; to be located",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "steht, hat gestanden",
+    "verb_forms": "steht, stand, hat gestanden",
     "example_de": "Ich glaube es nicht, aber es steht in der Zeitung.",
     "example_en": "I don’t believe it, but it says so in the paper."
   },
@@ -5440,7 +5452,7 @@
     "meaning": "to meet",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "trifft (sich), hat (sich) getroffen",
+    "verb_forms": "trifft (sich), traf (sich), hat (sich) getroffen",
     "example_de": "Ich treffe in der Stadt einen Kollegen.",
     "example_en": "I am meeting a colleague in town."
   },
@@ -5459,7 +5471,7 @@
     "meaning": "to drink",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "trinkt, hat getrunken",
+    "verb_forms": "trinkt, trank, hat getrunken",
     "example_de": "Möchtest du etwas trinken?",
     "example_en": "Would you like something to drink?"
   },
@@ -5476,7 +5488,8 @@
     "meaning": "to do",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "tut, hat getan",
+    "verb_forms": "tut, tat, hat getan",
+    "konj2": "täte",
     "example_de": "Ich habe noch etwas zu tun.",
     "example_en": "I still have something to do."
   },
@@ -5501,7 +5514,7 @@
     "meaning": "to transfer",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "überweist, hat überwiesen",
+    "verb_forms": "überweist, überwies, hat überwiesen",
     "example_de": "Sie können das Geld auch überweisen.",
     "example_en": "You can also transfer the money."
   },
@@ -5528,7 +5541,7 @@
     "meaning": "to move (residence)",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "zieht um, ist umgezogen",
+    "verb_forms": "zieht um, zog um, ist umgezogen",
     "example_de": "Nächsten Monat ziehen wir um.",
     "example_en": "Next month we are moving."
   },
@@ -5579,7 +5592,7 @@
     "meaning": "to sign",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "unterschreibt, hat unterschrieben",
+    "verb_forms": "unterschreibt, unterschrieb, hat unterschrieben",
     "example_de": "Wo muss ich unterschreiben?",
     "example_en": "Where do I need to sign?"
   },
@@ -5691,7 +5704,7 @@
     "meaning": "to understand",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "versteht, hat verstanden",
+    "verb_forms": "versteht, verstand, hat verstanden",
     "example_de": "Können Sie mich verstehen?",
     "example_en": "Can you understand me?"
   },
@@ -5781,7 +5794,7 @@
     "meaning": "to hike",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "wandert, ist gewandert",
+    "verb_forms": "wandert, wanderte, ist gewandert",
     "example_de": "Wir wandern um den Chiemsee.",
     "example_en": "We are hiking around the Chiem lake."
   },
@@ -5830,7 +5843,7 @@
     "meaning": "to wash",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "wäscht (sich), hat (sich) gewaschen",
+    "verb_forms": "wäscht (sich), wusch (sich), hat (sich) gewaschen",
     "example_de": "Wo kann ich mir die Hände waschen?",
     "example_en": "Where can I wash my hands?"
   },
@@ -5849,7 +5862,7 @@
     "meaning": "to hurt",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "tut weh, hat wehgetan",
+    "verb_forms": "tut weh, tat weh, hat wehgetan",
     "example_de": "Ich muss zum Arzt. Mein Bein tut weh.",
     "example_en": "I have to go to the doctor. My leg hurts."
   },
@@ -5926,7 +5939,8 @@
     "meaning": "to become",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "wird, ist geworden",
+    "verb_forms": "wird, wurde, ist geworden",
+    "konj2": "würde",
     "example_de": "Mein Sohn will Arzt werden.",
     "example_en": "My son wants to become a doctor."
   },
@@ -6019,7 +6033,8 @@
     "meaning": "to know a fact",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "weiß, hat gewusst",
+    "verb_forms": "weiß, wusste, hat gewusst",
+    "konj2": "wüsste",
     "example_de": "Weißt du, wie er heißt?",
     "example_en": "Do you know what he is called?"
   },
@@ -6070,7 +6085,8 @@
     "meaning": "to want",
     "level": "A1",
     "pos": "v.",
-    "verb_forms": "will, hat gewollt",
+    "verb_forms": "will, wollte, hat gewollt",
+    "konj2": "wollte",
     "example_de": "Wollen Sie einen Kaffee trinken?",
     "example_en": "Do you want to get a coffee?"
   },
@@ -6992,7 +7008,7 @@
     "meaning": "to lock; to finish; to complete",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "schließt ab, hat abgeschlossen",
+    "verb_forms": "schließt ab, schloss ab, hat abgeschlossen",
     "example_de": "Hast du die Tür abgeschlossen?",
     "example_en": "Did you lock the door?"
   },
@@ -7045,7 +7061,7 @@
     "meaning": "to look at; to watch",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "sieht an, hat angesehen",
+    "verb_forms": "sieht an, sah an, hat angesehen",
     "example_de": "Darf ich eure Urlaubsfotos ansehen?",
     "example_en": "Can I view your vacation photos?"
   },
@@ -7120,7 +7136,7 @@
     "meaning": "to spend",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "gibt aus, hat ausgegeben",
+    "verb_forms": "gibt aus, gab aus, hat ausgegeben",
     "example_de": "Agata gibt viel Geld für Bücher aus.",
     "example_en": "Agata is spending a lot of money on books."
   },
@@ -7139,7 +7155,7 @@
     "meaning": "to go out; to go off",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "geht aus, ist ausgegangen",
+    "verb_forms": "geht aus, ging aus, ist ausgegangen",
     "example_de": "Gehen wir am Freitag zusammen aus?",
     "example_en": "Are we going out on Friday together?"
   },
@@ -7212,7 +7228,7 @@
     "meaning": "to pronounce",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "spricht aus, hat ausgesprochen",
+    "verb_forms": "spricht aus, sprach aus, hat ausgesprochen",
     "example_de": "Wie spricht man das Wort aus?",
     "example_en": "How do you pronounce the word?"
   },
@@ -7247,7 +7263,7 @@
     "meaning": "to deliver; to carry out",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "trägt aus, hat ausgetragen",
+    "verb_forms": "trägt aus, trug aus, hat ausgetragen",
     "example_de": "Er trägt jeden Morgen die Zeitung aus.",
     "example_en": "He delivers the newspaper every morning."
   },
@@ -7283,7 +7299,7 @@
     "meaning": "to bake",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "bäckt/backt, hat gebacken",
+    "verb_forms": "bäckt/backt, backte/buk, hat gebacken",
     "example_de": "Wenn du kommst, backe ich einen Kuchen.",
     "example_en": "When you come, I bake a cake."
   },
@@ -7328,7 +7344,7 @@
     "meaning": "to advise",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "berät, hat beraten",
+    "verb_forms": "berät, beriet, hat beraten",
     "example_de": "Unsere Sekretärin berät Sie gern, wenn Sie Fragen haben.",
     "example_en": "Our secretary will be happy to advise you if you have any questions."
   },
@@ -7409,7 +7425,7 @@
     "meaning": "to describe",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "beschreibt, hat beschrieben",
+    "verb_forms": "beschreibt, beschrieb, hat beschrieben",
     "example_de": "Kannst du mir den Weg zum Bahnhof beschreiben?",
     "example_en": "Can you describe the way to the station?"
   },
@@ -7482,7 +7498,7 @@
     "meaning": "to pass; to consist of",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "besteht, hat bestanden",
+    "verb_forms": "besteht, bestand, hat bestanden",
     "example_de": "Ich habe die Prüfung bestanden!",
     "example_en": "I passed the exam!"
   },
@@ -7531,7 +7547,7 @@
     "meaning": "to fry",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "brät, hat gebraten",
+    "verb_forms": "brät, briet, hat gebraten",
     "example_de": "Braten Sie das Fleisch in etwas Öl!",
     "example_en": "Fry the meat in a little oil!"
   },
@@ -7540,7 +7556,7 @@
     "meaning": "to apply for something",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "bewirbt sich, hat sich beworben",
+    "verb_forms": "bewirbt sich, bewarb sich, hat sich beworben",
     "example_de": "Ich möchte mich um diese Stelle bewerben.",
     "example_en": "I would like to apply for this position."
   },
@@ -7651,7 +7667,7 @@
     "meaning": "to think",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "denkt, hat gedacht",
+    "verb_forms": "denkt, dachte, hat gedacht",
     "example_de": "Ich denke, du hast recht.",
     "example_en": "I think you are right."
   },
@@ -7756,7 +7772,7 @@
     "meaning": "to be against",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "ist dagegen, ist dagegen gewesen",
+    "verb_forms": "ist dagegen, war dagegen, ist dagegen gewesen",
     "example_de": "Ich bin dafür/dagegen.",
     "example_en": "I'm for/against."
   },
@@ -7857,7 +7873,7 @@
     "meaning": "to enter one's name/details",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "trägt (sich) ein, hat (sich) eingetragen",
+    "verb_forms": "trägt (sich) ein, trug (sich) ein, hat (sich) eingetragen",
     "example_de": "Tragen Sie sich bitte in diese Liste ein!",
     "example_en": "Please enter your name on this list."
   },
@@ -7866,7 +7882,7 @@
     "meaning": "to agree",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "ist einverstanden, ist einverstanden gewesen",
+    "verb_forms": "ist einverstanden, war einverstanden, ist einverstanden gewesen",
     "example_de": "Als Termin schlage ich den 11. Juni vor. - Gut, (ich bin) einverstanden.",
     "example_en": "I suggest June 11th as the date. - Well, (I agree)."
   },
@@ -7901,7 +7917,7 @@
     "meaning": "to move in",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "zieht ein, ist eingezogen",
+    "verb_forms": "zieht ein, zog ein, ist eingezogen",
     "example_de": "Im Juni ziehen unsere neuen Nachbarn ein.",
     "example_en": "In June our new neighbors move in."
   },
@@ -8007,7 +8023,7 @@
     "meaning": "to have a cold",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "ist erkältet, ist erkältet gewesen",
+    "verb_forms": "ist erkältet, war erkältet, ist erkältet gewesen",
     "example_de": "Lisa ist erkältet. Sie kann heute nicht zur Schule gehen.",
     "example_en": "Lisa's got a cold. She cannot go to school today."
   },
@@ -8172,7 +8188,7 @@
     "meaning": "to fall",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "fällt, ist gefallen",
+    "verb_forms": "fällt, fiel, ist gefallen",
     "example_de": "Pass auf, das Glas fällt gleich vom Tisch.",
     "example_en": "Watch out, the glass is about to fall off the table."
   },
@@ -8181,7 +8197,7 @@
     "meaning": "to be fit",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "ist fit, ist fit gewesen",
+    "verb_forms": "ist fit, war fit, ist fit gewesen",
     "example_de": "Tom will fit sein. Er geht jeden Tag ins Fitnessstudio.",
     "example_en": "Tom wants to be fit. He goes to the gym every day."
   },
@@ -8554,7 +8570,7 @@
     "meaning": "to download",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "lädt herunter, hat heruntergeladen",
+    "verb_forms": "lädt herunter, lud herunter, hat heruntergeladen",
     "example_de": "Er lädt die Musik aus dem Internet herunter.",
     "example_en": "He downloads the music from the Internet."
   },
@@ -8573,7 +8589,7 @@
     "meaning": "to hang",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "hängt, hat gehangen/gehängt",
+    "verb_forms": "hängt, hing/hängte, hat gehangen/gehängt",
     "example_de": "Im Museum hängen moderne Bilder.",
     "example_en": "The museum houses modern paintings."
   },
@@ -8904,7 +8920,7 @@
     "meaning": "to jog",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "joggt, ist gejoggt",
+    "verb_forms": "joggt, joggte, ist gejoggt",
     "example_de": "Ich jogge gern im Park.",
     "example_en": "I like to jog in the park."
   },
@@ -9197,7 +9213,7 @@
     "meaning": "to lie; to tell a lie",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "lügt, hat gelogen",
+    "verb_forms": "lügt, log, hat gelogen",
     "example_de": "Du sollst nicht lügen.",
     "example_en": "You should not lie."
   },
@@ -9216,7 +9232,7 @@
     "meaning": "to let",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "lässt, hat gelassen",
+    "verb_forms": "lässt, ließ, hat gelassen",
     "example_de": "Lass mich in Ruhe!",
     "example_en": "Leave me alone!"
   },
@@ -9253,7 +9269,7 @@
     "meaning": "to be sorry",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "tut leid, hat leidgetan",
+    "verb_forms": "tut leid, tat leid, hat leidgetan",
     "example_de": "Es tut mir leid, dass ich nicht kommen kann.",
     "example_en": "I'm sorry I cannot come."
   },
@@ -9298,7 +9314,7 @@
     "meaning": "to lend",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "leiht, hat geliehen",
+    "verb_forms": "leiht, lieh, hat geliehen",
     "example_de": "Kannst du mir fünf Euro leihen?",
     "example_en": "Can you lend me five euros?"
   },
@@ -9661,7 +9677,7 @@
     "meaning": "to call someone something; to name",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "nennt, hat genannt",
+    "verb_forms": "nennt, nannte, hat genannt",
     "example_de": "Mein Freund heißt Alexander, aber alle nennen ihn Alex.",
     "example_en": "My friend is called Alexander, but everyone calls him Alex."
   },
@@ -9864,7 +9880,7 @@
     "meaning": "to happen",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "passiert, ist passiert",
+    "verb_forms": "passiert, passierte, ist passiert",
     "example_de": "Wie ist der Unfall passiert?",
     "example_en": "How did the accident happen?"
   },
@@ -10015,7 +10031,7 @@
     "meaning": "to advise; to guess",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "rät, hat geraten",
+    "verb_forms": "rät, riet, hat geraten",
     "example_de": "Ich weiß nicht, welches Handy ich kaufen soll. Was raten Sie mir?",
     "example_en": "I do not know which cell phone I should buy. What do you advise me?"
   },
@@ -10090,7 +10106,7 @@
     "meaning": "to be right",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "hat recht, hat recht gehabt",
+    "verb_forms": "hat recht, hatte recht, hat recht gehabt",
     "example_de": "Du hast (nicht) recht.",
     "example_en": "You are (not) right."
   },
@@ -10225,7 +10241,7 @@
     "meaning": "to ride (an animal)",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "reitet, ist geritten",
+    "verb_forms": "reitet, ritt, ist geritten",
     "example_de": "Möchtest du reiten lernen?",
     "example_en": "Would you like to learn to ride?"
   },
@@ -10441,7 +10457,7 @@
     "meaning": "to call",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "ruft, hat gerufen",
+    "verb_forms": "ruft, rief, hat gerufen",
     "example_de": "Rufst du bitte die Kinder. Das Essen ist fertig.",
     "example_en": "Please call the children. The food is ready."
   },
@@ -10560,7 +10576,7 @@
     "meaning": "to cut oneself",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "schneidet (sich), hat (sich) geschnitten",
+    "verb_forms": "schneidet (sich), schnitt (sich), hat (sich) geschnitten",
     "example_de": "Das Messer schneidet nicht gut.",
     "example_en": "The knife does not cut well."
   },
@@ -10667,7 +10683,7 @@
     "meaning": "to sing",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "singt, hat gesungen",
+    "verb_forms": "singt, sang, hat gesungen",
     "example_de": "Er singt gern.",
     "example_en": "He likes to sing."
   },
@@ -10760,7 +10776,7 @@
     "meaning": "to take place; to occur",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "findet statt, hat stattgefunden",
+    "verb_forms": "findet statt, fand statt, hat stattgefunden",
     "example_de": "Das Spiel findet auch bei Regen statt.",
     "example_en": "The match takes place even if it rains."
   },
@@ -10801,7 +10817,7 @@
     "meaning": "to die",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "stirbt, ist gestorben",
+    "verb_forms": "stirbt, starb, ist gestorben",
     "example_de": "Herr Müller kommt heute nicht. Sein Vater ist gestern gestorben.",
     "example_en": "Mr. Müller does not come today. His father died yesterday."
   },
@@ -10850,7 +10866,7 @@
     "meaning": "to go for a walk",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "geht spazieren, ist spazieren gegangen",
+    "verb_forms": "geht spazieren, ging spazieren, ist spazieren gegangen",
     "example_de": "Wir gehen sonntags immer spazieren.",
     "example_en": "We always go for a walk on Sundays."
   },
@@ -10915,7 +10931,7 @@
     "meaning": "to have a fight",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "streitet (sich), hat (sich) gestritten",
+    "verb_forms": "streitet (sich), stritt (sich), hat (sich) gestritten",
     "example_de": "Die Kinder streiten (sich) oft.",
     "example_en": "The children often argue."
   },
@@ -10950,7 +10966,7 @@
     "meaning": "to participate; to take part",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "nimmt teil, hat teilgenommen",
+    "verb_forms": "nimmt teil, nahm teil, hat teilgenommen",
     "example_de": "Ich möchte an dem Tanzkurs teilnehmen.",
     "example_en": "I would like to participate in the dance course."
   },
@@ -11055,7 +11071,7 @@
     "meaning": "to surf",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "surft, ist/hat gesurft",
+    "verb_forms": "surft, surfte, ist/hat gesurft",
     "example_de": "Ich möchte gern surfen lernen.",
     "example_en": "I would like to learn how to surf."
   },
@@ -11197,7 +11213,7 @@
     "meaning": "to carry; to wear",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "trägt, hat getragen",
+    "verb_forms": "trägt, trug, hat getragen",
     "example_de": "Ich kann den Koffer nicht tragen, er ist zu schwer.",
     "example_en": "I cannot carry the suitcase, it is too heavy."
   },
@@ -11342,7 +11358,7 @@
     "meaning": "to talk",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "unterhält sich, hat sich unterhalten",
+    "verb_forms": "unterhält sich, unterhielt sich, hat sich unterhalten",
     "example_de": "Andreas und Nessrin unterhalten sich.",
     "example_en": "Andreas and Nessrin are talking."
   },
@@ -11371,7 +11387,7 @@
     "meaning": "to do something",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "unternimmt, hat unternommen",
+    "verb_forms": "unternimmt, unternahm, hat unternommen",
     "example_de": "Wollen wir heute Abend etwas unternehmen?",
     "example_en": "Do we want to do something tonight?"
   },
@@ -11430,7 +11446,7 @@
     "meaning": "to be on the move; to be out",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "ist unterwegs, ist unterwegs gewesen",
+    "verb_forms": "ist unterwegs, war unterwegs, ist unterwegs gewesen",
     "example_de": "Warte bitte auf mich. Ich bin unterwegs und komme gleich.",
     "example_en": "Please wait for me. I'm on the road and I'll be right there."
   },
@@ -11457,7 +11473,7 @@
     "meaning": "to have plans",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "ist verabredet, ist verabredet gewesen",
+    "verb_forms": "ist verabredet, war verabredet, ist verabredet gewesen",
     "example_de": "Ich bin mit meiner Freundin verabredet.",
     "example_en": "I am meeting my girlfriend."
   },
@@ -11476,7 +11492,7 @@
     "meaning": "to transfer; to change (transport)",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "steigt um, ist umgestiegen",
+    "verb_forms": "steigt um, stieg um, ist umgestiegen",
     "example_de": "Sie müssen in Mannheim umsteigen.",
     "example_en": "You must change trains in Mannheim."
   },
@@ -11485,7 +11501,7 @@
     "meaning": "to forbid; to prohibit; to be forbidden/prohibited",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "verbietet, hat verboten",
+    "verb_forms": "verbietet, verbot, hat verboten",
     "example_de": "Hier ist Rauchen verboten.",
     "example_en": "Smoking is prohibited here."
   },
@@ -11502,7 +11518,7 @@
     "meaning": "to forget",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "vergisst, hat vergessen",
+    "verb_forms": "vergisst, vergaß, hat vergessen",
     "example_de": "Ich habe meine Hausaufgaben vergessen.",
     "example_en": "I forgot my homework."
   },
@@ -11521,7 +11537,7 @@
     "meaning": "to compare",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "vergleicht, hat verglichen",
+    "verb_forms": "vergleicht, verglich, hat verglichen",
     "example_de": "Vergleichen Sie die Angebote!",
     "example_en": "Compare the offers!"
   },
@@ -11608,7 +11624,7 @@
     "meaning": "to lose",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "verliert, hat verloren",
+    "verb_forms": "verliert, verlor, hat verloren",
     "example_de": "Ich habe meinen Schlüssel verloren.",
     "example_en": "I have lost my key."
   },
@@ -11643,7 +11659,7 @@
     "meaning": "to travel",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "verreist, ist verreist",
+    "verb_forms": "verreist, verreiste, ist verreist",
     "example_de": "Verreist ihr in den Ferien?",
     "example_en": "Are you traveling during the vacations?"
   },
@@ -11660,7 +11676,7 @@
     "meaning": "to postpone",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "verschiebt, hat verschoben",
+    "verb_forms": "verschiebt, verschob, hat verschoben",
     "example_de": "Leider muss ich den Termin verschieben.",
     "example_en": "Unfortunately I have to move the date."
   },
@@ -12972,7 +12988,7 @@
     "meaning": "to change clothes",
     "level": "A2",
     "pos": "v.",
-    "verb_forms": "zieht sich um, hat sich umgezogen",
+    "verb_forms": "zieht sich um, zog sich um, hat sich umgezogen",
     "example_de": "Warte bitte, ich muss mich noch umziehen.",
     "example_en": "Please wait, I still need to change clothes."
   }
