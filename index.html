@@ -560,8 +560,8 @@
         </div>
       </section>
 
-      <!-- Secondary Modes Grid -->
-      <section class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+      <!-- Secondary Modes Grid (2x2) -->
+      <section class="grid grid-cols-2 gap-3">
         <!-- Der / Die / Das Drill -->
         <button id="openArticlesBtn" type="button" class="apple-card rounded-3xl p-4 text-left hover:scale-[1.01] active:scale-[0.99] transition-all cursor-pointer flex flex-col justify-between gap-3">
           <div class="flex items-center justify-between w-full">
@@ -570,11 +570,11 @@
               <span class="w-2.5 h-2.5 rounded-full" style="background: var(--die-color);"></span>
               <span class="w-2.5 h-2.5 rounded-full" style="background: var(--das-color);"></span>
             </div>
-            <span id="nounCountBadge" class="text-[11px] font-semibold text-muted">0 nouns</span>
+            <span id="nounCountBadge" class="text-[11px] font-semibold text-muted">0 studied</span>
           </div>
           <div>
-            <h3 class="font-bold text-main text-[15px]">Der / Die / Das Drill</h3>
-            <p class="text-xs text-muted mt-0.5">Fast gender practice with pastel buttons</p>
+            <h3 class="font-bold text-main text-[15px] leading-snug">Der / Die / Das</h3>
+            <p class="text-xs text-muted mt-0.5">Gender drill · No SRS</p>
           </div>
         </button>
 
@@ -586,16 +586,40 @@
                 <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
               </svg>
             </div>
-            <span class="text-[11px] font-semibold text-muted">No SRS impact</span>
+            <span class="text-[11px] font-semibold text-muted">No SRS</span>
           </div>
           <div>
-            <h3 class="font-bold text-main text-[15px]">Free Practice</h3>
-            <p class="text-xs text-muted mt-0.5">Drill filtered words anytime</p>
+            <h3 class="font-bold text-main text-[15px] leading-snug">Free Practice</h3>
+            <p class="text-xs text-muted mt-0.5">Drill studied words</p>
+          </div>
+        </button>
+
+        <!-- Plural Drill -->
+        <button id="openPluralsBtn" type="button" class="apple-card rounded-3xl p-4 text-left hover:scale-[1.01] active:scale-[0.99] transition-all cursor-pointer flex flex-col justify-between gap-3">
+          <div class="flex items-center justify-between w-full">
+            <span class="px-2 py-0.5 rounded-lg text-[11px] font-bold gender-die-pill">die ___</span>
+            <span id="pluralCountBadge" class="text-[11px] font-semibold text-muted">0 studied</span>
+          </div>
+          <div>
+            <h3 class="font-bold text-main text-[15px] leading-snug">Plurals</h3>
+            <p class="text-xs text-muted mt-0.5">Type noun plurals · No SRS</p>
+          </div>
+        </button>
+
+        <!-- Verb Conjugations Drill -->
+        <button id="openVerbsBtn" type="button" class="apple-card rounded-3xl p-4 text-left hover:scale-[1.01] active:scale-[0.99] transition-all cursor-pointer flex flex-col justify-between gap-3">
+          <div class="flex items-center justify-between w-full">
+            <span class="px-2 py-0.5 rounded-lg text-[11px] font-bold bg-accent-soft text-accent">v.</span>
+            <span id="verbCountBadge" class="text-[11px] font-semibold text-muted">0 studied</span>
+          </div>
+          <div>
+            <h3 class="font-bold text-main text-[15px] leading-snug">Verbs</h3>
+            <p class="text-xs text-muted mt-0.5">Stammformen · No SRS</p>
           </div>
         </button>
 
         <!-- Dictionary & Search (Full Width) -->
-        <button id="openDictionaryBtn" type="button" class="sm:col-span-2 apple-card rounded-3xl p-4 text-left hover:scale-[1.005] active:scale-[0.99] transition-all cursor-pointer flex items-center justify-between gap-3">
+        <button id="openDictionaryBtn" type="button" class="col-span-2 apple-card rounded-3xl p-4 text-left hover:scale-[1.005] active:scale-[0.99] transition-all cursor-pointer flex items-center justify-between gap-3">
           <div class="flex items-center gap-3.5">
             <div class="w-10 h-10 rounded-2xl apple-pill-bg text-main flex items-center justify-center shrink-0">
               <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
@@ -908,6 +932,130 @@
     </main>
   </div>
 
+  <!-- =========================================================================
+       VIEW 3B: PLURAL DRILL (NO SRS IMPACT)
+       ========================================================================= -->
+  <div id="view-plurals" class="hidden min-h-screen flex flex-col">
+    <header class="sticky top-0 z-30 safe-top px-4 pb-2" style="background-color: var(--bg-app);">
+      <div class="max-w-xl mx-auto flex items-center gap-3 h-12">
+        <button id="exitPluralsBtn" type="button" data-no-advance class="w-9 h-9 rounded-full flex items-center justify-center text-muted hover:text-main apple-pill-bg cursor-pointer shrink-0" aria-label="Exit Plurals">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+        <div class="flex-1 h-2 rounded-full progress-track">
+          <div id="pluralProgressBar" class="h-full rounded-full progress-fill-glow" style="width: 0%;"></div>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <span class="text-xs font-semibold text-muted flex items-center gap-0.5 tabular-nums"><span>🔥</span><span id="pluralCombo">0</span></span>
+          <span id="pluralLevelPill" class="px-2 py-0.5 rounded-full text-[11px] font-bold apple-pill-bg text-muted">A1</span>
+          <button type="button" data-open-guide data-no-advance class="w-8 h-8 rounded-full flex items-center justify-center text-muted hover:text-main apple-pill-bg cursor-pointer font-bold text-xs" aria-label="Guía rápida">?</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="pluralSurface" class="flex-1 max-w-xl w-full mx-auto px-5 pb-8 safe-bottom flex flex-col justify-between select-none">
+      <div class="flex-1 flex flex-col items-center justify-center text-center py-6">
+        <div class="mb-3 px-2.5 py-0.5 rounded-full text-[11px] font-semibold apple-pill-bg text-muted">Plural Drill · No SRS impact</div>
+
+        <div id="pluralWordBlock" class="w-full flex flex-col items-center">
+          <div class="flex items-center justify-center gap-2.5 flex-wrap max-w-full">
+            <span id="pluralSingArticle" class="px-2.5 py-1 rounded-xl text-lg sm:text-xl font-bold"></span>
+            <h1 id="pluralMainWord" class="font-bold tracking-tight text-main break-words word-size-medium"></h1>
+          </div>
+          <p id="pluralMeaning" class="text-sm text-muted mt-2"></p>
+        </div>
+
+        <div id="pluralBackSection" class="hidden w-full max-w-md mt-7 space-y-4 anim-fade-up">
+          <div id="pluralFeedbackPill" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold"></div>
+          <div class="flex items-center justify-center gap-2.5 flex-wrap">
+            <span class="px-2.5 py-0.5 rounded-xl text-lg font-bold gender-die-pill">die</span>
+            <span id="pluralCorrectText" class="text-2xl sm:text-3xl font-bold gender-die-text"></span>
+          </div>
+          <div class="flex items-center justify-center gap-2" data-no-advance>
+            <span id="pluralCodeChip" class="px-2.5 py-1 rounded-lg apple-pill-bg text-xs font-semibold text-muted"></span>
+            <button id="pluralAudioBtn" type="button" data-no-advance class="w-9 h-9 rounded-full apple-pill-bg flex items-center justify-center text-muted hover:text-accent cursor-pointer transition-all active:scale-95" aria-label="Listen plural">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="w-full max-w-md mx-auto pt-3 space-y-2.5" data-no-advance>
+        <div id="pluralInputWrap" class="space-y-2.5">
+          <div class="relative flex items-center">
+            <span class="absolute left-4 text-sm font-bold gender-die-text pointer-events-none">die</span>
+            <input id="pluralInput" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Type plural..." class="wk-input w-full rounded-2xl py-3.5 pl-12 pr-12 font-medium text-center" />
+            <button id="submitPluralBtn" type="button" class="absolute right-2 w-9 h-9 rounded-xl flex items-center justify-center text-white transition-all active:scale-95 cursor-pointer" style="background-color: var(--accent);" aria-label="Submit">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+            </button>
+          </div>
+          <div class="flex justify-center">
+            <button id="pluralDontKnowBtn" type="button" class="text-xs font-medium text-faint hover:text-muted py-1 px-3 cursor-pointer">Don't know · Reveal answer</button>
+          </div>
+        </div>
+
+        <button id="pluralNextBtn" type="button" class="hidden w-full py-3.5 px-5 rounded-2xl text-white font-semibold text-base shadow-sm transition-all active:scale-[0.985] cursor-pointer" style="background-color: var(--accent);">
+          Next Word →
+        </button>
+      </div>
+    </main>
+  </div>
+
+  <!-- =========================================================================
+       VIEW 3C: VERB CONJUGATION CHAIN DRILL (STAMMFORMEN · NO SRS IMPACT)
+       ========================================================================= -->
+  <div id="view-verbs" class="hidden min-h-screen flex flex-col">
+    <header class="sticky top-0 z-30 safe-top px-4 pb-2" style="background-color: var(--bg-app);">
+      <div class="max-w-xl mx-auto flex items-center gap-3 h-12">
+        <button id="exitVerbsBtn" type="button" class="w-9 h-9 rounded-full flex items-center justify-center text-muted hover:text-main apple-pill-bg cursor-pointer shrink-0" aria-label="Exit Verbs">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+        <div class="flex-1 h-2 rounded-full progress-track">
+          <div id="verbProgressBar" class="h-full rounded-full progress-fill-glow" style="width: 0%;"></div>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <span class="text-xs font-semibold text-muted flex items-center gap-0.5 tabular-nums"><span>🔥</span><span id="verbCombo">0</span></span>
+          <span id="verbLevelPill" class="px-2 py-0.5 rounded-full text-[11px] font-bold apple-pill-bg text-muted">A1</span>
+          <button type="button" data-open-guide class="w-8 h-8 rounded-full flex items-center justify-center text-muted hover:text-main apple-pill-bg cursor-pointer font-bold text-xs" aria-label="Guía rápida">?</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-xl w-full mx-auto px-5 pb-8 safe-bottom flex flex-col justify-between gap-4">
+      <div class="space-y-4 pt-2">
+        <!-- Minimal Infinitive Prompt Card -->
+        <div id="verbWordBlock" class="apple-card rounded-3xl p-5 text-center space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold apple-pill-bg text-muted">Stammformen · No SRS</span>
+            <button id="verbAudioBtn" type="button" class="w-9 h-9 rounded-full apple-pill-bg flex items-center justify-center text-muted hover:text-accent cursor-pointer transition-all active:scale-95" aria-label="Listen verb">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" />
+              </svg>
+            </button>
+          </div>
+          <h1 id="verbMainWord" class="font-bold tracking-tight text-main break-words word-size-medium"></h1>
+          <p id="verbMeaning" class="text-sm text-muted"></p>
+        </div>
+
+        <!-- 3 (+1 Konjunktiv II) Cascade Steps -->
+        <div id="verbStepsList" class="space-y-3"></div>
+      </div>
+
+      <div class="w-full space-y-2.5 pt-2">
+        <button id="verbRevealBtn" type="button" class="w-full py-3 rounded-2xl text-xs font-semibold apple-pill-bg text-muted hover:text-main cursor-pointer transition-colors">
+          Reveal all · Skip
+        </button>
+        <button id="verbNextBtn" type="button" class="hidden w-full py-3.5 px-5 rounded-2xl text-white font-semibold text-base shadow-sm transition-all active:scale-[0.985] cursor-pointer" style="background-color: var(--accent);">
+          Next Verb →
+        </button>
+      </div>
+    </main>
+  </div>
   <!-- =========================================================================
        VIEW 4: SESSION COMPLETE SUMMARY
        ========================================================================= -->
@@ -1431,7 +1579,7 @@
         <div class="apple-pill-bg rounded-2xl p-3.5 space-y-1.5 text-muted">
           <div><strong class="text-main">Learn New Words:</strong> desbloquea palabras nuevas directamente a Apprentice 1.</div>
           <div><strong class="text-main">Reviews (DE → EN y EN → DE):</strong> repasa solo palabras pendientes y sube o baja niveles SRS.</div>
-          <div><strong class="text-accent">Der/Die/Das y Free Practice:</strong> practican palabras ya estudiadas sin modificar el SRS.</div>
+          <div><strong class="text-accent">Der/Die/Das, Plurales, Verbos y Free Practice:</strong> practican palabras ya estudiadas sin modificar el SRS.</div>
         </div>
       </div>
     </div>
@@ -1565,6 +1713,36 @@
         correct: 0,
         locked: false,
         nextTimer: null,
+      },
+
+      // Active Plural Drill State
+      pluralDrill: {
+        active: false,
+        queue: [],
+        totalInitial: 0,
+        completedCount: 0,
+        firstTryCorrect: 0,
+        wrongTracker: {},
+        combo: 0,
+        currentWord: null,
+        isRevealed: false,
+        autoMatchTimer: null,
+      },
+
+      // Active Verb Conjugation Chain Drill State
+      verbDrill: {
+        active: false,
+        queue: [],
+        totalInitial: 0,
+        completedCount: 0,
+        firstTryCorrect: 0,
+        wrongTracker: {},
+        combo: 0,
+        currentWord: null,
+        steps: [],
+        stepStatus: [],
+        cardFailed: false,
+        isFinished: false,
       },
 
       // Dictionary UI State
@@ -2103,7 +2281,7 @@
       } else {
         // EN -> DE
         const w = (wordObj.word || '').trim();
-        const art = (wordObj.article || '').trim();
+        const art = (wordObj.article || '').replace(/\s*\(pl\.?\)/i, '').trim();
         const addDe = (str) => {
           const n = normalizeAnswer(str, true);
           if (n) {
@@ -2171,8 +2349,9 @@
 
       // If EN -> DE and user typed a WRONG article explicitly (e.g. "die Apfel"), mark wrong
       if (isGerman && wordObj.article) {
+        const expectedArt = wordObj.article.toLowerCase().replace(/\s*\(pl\.?\)/i, '').trim();
         const typedArtMatch = userNorm.match(/^(der|die|das)\s+/);
-        if (typedArtMatch && typedArtMatch[1] !== wordObj.article.toLowerCase()) {
+        if (typedArtMatch && expectedArt && typedArtMatch[1] !== expectedArt) {
           return { status: 'wrong', matched: null };
         }
       }
@@ -2288,7 +2467,7 @@
     // =========================================================================
     // UI NAVIGATION & TOASTS
     // =========================================================================
-    const VIEWS = ['view-home', 'view-study', 'view-articles', 'view-complete', 'view-dictionary'];
+    const VIEWS = ['view-home', 'view-study', 'view-articles', 'view-plurals', 'view-verbs', 'view-complete', 'view-dictionary'];
 
     function showView(viewId) {
       VIEWS.forEach((id) => {
@@ -2407,7 +2586,7 @@
 
     function applyFontSizeClasses() {
       const cls = `word-size-${app.settings.fontSize || 'medium'}`;
-      ['studyMainWord', 'articleMainWord'].forEach((id) => {
+      ['studyMainWord', 'articleMainWord', 'pluralMainWord', 'verbMainWord'].forEach((id) => {
         const el = document.getElementById(id);
         el.classList.remove('word-size-small', 'word-size-medium', 'word-size-large');
         el.classList.add(cls);
@@ -2460,7 +2639,7 @@
       let totalA2 = 0, learnedA2 = 0;
       let learnedTotal = 0, masteredTotal = 0;
       let srsApp = 0, srsGuru = 0, srsMaster = 0, srsEnlight = 0, srsBurn = 0;
-      let nounCount = 0;
+      let nounCount = 0, pluralCount = 0, verbDrillCount = 0;
 
       for (const w of app.vocab) {
         const p = app.progress[w.id];
@@ -2487,6 +2666,12 @@
         if (stage >= 1 && w.article && ['der', 'die', 'das'].includes(w.article.toLowerCase()) && w.plural !== '(Pl.)') {
           nounCount++;
         }
+        if (stage >= 1 && w.pos === 'n.' && w.plural && w.plural !== '(Sg.)' && w.plural !== '(Pl.)') {
+          pluralCount++;
+        }
+        if (stage >= 1 && w.pos === 'v.' && (w.verb_forms || w.konj2)) {
+          verbDrillCount++;
+        }
       }
 
       const totalWords = app.vocab.length || 1;
@@ -2510,6 +2695,8 @@
       document.getElementById('srsBurned').textContent = String(srsBurn);
 
       document.getElementById('nounCountBadge').textContent = `${nounCount} studied`;
+      document.getElementById('pluralCountBadge').textContent = `${pluralCount} studied`;
+      document.getElementById('verbCountBadge').textContent = `${verbDrillCount} studied`;
       document.getElementById('dictSubtitle').textContent = `Browse ${app.vocab.length.toLocaleString()} words, notes & SRS`;
 
       // Direction toggle buttons
@@ -2925,6 +3112,9 @@
       if (isIrregularVerb(wordObj)) {
         chips.push(`<span class="px-2.5 py-1 rounded-lg apple-pill-bg text-main font-medium">${escapeHtml(wordObj.verb_forms)}</span>`);
       }
+      if (wordObj.konj2) {
+        chips.push(`<span class="px-2.5 py-1 rounded-lg bg-accent-soft text-accent font-medium">Konj. II: ${escapeHtml(wordObj.konj2)}</span>`);
+      }
       const srsInfo = SRS_STAGES[prog.stage] || SRS_STAGES[0];
       chips.push(`<span class="px-2.5 py-1 rounded-lg apple-pill-bg text-muted font-medium">SRS: ${srsInfo.short}</span>`);
 
@@ -3117,12 +3307,16 @@
         return;
       }
 
+      const selected = shuffleArray(nouns).slice(0, app.settings.sessionSize);
       app.articleDrill = {
         active: true,
-        queue: shuffleArray(nouns).slice(0, app.settings.sessionSize),
+        queue: selected,
         index: 0,
+        totalInitial: selected.length,
+        completedCount: 0,
+        firstTryCorrect: 0,
+        wrongTracker: {},
         combo: 0,
-        correct: 0,
         locked: false,
         nextTimer: null,
       };
@@ -3135,13 +3329,13 @@
       clearTimeout(app.articleDrill.nextTimer);
       app.articleDrill.locked = false;
 
-      if (app.articleDrill.index >= app.articleDrill.queue.length) {
+      if (app.articleDrill.queue.length === 0) {
         finishArticleDrill();
         return;
       }
 
-      const w = app.articleDrill.queue[app.articleDrill.index];
-      const pct = Math.round((app.articleDrill.index / app.articleDrill.queue.length) * 100);
+      const w = app.articleDrill.queue[0];
+      const pct = Math.round((app.articleDrill.completedCount / Math.max(1, app.articleDrill.totalInitial)) * 100);
       document.getElementById('articleProgressBar').style.width = `${pct}%`;
       document.getElementById('articleCombo').textContent = String(app.articleDrill.combo);
       document.getElementById('articleLevelPill').textContent = w.level || 'A1';
@@ -3178,7 +3372,7 @@
       if (!app.articleDrill.active || app.articleDrill.locked) return;
       app.articleDrill.locked = true;
 
-      const w = app.articleDrill.queue[app.articleDrill.index];
+      const w = app.articleDrill.queue[0];
       const correctArt = w.article.toLowerCase();
       const isRight = choice === correctArt;
 
@@ -3204,17 +3398,30 @@
 
       if (isRight) {
         app.articleDrill.combo++;
-        app.articleDrill.correct++;
+        if (!app.articleDrill.wrongTracker[w.id]) app.articleDrill.firstTryCorrect++;
+        app.articleDrill.queue.shift();
+        app.articleDrill.completedCount++;
         block.classList.add('anim-spring-pop');
         playSound('correct');
       } else {
         app.articleDrill.combo = 0;
+        app.articleDrill.wrongTracker[w.id] = (app.articleDrill.wrongTracker[w.id] || 0) + 1;
+        const current = app.articleDrill.queue.shift();
+        if (app.articleDrill.queue.length <= 1) {
+          app.articleDrill.queue.push(current);
+        } else {
+          const minIdx = Math.min(2, app.articleDrill.queue.length);
+          const maxIdx = Math.min(4, app.articleDrill.queue.length);
+          const insertAt = minIdx + Math.floor(Math.random() * (maxIdx - minIdx + 1));
+          app.articleDrill.queue.splice(insertAt, 0, current);
+        }
         block.classList.add('anim-gentle-shake');
         playSound('wrong');
       }
 
       document.getElementById('articleCombo').textContent = String(app.articleDrill.combo);
-      app.articleDrill.index++;
+      const pct = Math.round((app.articleDrill.completedCount / Math.max(1, app.articleDrill.totalInitial)) * 100);
+      document.getElementById('articleProgressBar').style.width = `${pct}%`;
 
       app.articleDrill.nextTimer = setTimeout(() => {
         loadNextArticleCard();
@@ -3223,8 +3430,8 @@
 
     function finishArticleDrill() {
       app.articleDrill.active = false;
-      const total = app.articleDrill.queue.length;
-      const acc = total > 0 ? Math.round((app.articleDrill.correct / total) * 100) : 100;
+      const total = app.articleDrill.totalInitial || 0;
+      const acc = total > 0 ? Math.round((app.articleDrill.firstTryCorrect / total) * 100) : 100;
 
       document.getElementById('completeTitle').textContent = 'Gender Drill Complete!';
       document.getElementById('completeSubtitle').textContent = 'Your article intuition is getting sharper.';
@@ -3237,6 +3444,481 @@
       launchConfetti();
     }
 
+    // =========================================================================
+    // MINI-MODE: PLURAL DRILL (STUDIED COUNTABLE NOUNS · NO SRS IMPACT)
+    // =========================================================================
+
+    function getFullPluralNoun(wordObj) {
+      const raw = (wordObj.plural || '').trim();
+      const word = (wordObj.word || '').trim();
+      if (!raw || raw === '(Sg.)' || raw === '(Pl.)') return '';
+      if (raw === '-') return word;
+      if (raw === '¨-' || raw === '"-' || raw === '"') return applyGermanUmlaut(word);
+      if (raw.startsWith('¨-')) return applyGermanUmlaut(word) + raw.slice(2);
+      if (raw.startsWith('-')) return word + raw.slice(1);
+      return raw.replace(/^die\s+/i, '').trim();
+    }
+
+    function startPluralDrill() {
+      const isStudiedCountable = (w) => {
+        const p = app.progress[w.id];
+        return p && p.stage >= 1 && w.pos === 'n.' && w.plural && w.plural !== '(Sg.)' && w.plural !== '(Pl.)';
+      };
+
+      let nouns = getFilteredVocab().filter(isStudiedCountable);
+      if (nouns.length === 0) nouns = app.vocab.filter(isStudiedCountable);
+      if (nouns.length === 0) {
+        showToast('Unlock some nouns in Learn New Words first');
+        return;
+      }
+
+      const selected = shuffleArray(nouns).slice(0, app.settings.sessionSize);
+      app.pluralDrill = {
+        active: true,
+        queue: selected,
+        totalInitial: selected.length,
+        completedCount: 0,
+        firstTryCorrect: 0,
+        wrongTracker: {},
+        combo: 0,
+        currentWord: null,
+        isRevealed: false,
+        autoMatchTimer: null,
+      };
+
+      showView('view-plurals');
+      loadNextPluralCard(false);
+    }
+
+    function loadNextPluralCard(focusNow = false) {
+      clearTimeout(app.pluralDrill.autoMatchTimer);
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+
+      if (app.pluralDrill.queue.length === 0) {
+        finishPluralDrill();
+        return;
+      }
+
+      const w = app.pluralDrill.queue[0];
+      app.pluralDrill.currentWord = w;
+      app.pluralDrill.isRevealed = false;
+
+      const pct = Math.round((app.pluralDrill.completedCount / Math.max(1, app.pluralDrill.totalInitial)) * 100);
+      document.getElementById('pluralProgressBar').style.width = `${pct}%`;
+      document.getElementById('pluralCombo').textContent = String(app.pluralDrill.combo);
+      document.getElementById('pluralLevelPill').textContent = w.level || 'A1';
+
+      const block = document.getElementById('pluralWordBlock');
+      block.classList.remove('anim-spring-pop', 'anim-gentle-shake');
+
+      const artColor = getGenderColorKey(w) || 'der';
+      const artEl = document.getElementById('pluralSingArticle');
+      artEl.textContent = w.article || '';
+      artEl.className = `px-2.5 py-1 rounded-xl text-lg sm:text-xl font-bold gender-${artColor}-pill`;
+
+      const wordEl = document.getElementById('pluralMainWord');
+      wordEl.textContent = w.word;
+      wordEl.className = `font-bold tracking-tight break-words word-size-${app.settings.fontSize || 'medium'} gender-${artColor}-text`;
+
+      document.getElementById('pluralMeaning').textContent = splitMeanings(w.meaning).primary;
+      document.getElementById('pluralBackSection').classList.add('hidden');
+      document.getElementById('pluralInputWrap').classList.remove('hidden');
+      document.getElementById('pluralDontKnowBtn').classList.remove('hidden');
+      document.getElementById('pluralNextBtn').classList.add('hidden');
+
+      const inp = document.getElementById('pluralInput');
+      inp.value = '';
+      inp.disabled = false;
+      inp.classList.remove('wk-input-correct', 'wk-input-wrong');
+      if (focusNow || window.innerWidth >= 640) inp.focus();
+    }
+
+    function evaluatePluralInput(typed, wordObj) {
+      const fullPl = getFullPluralNoun(wordObj);
+      const u = normalizeAnswer(typed, true).replace(/^die\s+/i, '').trim();
+      if (!u || !fullPl) return 'wrong';
+      const uf = foldGermanAscii(u);
+      const t = normalizeAnswer(fullPl, true);
+      const tf = foldGermanAscii(t);
+      if (u === t || uf === tf) return 'exact';
+      const len = Math.max(t.length, u.length);
+      const maxAllowed = len >= 8 ? 2 : (len >= 4 ? 1 : 0);
+      if (maxAllowed > 0 && Math.min(levenshtein(u, t), levenshtein(uf, tf)) <= maxAllowed) return 'typo';
+      return 'wrong';
+    }
+
+    function submitPluralAnswer(forceWrong = false) {
+      if (!app.pluralDrill.active || app.pluralDrill.isRevealed) return;
+      clearTimeout(app.pluralDrill.autoMatchTimer);
+      app.pluralDrill.isRevealed = true;
+
+      const w = app.pluralDrill.currentWord;
+      const inp = document.getElementById('pluralInput');
+      const val = inp.value.trim();
+      const status = (forceWrong || !val) ? 'wrong' : evaluatePluralInput(val, w);
+      const isRight = status !== 'wrong';
+      const block = document.getElementById('pluralWordBlock');
+
+      if (isRight) {
+        app.pluralDrill.combo++;
+        if (!app.pluralDrill.wrongTracker[w.id]) app.pluralDrill.firstTryCorrect++;
+        app.pluralDrill.queue.shift();
+        app.pluralDrill.completedCount++;
+        block.classList.add('anim-spring-pop');
+        inp.classList.add('wk-input-correct');
+        playSound('correct');
+      } else {
+        app.pluralDrill.combo = 0;
+        app.pluralDrill.wrongTracker[w.id] = (app.pluralDrill.wrongTracker[w.id] || 0) + 1;
+        const current = app.pluralDrill.queue.shift();
+        if (app.pluralDrill.queue.length <= 1) {
+          app.pluralDrill.queue.push(current);
+        } else {
+          const minIdx = Math.min(2, app.pluralDrill.queue.length);
+          const maxIdx = Math.min(4, app.pluralDrill.queue.length);
+          const insertAt = minIdx + Math.floor(Math.random() * (maxIdx - minIdx + 1));
+          app.pluralDrill.queue.splice(insertAt, 0, current);
+        }
+        block.classList.add('anim-gentle-shake');
+        inp.classList.add('wk-input-wrong');
+        playSound('wrong');
+      }
+
+      const fb = document.getElementById('pluralFeedbackPill');
+      if (status === 'exact') {
+        fb.textContent = '✓ Correct';
+        fb.style.backgroundColor = 'var(--success-soft)';
+        fb.style.color = 'var(--success)';
+      } else if (status === 'typo') {
+        fb.textContent = '✓ Typo accepted';
+        fb.style.backgroundColor = 'var(--warning-soft)';
+        fb.style.color = 'var(--warning)';
+      } else {
+        fb.textContent = '✕ Keep practicing';
+        fb.style.backgroundColor = 'var(--danger-soft)';
+        fb.style.color = 'var(--danger)';
+      }
+
+      document.getElementById('pluralCorrectText').textContent = getFullPluralNoun(w);
+      document.getElementById('pluralCodeChip').textContent = `Pattern: ${w.plural}`;
+      document.getElementById('pluralBackSection').classList.remove('hidden');
+
+      inp.disabled = true;
+      document.getElementById('pluralDontKnowBtn').classList.add('hidden');
+      document.getElementById('pluralNextBtn').classList.remove('hidden');
+
+      document.getElementById('pluralCombo').textContent = String(app.pluralDrill.combo);
+      const pct = Math.round((app.pluralDrill.completedCount / Math.max(1, app.pluralDrill.totalInitial)) * 100);
+      document.getElementById('pluralProgressBar').style.width = `${pct}%`;
+    }
+
+    function finishPluralDrill() {
+      app.pluralDrill.active = false;
+      const total = app.pluralDrill.totalInitial || 0;
+      const acc = total > 0 ? Math.round((app.pluralDrill.firstTryCorrect / total) * 100) : 100;
+
+      document.getElementById('completeTitle').textContent = 'Plural Drill Complete!';
+      document.getElementById('completeSubtitle').textContent = 'Practice · No SRS impact.';
+      document.getElementById('completeReviewed').textContent = String(total);
+      document.getElementById('completeAccuracy').textContent = `${acc}%`;
+      document.getElementById('completeStreak').textContent = String(app.stats.streak || 0);
+
+      playSound('complete');
+      showView('view-complete');
+      launchConfetti();
+    }
+
+    // =========================================================================
+    // MINI-MODE: VERB CONJUGATION CHAIN DRILL (STAMMFORMEN · NO SRS IMPACT)
+    // =========================================================================
+
+    function expandSlashVariants(phrase) {
+      const tokens = String(phrase || '').trim().split(/\s+/).filter(Boolean);
+      let results = [''];
+      for (const tok of tokens) {
+        const opts = tok.includes('/') ? tok.split('/').filter(Boolean) : [tok];
+        const next = [];
+        for (const prefix of results) {
+          for (const opt of opts) {
+            next.push(prefix ? `${prefix} ${opt}` : opt);
+          }
+        }
+        results = next;
+      }
+      return results;
+    }
+
+    function buildVerbAnswers(rawForm) {
+      const set = new Set();
+      const baseVariants = [rawForm, rawForm.replace(/\([^)]*\)/g, ' ')];
+      for (const v of baseVariants) {
+        for (const exp of expandSlashVariants(v)) {
+          const n = normalizeAnswer(exp, true);
+          if (n) {
+            set.add(n);
+            set.add(foldGermanAscii(n));
+          }
+        }
+      }
+      return Array.from(set).filter(Boolean);
+    }
+
+    function getVerbChainSteps(wordObj) {
+      let vf = (wordObj.verb_forms || '').trim();
+      if (!vf && wordObj.word === 'brauchen') vf = 'braucht, brauchte, hat gebraucht';
+      const parts = vf ? vf.split(',').map((s) => s.trim()).filter(Boolean) : [];
+      const steps = [];
+
+      if (parts.length >= 3) {
+        steps.push({ label: 'Präsens (er/sie/es)', placeholder: 'e.g. spricht', display: parts[0], answers: buildVerbAnswers(parts[0]) });
+        steps.push({ label: 'Präteritum (er/sie/es)', placeholder: 'e.g. sprach', display: parts[1], answers: buildVerbAnswers(parts[1]) });
+        steps.push({ label: 'Perfekt (hat / ist)', placeholder: 'e.g. hat gesprochen', display: parts[2], answers: buildVerbAnswers(parts[2]) });
+      } else if (parts.length === 2) {
+        steps.push({ label: 'Präsens (er/sie/es)', placeholder: 'e.g. spricht', display: parts[0], answers: buildVerbAnswers(parts[0]) });
+        steps.push({ label: 'Perfekt (hat / ist)', placeholder: 'e.g. hat gesprochen', display: parts[1], answers: buildVerbAnswers(parts[1]) });
+      }
+
+      if (wordObj.konj2) {
+        steps.push({ label: 'Konjunktiv II (er/sie/es)', placeholder: 'e.g. wäre, könnte', display: wordObj.konj2, answers: buildVerbAnswers(wordObj.konj2) });
+      }
+      return steps;
+    }
+
+    function checkVerbStepInput(typed, step) {
+      const u = normalizeAnswer(typed, true);
+      if (!u) return 'wrong';
+      const uf = foldGermanAscii(u);
+      for (const acc of step.answers) {
+        if (u === acc || uf === acc) return 'exact';
+      }
+      for (const acc of step.answers) {
+        const len = Math.max(acc.length, u.length);
+        const tol = len >= 8 ? 2 : (len >= 4 ? 1 : 0);
+        if (tol > 0 && Math.min(levenshtein(u, acc), levenshtein(uf, acc)) <= tol) {
+          // Guard against wrong auxiliary hat vs ist in Perfekt
+          const uAux = u.match(/^(hat|ist)\s+/);
+          const aAux = acc.match(/^(hat|ist)\s+/);
+          if (uAux && aAux && uAux[1] !== aAux[1]) continue;
+          return 'typo';
+        }
+      }
+      return 'wrong';
+    }
+
+    function startVerbDrill() {
+      const isStudiedDrillVerb = (w) => {
+        const p = app.progress[w.id];
+        return p && p.stage >= 1 && w.pos === 'v.' && (w.verb_forms || w.konj2);
+      };
+
+      let verbs = getFilteredVocab().filter(isStudiedDrillVerb);
+      if (verbs.length === 0) verbs = app.vocab.filter(isStudiedDrillVerb);
+      if (verbs.length === 0) {
+        showToast('Unlock some irregular verbs in Learn New Words first');
+        return;
+      }
+
+      const selected = shuffleArray(verbs).slice(0, app.settings.sessionSize);
+      app.verbDrill = {
+        active: true,
+        queue: selected,
+        totalInitial: selected.length,
+        completedCount: 0,
+        firstTryCorrect: 0,
+        wrongTracker: {},
+        combo: 0,
+        currentWord: null,
+        steps: [],
+        stepStatus: [],
+        cardFailed: false,
+        isFinished: false,
+      };
+
+      showView('view-verbs');
+      loadNextVerbCard(false);
+    }
+
+    function loadNextVerbCard(focusNow = false) {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      if (app.verbDrill.queue.length === 0) {
+        finishVerbDrill();
+        return;
+      }
+
+      const w = app.verbDrill.queue[0];
+      const steps = getVerbChainSteps(w);
+      app.verbDrill.currentWord = w;
+      app.verbDrill.steps = steps;
+      app.verbDrill.stepStatus = steps.map(() => 'pending');
+      app.verbDrill.cardFailed = false;
+      app.verbDrill.isFinished = false;
+
+      const pct = Math.round((app.verbDrill.completedCount / Math.max(1, app.verbDrill.totalInitial)) * 100);
+      document.getElementById('verbProgressBar').style.width = `${pct}%`;
+      document.getElementById('verbCombo').textContent = String(app.verbDrill.combo);
+      document.getElementById('verbLevelPill').textContent = w.level || 'A1';
+
+      const block = document.getElementById('verbWordBlock');
+      block.classList.remove('anim-spring-pop', 'anim-gentle-shake');
+      document.getElementById('verbMainWord').textContent = w.word;
+      document.getElementById('verbMeaning').textContent = splitMeanings(w.meaning).primary;
+
+      document.getElementById('verbRevealBtn').classList.remove('hidden');
+      document.getElementById('verbNextBtn').classList.add('hidden');
+
+      const listEl = document.getElementById('verbStepsList');
+      listEl.innerHTML = steps.map((st, idx) => `
+        <div class="space-y-1.5" data-vstep-row="${idx}">
+          <div class="flex items-center justify-between px-1">
+            <label for="verbStepInp-${idx}" class="text-xs font-semibold text-muted">${idx + 1}. ${escapeHtml(st.label)}</label>
+            <span id="verbStepTag-${idx}" class="hidden text-[11px] font-semibold"></span>
+          </div>
+          <input id="verbStepInp-${idx}" data-vstep="${idx}" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="${escapeHtml(st.placeholder)}" class="wk-input w-full rounded-2xl py-3 px-4 font-medium" />
+          <div id="verbStepAns-${idx}" class="hidden text-xs font-semibold text-accent px-1"></div>
+        </div>
+      `).join('');
+
+      steps.forEach((_, idx) => {
+        const inp = document.getElementById(`verbStepInp-${idx}`);
+        inp.addEventListener('input', () => {
+          if (!app.verbDrill.active || app.verbDrill.stepStatus[idx] !== 'pending') return;
+          const res = checkVerbStepInput(inp.value, app.verbDrill.steps[idx]);
+          if (res === 'exact') {
+            completeVerbStep(idx, 'exact');
+          }
+        });
+        inp.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            e.stopPropagation();
+            if (app.verbDrill.isFinished) {
+              loadNextVerbCard(true);
+            } else if (app.verbDrill.stepStatus[idx] === 'pending') {
+              const res = checkVerbStepInput(inp.value, app.verbDrill.steps[idx]);
+              completeVerbStep(idx, res);
+            }
+          }
+        });
+      });
+
+      const firstInp = document.getElementById('verbStepInp-0');
+      if (firstInp && (focusNow || window.innerWidth >= 640)) firstInp.focus();
+    }
+
+    function completeVerbStep(idx, status) {
+      const st = app.verbDrill.steps[idx];
+      const inp = document.getElementById(`verbStepInp-${idx}`);
+      const tag = document.getElementById(`verbStepTag-${idx}`);
+      const ans = document.getElementById(`verbStepAns-${idx}`);
+
+      app.verbDrill.stepStatus[idx] = status;
+      inp.disabled = true;
+
+      if (status === 'exact' || status === 'typo') {
+        inp.classList.add('wk-input-correct');
+        tag.textContent = status === 'typo' ? '✓ Typo' : '✓';
+        tag.style.color = status === 'typo' ? 'var(--warning)' : 'var(--success)';
+        tag.classList.remove('hidden');
+        if (status === 'typo') {
+          ans.textContent = st.display;
+          ans.classList.remove('hidden');
+        }
+        playSound('correct');
+      } else {
+        app.verbDrill.cardFailed = true;
+        inp.classList.add('wk-input-wrong');
+        tag.textContent = '✕';
+        tag.style.color = 'var(--danger)';
+        tag.classList.remove('hidden');
+        ans.textContent = `→ ${st.display}`;
+        ans.classList.remove('hidden');
+        playSound('wrong');
+      }
+
+      const nextPending = app.verbDrill.stepStatus.findIndex((s) => s === 'pending');
+      if (nextPending !== -1) {
+        const nextInp = document.getElementById(`verbStepInp-${nextPending}`);
+        if (nextInp) nextInp.focus();
+      } else {
+        finalizeVerbCard();
+      }
+    }
+
+    function revealAllVerbSteps() {
+      if (!app.verbDrill.active || app.verbDrill.isFinished) return;
+      app.verbDrill.cardFailed = true;
+      app.verbDrill.steps.forEach((st, idx) => {
+        if (app.verbDrill.stepStatus[idx] === 'pending') {
+          app.verbDrill.stepStatus[idx] = 'wrong';
+          const inp = document.getElementById(`verbStepInp-${idx}`);
+          const tag = document.getElementById(`verbStepTag-${idx}`);
+          const ans = document.getElementById(`verbStepAns-${idx}`);
+          inp.disabled = true;
+          inp.classList.add('wk-input-wrong');
+          tag.textContent = '✕';
+          tag.style.color = 'var(--danger)';
+          tag.classList.remove('hidden');
+          ans.textContent = `→ ${st.display}`;
+          ans.classList.remove('hidden');
+        }
+      });
+      playSound('wrong');
+      finalizeVerbCard();
+    }
+
+    function finalizeVerbCard() {
+      if (app.verbDrill.isFinished) return;
+      app.verbDrill.isFinished = true;
+
+      const w = app.verbDrill.currentWord;
+      const block = document.getElementById('verbWordBlock');
+      const sep = formatSeparableVerb(w);
+      if (sep) document.getElementById('verbMainWord').textContent = sep;
+
+      if (!app.verbDrill.cardFailed) {
+        app.verbDrill.combo++;
+        if (!app.verbDrill.wrongTracker[w.id]) app.verbDrill.firstTryCorrect++;
+        app.verbDrill.queue.shift();
+        app.verbDrill.completedCount++;
+        block.classList.add('anim-spring-pop');
+      } else {
+        app.verbDrill.combo = 0;
+        app.verbDrill.wrongTracker[w.id] = (app.verbDrill.wrongTracker[w.id] || 0) + 1;
+        const current = app.verbDrill.queue.shift();
+        if (app.verbDrill.queue.length <= 1) {
+          app.verbDrill.queue.push(current);
+        } else {
+          const minIdx = Math.min(2, app.verbDrill.queue.length);
+          const maxIdx = Math.min(4, app.verbDrill.queue.length);
+          const insertAt = minIdx + Math.floor(Math.random() * (maxIdx - minIdx + 1));
+          app.verbDrill.queue.splice(insertAt, 0, current);
+        }
+        block.classList.add('anim-gentle-shake');
+      }
+
+      document.getElementById('verbCombo').textContent = String(app.verbDrill.combo);
+      const pct = Math.round((app.verbDrill.completedCount / Math.max(1, app.verbDrill.totalInitial)) * 100);
+      document.getElementById('verbProgressBar').style.width = `${pct}%`;
+
+      document.getElementById('verbRevealBtn').classList.add('hidden');
+      document.getElementById('verbNextBtn').classList.remove('hidden');
+    }
+
+    function finishVerbDrill() {
+      app.verbDrill.active = false;
+      const total = app.verbDrill.totalInitial || 0;
+      const acc = total > 0 ? Math.round((app.verbDrill.firstTryCorrect / total) * 100) : 100;
+
+      document.getElementById('completeTitle').textContent = 'Verb Drill Complete!';
+      document.getElementById('completeSubtitle').textContent = 'Practice · No SRS impact.';
+      document.getElementById('completeReviewed').textContent = String(total);
+      document.getElementById('completeAccuracy').textContent = `${acc}%`;
+      document.getElementById('completeStreak').textContent = String(app.stats.streak || 0);
+
+      playSound('complete');
+      showView('view-complete');
+      launchConfetti();
+    }
     // =========================================================================
     // DICTIONARY VIEW & WORD INSPECTOR
     // =========================================================================
@@ -3370,6 +4052,7 @@
       if (w.plural) gChips.push(`<span class="px-2.5 py-1 rounded-lg apple-pill-bg text-main font-medium">Plural: ${escapeHtml(formatPlural(w))}</span>`);
       if (w.fem) gChips.push(`<span class="px-2.5 py-1 rounded-lg gender-die-pill font-medium">Fem: ${escapeHtml(w.fem)}</span>`);
       if (w.verb_forms) gChips.push(`<span class="px-2.5 py-1 rounded-lg apple-pill-bg text-main font-medium">${escapeHtml(w.verb_forms)}</span>`);
+      if (w.konj2) gChips.push(`<span class="px-2.5 py-1 rounded-lg bg-accent-soft text-accent font-medium">Konj. II: ${escapeHtml(w.konj2)}</span>`);
       document.getElementById('inspectGrammar').innerHTML = gChips.join('');
 
       // Example
@@ -3426,10 +4109,10 @@
         const rawArt = cleanText(raw.article || '');
         let article = rawArt;
         if (/^(der|die|das)$/i.test(rawArt)) article = rawArt.toLowerCase();
-        else if (/^die\s*\(pl\.?\)$/i.test(rawArt)) article = 'die (Pl.)';
+        else if (/^die\s*\(pl\.?\)$/i.test(rawArt)) article = 'die';
 
-        const plural = normalizePluralCode(raw.plural || '', article);
-        if (plural === '(Pl.)' && (!article || article === 'die')) article = 'die (Pl.)';
+        const plural = normalizePluralCode(raw.plural || '', rawArt);
+        if (plural === '(Pl.)' && !article) article = 'die';
 
         let pos = cleanText(raw.pos || '');
         if (!pos && article) pos = 'n.';
@@ -3443,6 +4126,7 @@
           plural,
           fem: cleanText(raw.fem || ''),
           verb_forms: cleanText(raw.verb_forms || ''),
+          konj2: cleanText(raw.konj2 || ''),
           example_de: cleanText(raw.example_de || ''),
           example_en: cleanText(raw.example_en || ''),
         };
@@ -3592,6 +4276,8 @@
       document.getElementById('learnUnlockBtn').addEventListener('click', unlockCurrentLearnWord);
       document.getElementById('openFreePracticeBtn').addEventListener('click', () => startStudySession('free'));
       document.getElementById('openArticlesBtn').addEventListener('click', startArticleDrill);
+      document.getElementById('openPluralsBtn').addEventListener('click', startPluralDrill);
+      document.getElementById('openVerbsBtn').addEventListener('click', startVerbDrill);
       document.getElementById('dashSpreadOverdueBtn').addEventListener('click', spreadOverdueReviews);
       document.getElementById('openDictionaryBtn').addEventListener('click', () => {
         app.dict.pageSize = 80;
@@ -3613,8 +4299,10 @@
         e.stopPropagation();
         if (!app.session.currentWord) return;
         const w = app.session.currentWord;
-        const speakText = (app.session.isRevealed || app.settings.showArticleFront) && w.article
-          ? `${w.article} ${w.word}`
+        const isPlOnly = w.plural === '(Pl.)';
+        const cleanArt = (w.article || '').replace(/\s*\(pl\.?\)/i, '').trim();
+        const speakText = !isPlOnly && (app.session.isRevealed || app.settings.showArticleFront) && cleanArt
+          ? `${cleanArt} ${w.word}`
           : w.word;
         speakGerman(speakText, e.currentTarget);
       });
@@ -3774,6 +4462,12 @@
           if (e.key === '1') handleArticleChoice('der');
           else if (e.key === '2') handleArticleChoice('die');
           else if (e.key === '3') handleArticleChoice('das');
+        } else if (app.pluralDrill.active && app.pluralDrill.isRevealed && e.key === 'Enter') {
+          e.preventDefault();
+          loadNextPluralCard(true);
+        } else if (app.verbDrill.active && app.verbDrill.isFinished && e.key === 'Enter') {
+          e.preventDefault();
+          loadNextVerbCard(true);
         }
       });
 
@@ -3799,12 +4493,69 @@
         renderDashboard();
         showView('view-home');
       });
-      document.getElementById('completeContinueBtn').addEventListener('click', () => {
-        if (document.getElementById('completeTitle').textContent.includes('Gender')) {
-          startArticleDrill();
-        } else {
-          startStudySession(app.session.mode || 'review');
+      // Plural Drill Controls
+      document.getElementById('exitPluralsBtn').addEventListener('click', () => {
+        app.pluralDrill.active = false;
+        clearTimeout(app.pluralDrill.autoMatchTimer);
+        if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+        renderDashboard();
+        showView('view-home');
+      });
+      document.getElementById('pluralAudioBtn').addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (app.pluralDrill.currentWord) {
+          speakGerman(`die ${getFullPluralNoun(app.pluralDrill.currentWord)}`, e.currentTarget);
         }
+      });
+      const pluralInp = document.getElementById('pluralInput');
+      pluralInp.addEventListener('input', () => {
+        if (!app.pluralDrill.active || app.pluralDrill.isRevealed) return;
+        clearTimeout(app.pluralDrill.autoMatchTimer);
+        const val = pluralInp.value.trim();
+        if (!val) return;
+        if (evaluatePluralInput(val, app.pluralDrill.currentWord) === 'exact') {
+          app.pluralDrill.autoMatchTimer = setTimeout(() => {
+            if (app.pluralDrill.active && !app.pluralDrill.isRevealed) submitPluralAnswer(false);
+          }, 180);
+        }
+      });
+      pluralInp.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          e.stopPropagation();
+          if (!app.pluralDrill.isRevealed) submitPluralAnswer(false);
+          else loadNextPluralCard(true);
+        }
+      });
+      document.getElementById('submitPluralBtn').addEventListener('click', () => submitPluralAnswer(false));
+      document.getElementById('pluralDontKnowBtn').addEventListener('click', () => submitPluralAnswer(true));
+      document.getElementById('pluralNextBtn').addEventListener('click', () => loadNextPluralCard(true));
+      document.getElementById('pluralSurface').addEventListener('click', (e) => {
+        if (!app.pluralDrill.active || !app.pluralDrill.isRevealed) return;
+        if (e.target.closest('button, input, [data-no-advance]')) return;
+        loadNextPluralCard(true);
+      });
+
+      // Verb Conjugation Chain Controls
+      document.getElementById('exitVerbsBtn').addEventListener('click', () => {
+        app.verbDrill.active = false;
+        if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+        renderDashboard();
+        showView('view-home');
+      });
+      document.getElementById('verbAudioBtn').addEventListener('click', (e) => {
+        const w = app.verbDrill.currentWord;
+        if (w) speakGerman(w.word.replace(/\([^)]*\)/g, '').trim(), e.currentTarget);
+      });
+      document.getElementById('verbRevealBtn').addEventListener('click', revealAllVerbSteps);
+      document.getElementById('verbNextBtn').addEventListener('click', () => loadNextVerbCard(true));
+
+      document.getElementById('completeContinueBtn').addEventListener('click', () => {
+        const title = document.getElementById('completeTitle').textContent;
+        if (title.includes('Gender')) startArticleDrill();
+        else if (title.includes('Plural')) startPluralDrill();
+        else if (title.includes('Verb')) startVerbDrill();
+        else startStudySession(app.session.mode || 'review');
       });
 
       // Dictionary Controls
@@ -3858,7 +4609,10 @@
 
       document.getElementById('inspectAudioBtn').addEventListener('click', (e) => {
         const w = app.vocab.find((x) => x.id === app.dict.inspectingId);
-        if (w) speakGerman(w.article ? `${w.article} ${w.word}` : w.word, e.currentTarget);
+        if (!w) return;
+        const isPlOnly = w.plural === '(Pl.)';
+        const cleanArt = (w.article || '').replace(/\s*\(pl\.?\)/i, '').trim();
+        speakGerman(!isPlOnly && cleanArt ? `${cleanArt} ${w.word}` : w.word, e.currentTarget);
       });
       document.getElementById('inspectExampleAudioBtn').addEventListener('click', (e) => {
         const w = app.vocab.find((x) => x.id === app.dict.inspectingId);
