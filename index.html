@@ -3540,11 +3540,7 @@
       const uf = foldGermanAscii(u);
       const t = normalizeAnswer(fullPl, true);
       const tf = foldGermanAscii(t);
-      if (u === t || uf === tf) return 'exact';
-      const len = Math.max(t.length, u.length);
-      const maxAllowed = len >= 8 ? 2 : (len >= 4 ? 1 : 0);
-      if (maxAllowed > 0 && Math.min(levenshtein(u, t), levenshtein(uf, tf)) <= maxAllowed) return 'typo';
-      return 'wrong';
+      return (u === t || uf === tf) ? 'exact' : 'wrong';
     }
 
     function submitPluralAnswer(forceWrong = false) {
@@ -3690,17 +3686,6 @@
       const uf = foldGermanAscii(u);
       for (const acc of step.answers) {
         if (u === acc || uf === acc) return 'exact';
-      }
-      for (const acc of step.answers) {
-        const len = Math.max(acc.length, u.length);
-        const tol = len >= 8 ? 2 : (len >= 4 ? 1 : 0);
-        if (tol > 0 && Math.min(levenshtein(u, acc), levenshtein(uf, acc)) <= tol) {
-          // Guard against wrong auxiliary hat vs ist in Perfekt
-          const uAux = u.match(/^(hat|ist)\s+/);
-          const aAux = acc.match(/^(hat|ist)\s+/);
-          if (uAux && aAux && uAux[1] !== aAux[1]) continue;
-          return 'typo';
-        }
       }
       return 'wrong';
     }
