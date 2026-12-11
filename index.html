@@ -467,7 +467,7 @@
 
       <!-- Study Direction & Quick Filters -->
       <section class="space-y-3">
-        <!-- Direction Segmented Control -->
+                <!-- Direction Segmented Control -->
         <div class="flex items-center justify-between gap-3">
           <div class="inline-flex p-1 rounded-2xl apple-pill-bg border border-subtle w-full">
             <button type="button" data-dir="DE_EN" class="dir-toggle-btn flex-1 py-2 px-3 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer">
@@ -478,6 +478,19 @@
             </button>
           </div>
         </div>
+
+        <!-- SRS / Free Practice Control -->
+        <div class="flex items-center justify-between gap-3">
+          <div class="inline-flex p-1 rounded-2xl apple-pill-bg border border-subtle w-full">
+            <button type="button" data-study-srs="srs" class="srs-toggle-btn flex-1 py-2 px-3 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer">
+              SRS
+            </button>
+            <button type="button" data-study-srs="free" class="srs-toggle-btn flex-1 py-2 px-3 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer">
+              Free Practice
+            </button>
+          </div>
+        </div>
+
 
         <!-- Horizontal Scrollable Filter Chips -->
         <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5">
@@ -560,63 +573,70 @@
         </div>
       </section>
 
-      <!-- Secondary Modes Grid (2x2) -->
+            <!-- Secondary Modes Grid (2x2) -->
       <section class="grid grid-cols-2 gap-3">
         <!-- Der / Die / Das Drill -->
         <button id="openArticlesBtn" type="button" class="apple-card rounded-3xl p-4 text-left hover:scale-[1.01] active:scale-[0.99] transition-all cursor-pointer flex flex-col justify-between gap-3">
-          <div class="flex items-center justify-between w-full">
+          <div class="flex items-center justify-between w-full gap-1">
             <div class="flex items-center gap-1.5">
               <span class="w-2.5 h-2.5 rounded-full" style="background: var(--der-color);"></span>
               <span class="w-2.5 h-2.5 rounded-full" style="background: var(--die-color);"></span>
               <span class="w-2.5 h-2.5 rounded-full" style="background: var(--das-color);"></span>
             </div>
-            <span id="nounCountBadge" class="text-[11px] font-semibold text-muted">0 studied</span>
+            <span id="nounCountBadge" class="px-2 py-0.5 rounded-full text-[11px] font-semibold apple-pill-bg text-muted tabular-nums">0 due</span>
           </div>
           <div>
             <h3 class="font-bold text-main text-[15px] leading-snug">Der / Die / Das</h3>
-            <p class="text-xs text-muted mt-0.5">Gender drill · No SRS</p>
-          </div>
-        </button>
-
-        <!-- Free Practice -->
-        <button id="openFreePracticeBtn" type="button" class="apple-card rounded-3xl p-4 text-left hover:scale-[1.01] active:scale-[0.99] transition-all cursor-pointer flex flex-col justify-between gap-3">
-          <div class="flex items-center justify-between w-full">
-            <div class="w-7 h-7 rounded-xl bg-accent-soft text-accent flex items-center justify-center">
-              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.1">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
-              </svg>
-            </div>
-            <span class="text-[11px] font-semibold text-muted">No SRS</span>
-          </div>
-          <div>
-            <h3 class="font-bold text-main text-[15px] leading-snug">Free Practice</h3>
-            <p class="text-xs text-muted mt-0.5">Drill studied words</p>
+            <p id="articlesCardSub" class="text-xs text-muted mt-0.5">Gender SRS</p>
           </div>
         </button>
 
         <!-- Plural Drill -->
         <button id="openPluralsBtn" type="button" class="apple-card rounded-3xl p-4 text-left hover:scale-[1.01] active:scale-[0.99] transition-all cursor-pointer flex flex-col justify-between gap-3">
-          <div class="flex items-center justify-between w-full">
+          <div class="flex items-center justify-between w-full gap-1">
             <span class="px-2 py-0.5 rounded-lg text-[11px] font-bold gender-die-pill">die ___</span>
-            <span id="pluralCountBadge" class="text-[11px] font-semibold text-muted">0 studied</span>
+            <span id="pluralCountBadge" class="px-2 py-0.5 rounded-full text-[11px] font-semibold apple-pill-bg text-muted tabular-nums">0 due</span>
           </div>
           <div>
             <h3 class="font-bold text-main text-[15px] leading-snug">Plurals</h3>
-            <p class="text-xs text-muted mt-0.5">Type noun plurals · No SRS</p>
+            <p id="pluralsCardSub" class="text-xs text-muted mt-0.5">Plural SRS</p>
           </div>
         </button>
 
         <!-- Verb Conjugations Drill -->
         <button id="openVerbsBtn" type="button" class="apple-card rounded-3xl p-4 text-left hover:scale-[1.01] active:scale-[0.99] transition-all cursor-pointer flex flex-col justify-between gap-3">
-          <div class="flex items-center justify-between w-full">
+          <div class="flex items-center justify-between w-full gap-1">
             <span class="px-2 py-0.5 rounded-lg text-[11px] font-bold bg-accent-soft text-accent">v.</span>
-            <span id="verbCountBadge" class="text-[11px] font-semibold text-muted">0 studied</span>
+            <span id="verbCountBadge" class="px-2 py-0.5 rounded-full text-[11px] font-semibold apple-pill-bg text-muted tabular-nums">0 due</span>
           </div>
           <div>
             <h3 class="font-bold text-main text-[15px] leading-snug">Verbs</h3>
-            <p class="text-xs text-muted mt-0.5">Stammformen · No SRS</p>
+            <p id="verbsCardSub" class="text-xs text-muted mt-0.5">Stammformen SRS</p>
           </div>
         </button>
+
+        <!-- Progress Overview Card -->
+        <button id="openProgressBtn" type="button" class="apple-card rounded-3xl p-4 text-left hover:scale-[1.01] active:scale-[0.99] transition-all cursor-pointer flex flex-col justify-between gap-2.5">
+          <div class="flex items-center justify-between w-full">
+            <h3 class="font-bold text-main text-[15px] leading-snug">Progress</h3>
+            <span class="text-[11px] font-semibold text-accent">View →</span>
+          </div>
+          <div class="space-y-1.5 w-full">
+            <div class="flex items-center gap-2">
+              <span class="text-[10px] font-medium text-muted w-10 shrink-0">Gender</span>
+              <div class="flex-1 h-1.5 rounded-full progress-track"><div id="homeProgGenderBar" class="h-full rounded-full transition-all duration-500" style="width:0%;background:var(--der-color);"></div></div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-[10px] font-medium text-muted w-10 shrink-0">Plurals</span>
+              <div class="flex-1 h-1.5 rounded-full progress-track"><div id="homeProgPluralBar" class="h-full rounded-full transition-all duration-500" style="width:0%;background:var(--die-color);"></div></div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-[10px] font-medium text-muted w-10 shrink-0">Verbs</span>
+              <div class="flex-1 h-1.5 rounded-full progress-track"><div id="homeProgVerbBar" class="h-full rounded-full transition-all duration-500" style="width:0%;background:var(--das-color);"></div></div>
+            </div>
+          </div>
+        </button>
+
 
         <!-- Dictionary & Search (Full Width) -->
         <button id="openDictionaryBtn" type="button" class="col-span-2 apple-card rounded-3xl p-4 text-left hover:scale-[1.005] active:scale-[0.99] transition-all cursor-pointer flex items-center justify-between gap-3">
@@ -894,7 +914,9 @@
 
     <main class="flex-1 max-w-xl w-full mx-auto px-5 pb-8 safe-bottom flex flex-col justify-between">
       <div class="flex-1 flex flex-col items-center justify-center text-center">
+                <div id="articleModeTag" class="mb-3 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-accent-soft text-accent">Gender SRS</div>
         <div class="text-xs font-semibold uppercase tracking-wider text-faint mb-3">Choose the article</div>
+
 
         <div id="articleWordBlock" class="flex flex-col items-center">
           <div class="flex items-baseline justify-center gap-2 flex-wrap">
@@ -956,7 +978,8 @@
 
     <main id="pluralSurface" class="flex-1 max-w-xl w-full mx-auto px-5 pb-8 safe-bottom flex flex-col justify-between select-none">
       <div class="flex-1 flex flex-col items-center justify-center text-center py-6">
-        <div class="mb-3 px-2.5 py-0.5 rounded-full text-[11px] font-semibold apple-pill-bg text-muted">Plural Drill · No SRS impact</div>
+                <div id="pluralModeTag" class="mb-3 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-accent-soft text-accent">Plural SRS</div>
+
 
         <div id="pluralWordBlock" class="w-full flex flex-col items-center">
           <div class="flex items-center justify-center gap-2.5 flex-wrap max-w-full">
@@ -1031,7 +1054,8 @@
         <!-- Minimal Infinitive Prompt Card -->
         <div id="verbWordBlock" class="apple-card rounded-3xl p-5 text-center space-y-2">
           <div class="flex items-center justify-between">
-            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold apple-pill-bg text-muted">Stammformen · No SRS</span>
+                        <span id="verbModeTag" class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-accent-soft text-accent">Stammformen SRS</span>
+
             <button id="verbAudioBtn" type="button" class="w-9 h-9 rounded-full apple-pill-bg flex items-center justify-center text-muted hover:text-accent cursor-pointer transition-all active:scale-95" aria-label="Listen verb">
               <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" />
@@ -1056,9 +1080,99 @@
       </div>
     </main>
   </div>
+    <!-- =========================================================================
+       VIEW 3D: PROGRESS OVERVIEW
+       ========================================================================= -->
+  <div id="view-progress" class="hidden min-h-screen flex flex-col">
+    <header class="sticky top-0 z-30 apple-glass safe-top">
+      <div class="max-w-xl mx-auto px-4 h-14 flex items-center justify-between">
+        <button id="exitProgressBtn" type="button" class="inline-flex items-center gap-1 text-accent font-semibold text-sm cursor-pointer py-1 pr-2">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+          </svg>
+          <span>Back</span>
+        </button>
+        <h2 class="font-bold text-main text-base">Progress</h2>
+        <button type="button" data-open-guide class="w-8 h-8 rounded-full flex items-center justify-center text-muted hover:text-main apple-pill-bg cursor-pointer font-bold text-xs" aria-label="Quick Guide">?</button>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-xl w-full mx-auto px-4 pt-4 pb-10 safe-bottom space-y-4">
+      <!-- 1. Skill Mastery -->
+      <section class="apple-card rounded-3xl p-5 space-y-4">
+        <div class="flex items-center justify-between">
+          <h3 class="text-sm font-bold text-main">Skill Mastery</h3>
+          <span class="text-[11px] text-faint">Mastered / Unlocked</span>
+        </div>
+        <div id="progSkillMastery" class="space-y-3.5"></div>
+      </section>
+
+      <!-- 2. Review Forecast -->
+      <section class="apple-card rounded-3xl p-5 space-y-3">
+        <h3 class="text-sm font-bold text-main">Review Forecast</h3>
+        <div class="grid grid-cols-3 gap-2.5 text-center">
+          <div class="rounded-2xl py-3 px-2 apple-pill-bg">
+            <div class="text-[11px] font-medium text-muted">Today</div>
+            <div id="fcToday" class="text-2xl font-bold text-main tabular-nums mt-0.5">0</div>
+          </div>
+          <div class="rounded-2xl py-3 px-2 apple-pill-bg">
+            <div class="text-[11px] font-medium text-muted">Tomorrow</div>
+            <div id="fcTomorrow" class="text-2xl font-bold text-main tabular-nums mt-0.5">0</div>
+          </div>
+          <div class="rounded-2xl py-3 px-2 apple-pill-bg">
+            <div class="text-[11px] font-medium text-muted">7 Days</div>
+            <div id="fcWeek" class="text-2xl font-bold text-main tabular-nums mt-0.5">0</div>
+          </div>
+        </div>
+        <p id="fcBreakdown" class="text-[11px] text-muted text-center tabular-nums"></p>
+      </section>
+
+      <!-- 3. Accuracy -->
+      <section class="apple-card rounded-3xl p-5 space-y-3">
+        <h3 class="text-sm font-bold text-main">Accuracy</h3>
+        <div class="grid grid-cols-2 gap-2.5">
+          <div class="rounded-2xl px-3.5 py-2.5 apple-pill-bg flex items-center justify-between">
+            <span class="text-xs font-medium text-muted">Vocab</span>
+            <span id="accVocab" class="text-sm font-bold text-main tabular-nums">—</span>
+          </div>
+          <div class="rounded-2xl px-3.5 py-2.5 apple-pill-bg flex items-center justify-between">
+            <span class="text-xs font-medium text-muted">Gender</span>
+            <span id="accGender" class="text-sm font-bold text-main tabular-nums">—</span>
+          </div>
+          <div class="rounded-2xl px-3.5 py-2.5 apple-pill-bg flex items-center justify-between">
+            <span class="text-xs font-medium text-muted">Plurals</span>
+            <span id="accPlural" class="text-sm font-bold text-main tabular-nums">—</span>
+          </div>
+          <div class="rounded-2xl px-3.5 py-2.5 apple-pill-bg flex items-center justify-between">
+            <span class="text-xs font-medium text-muted">Verbs</span>
+            <span id="accVerb" class="text-sm font-bold text-main tabular-nums">—</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Hard Words -->
+      <section class="apple-card rounded-3xl p-5 space-y-3">
+        <div class="flex items-center justify-between">
+          <h3 class="text-sm font-bold text-main">Hard Words</h3>
+          <span class="text-[11px] text-faint">Tap to inspect</span>
+        </div>
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+          <button type="button" data-hard-tab="ALL" class="hard-tab-btn px-3 py-1 rounded-full text-xs font-semibold shrink-0 cursor-pointer">All</button>
+          <button type="button" data-hard-tab="VOCAB" class="hard-tab-btn px-3 py-1 rounded-full text-xs font-semibold shrink-0 cursor-pointer">Vocab</button>
+          <button type="button" data-hard-tab="GENDER" class="hard-tab-btn px-3 py-1 rounded-full text-xs font-semibold shrink-0 cursor-pointer">Gender</button>
+          <button type="button" data-hard-tab="PLURAL" class="hard-tab-btn px-3 py-1 rounded-full text-xs font-semibold shrink-0 cursor-pointer">Plurals</button>
+          <button type="button" data-hard-tab="VERB" class="hard-tab-btn px-3 py-1 rounded-full text-xs font-semibold shrink-0 cursor-pointer">Verbs</button>
+        </div>
+        <div id="hardWordsList" class="divide-y divide-[var(--border-subtle)]"></div>
+        <p id="hardWordsEmpty" class="hidden py-6 text-center text-xs text-muted">No missed words yet in this category.</p>
+      </section>
+    </main>
+  </div>
+
   <!-- =========================================================================
        VIEW 4: SESSION COMPLETE SUMMARY
        ========================================================================= -->
+
   <div id="view-complete" class="hidden min-h-screen flex flex-col items-center justify-center px-5 safe-top safe-bottom">
     <div class="max-w-md w-full apple-card rounded-3xl p-7 text-center space-y-6 anim-fade-up">
       <div class="w-16 h-16 mx-auto rounded-3xl bg-accent-soft text-accent flex items-center justify-center text-3xl">
@@ -1247,21 +1361,30 @@
         <input id="editExEnInp" type="text" placeholder="Example EN (optional)" class="w-full rounded-xl px-3 py-2 text-sm apple-pill-bg text-main border border-subtle focus:outline-none" />
         <button type="submit" class="w-full py-2.5 rounded-xl text-white text-xs font-semibold cursor-pointer" style="background-color: var(--accent);">Save Local Fix</button>
       </form>
-      <!-- SRS Status & Actions -->
-      <div class="pt-2 border-t border-subtle flex items-center justify-between gap-2">
-        <div class="text-xs text-muted">
-          SRS: <span id="inspectSrsStage" class="font-bold text-main">New</span>
-          <span id="inspectNextDue" class="block text-[11px] text-faint"></span>
+            <!-- SRS Status & Actions -->
+      <div class="pt-3 border-t border-subtle space-y-3">
+        <div class="flex items-center justify-between gap-2">
+          <div class="text-xs text-muted">
+            Vocab SRS: <span id="inspectSrsStage" class="font-bold text-main">New</span>
+            <span id="inspectNextDue" class="block text-[11px] text-faint"></span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <button id="inspectResetBtn" type="button" class="px-3 py-1.5 rounded-xl text-xs font-semibold apple-pill-bg text-muted hover:text-main cursor-pointer">
+              Reset
+            </button>
+            <button id="inspectBurnBtn" type="button" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-accent-soft text-accent cursor-pointer">
+              Burn
+            </button>
+          </div>
         </div>
-        <div class="flex items-center gap-2">
-          <button id="inspectResetBtn" type="button" class="px-3 py-1.5 rounded-xl text-xs font-semibold apple-pill-bg text-muted hover:text-main cursor-pointer">
-            Reset
-          </button>
-          <button id="inspectBurnBtn" type="button" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-accent-soft text-accent cursor-pointer">
-            Burn
+        <div id="inspectDrillSrsRow" class="hidden flex items-center justify-between gap-2 pt-2 border-t border-subtle">
+          <div id="inspectDrillSrs" class="flex flex-wrap gap-1.5 text-[11px]"></div>
+          <button id="inspectResetDrillsBtn" type="button" class="px-2.5 py-1 rounded-xl text-[11px] font-semibold apple-pill-bg text-muted hover:text-main shrink-0 cursor-pointer">
+            Reset Drills
           </button>
         </div>
       </div>
+
     </div>
   </div>
 
@@ -1438,7 +1561,7 @@
       <div class="space-y-3 pt-4 border-t border-subtle">
         <h4 class="text-[11px] font-bold uppercase tracking-wider text-faint">Daily Pacing</h4>
 
-        <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center justify-between gap-3">
           <span class="text-sm font-medium text-main">Session Size</span>
           <select id="setSessionSize" class="rounded-xl px-3 py-1.5 text-sm font-semibold apple-pill-bg text-main border border-subtle focus:outline-none">
             <option value="10">10 cards</option>
@@ -1447,6 +1570,18 @@
             <option value="50">50 cards</option>
           </select>
         </div>
+
+        <div class="flex items-center justify-between gap-3">
+          <span class="text-sm font-medium text-main">Verb Session Size</span>
+          <select id="setVerbSessionSize" class="rounded-xl px-3 py-1.5 text-sm font-semibold apple-pill-bg text-main border border-subtle focus:outline-none">
+            <option value="5">5 verbs</option>
+            <option value="6">6 verbs</option>
+            <option value="8">8 verbs</option>
+            <option value="10">10 verbs</option>
+            <option value="15">15 verbs</option>
+          </select>
+        </div>
+
 
         <div class="flex items-center justify-between gap-3">
           <span class="text-sm font-medium text-main">New Words / Day</span>
@@ -1518,72 +1653,83 @@
   </div>
 
   <!-- =========================================================================
-       MODAL: GUÍA RÁPIDA (NOTACIÓN & SRS)
+       MODAL: QUICK GUIDE (NOTATION & SRS)
        ========================================================================= -->
   <div id="modal-guide" class="hidden fixed inset-0 z-[60] flex items-end sm:items-center justify-center p-0 sm:p-4" style="background: rgba(0, 0, 0, 0.5); backdrop-filter: blur(4px);">
     <div class="w-full sm:max-w-md apple-card rounded-t-3xl sm:rounded-3xl p-6 max-h-[88vh] overflow-y-auto space-y-4 anim-fade-up safe-bottom">
       <div class="flex items-center justify-between">
-        <h3 class="text-lg font-bold text-main">📖 Guía rápida — DeutschApp</h3>
-        <button id="closeGuideBtn" type="button" class="w-8 h-8 rounded-full apple-pill-bg flex items-center justify-center text-muted hover:text-main cursor-pointer" aria-label="Cerrar">✕</button>
+        <h3 class="text-lg font-bold text-main">📖 Quick Guide — DeutschApp</h3>
+        <button id="closeGuideBtn" type="button" class="w-8 h-8 rounded-full apple-pill-bg flex items-center justify-center text-muted hover:text-main cursor-pointer" aria-label="Close">✕</button>
       </div>
 
-      <!-- 2 Chuletas Tabs -->
+      <!-- 2 Guide Tabs -->
       <div class="inline-flex p-1 rounded-2xl apple-pill-bg border border-subtle w-full">
-        <button type="button" data-guide-tab="notation" class="guide-tab-btn flex-1 py-2 px-3 rounded-xl text-xs font-semibold transition-all cursor-pointer">📝 Notación</button>
-        <button type="button" data-guide-tab="srs" class="guide-tab-btn flex-1 py-2 px-3 rounded-xl text-xs font-semibold transition-all cursor-pointer">🧠 Niveles SRS</button>
+        <button type="button" data-guide-tab="notation" class="guide-tab-btn flex-1 py-2 px-3 rounded-xl text-xs font-semibold transition-all cursor-pointer">📝 Notation</button>
+        <button type="button" data-guide-tab="srs" class="guide-tab-btn flex-1 py-2 px-3 rounded-xl text-xs font-semibold transition-all cursor-pointer">🧠 SRS System</button>
       </div>
 
-      <!-- Tab 1: Notación Gramatical -->
+      <!-- Tab 1: Grammar Notation -->
       <div id="guide-panel-notation" class="space-y-4 text-xs text-muted leading-relaxed">
         <div class="space-y-2">
-          <h4 class="text-[11px] font-bold uppercase tracking-wider text-faint">🎨 Código de colores (solo visible al revelar)</h4>
+          <h4 class="text-[11px] font-bold uppercase tracking-wider text-faint">🎨 Color Code (revealed after answering)</h4>
           <div class="space-y-1.5">
-            <div class="px-3 py-2 rounded-xl gender-der-pill font-semibold">🔵 Azul pastel = Masculino (der) — ej: der Apfel</div>
-            <div class="px-3 py-2 rounded-xl gender-die-pill font-semibold">🌸 Rosa pastel = Femenino o plural (die) — ej: die Blume</div>
-            <div class="px-3 py-2 rounded-xl gender-das-pill font-semibold">🟢 Verde pastel = Neutro (das) — ej: das Buch</div>
+            <div class="px-3 py-2 rounded-xl gender-der-pill font-semibold">🔵 Pastel Blue = Masculine (der) — e.g. der Apfel</div>
+            <div class="px-3 py-2 rounded-xl gender-die-pill font-semibold">🌸 Pastel Pink = Feminine or Plural (die) — e.g. die Blume</div>
+            <div class="px-3 py-2 rounded-xl gender-das-pill font-semibold">🟢 Pastel Green = Neuter (das) — e.g. das Buch</div>
           </div>
         </div>
 
         <div class="space-y-1.5">
-          <h4 class="text-[11px] font-bold uppercase tracking-wider text-faint">📝 Notación gramatical</h4>
+          <h4 class="text-[11px] font-bold uppercase tracking-wider text-faint">📝 Grammar Notation</h4>
           <ul class="space-y-1.5 apple-pill-bg rounded-2xl p-3.5 text-main">
-            <li><strong>-</strong> → El plural es igual al singular <span class="text-muted">(der Koffer, - → die Koffer)</span></li>
-            <li><strong>-e / -n / -en / -er / -s</strong> → Terminación añadida <span class="text-muted">(die Blume, -n → die Blumen)</span></li>
-            <li><strong>¨-</strong> → Solo añade Umlaut (a→ä, o→ö, u→ü) <span class="text-muted">(der Apfel, ¨- → die Äpfel)</span></li>
-            <li><strong>¨-e / ¨-er</strong> → Umlaut + terminación <span class="text-muted">(der Anfang, ¨-e → die Anfänge)</span></li>
-            <li><strong>(Sg.)</strong> → Solo singular / incontable <span class="text-muted">(das Gepäck (Sg.))</span></li>
-            <li><strong>(Pl.)</strong> → Solo plural <span class="text-muted">(die Eltern (Pl.))</span></li>
-            <li><strong>·</strong> (punto medio) → Verbo separable <span class="text-muted">(ab·holen → ich hole ab)</span></li>
-            <li><strong>hat / ist</strong> → Auxiliar del Perfekt <span class="text-muted">(ist = movimiento o cambio de estado)</span></li>
+            <li><strong>-</strong> → Plural same as singular <span class="text-muted">(der Koffer, - → die Koffer)</span></li>
+            <li><strong>-e / -n / -en / -er / -s</strong> → Ending added <span class="text-muted">(die Blume, -n → die Blumen)</span></li>
+            <li><strong>¨-</strong> → Umlaut only (a→ä, o→ö, u→ü) <span class="text-muted">(der Apfel, ¨- → die Äpfel)</span></li>
+            <li><strong>¨-e / ¨-er</strong> → Umlaut + ending <span class="text-muted">(der Anfang, ¨-e → die Anfänge)</span></li>
+            <li><strong>(Sg.)</strong> → Singular / uncountable only <span class="text-muted">(das Gepäck (Sg.))</span></li>
+            <li><strong>(Pl.)</strong> → Plural only <span class="text-muted">(die Eltern (Pl.))</span></li>
+            <li><strong>·</strong> (middle dot) → Separable verb <span class="text-muted">(ab·holen → er holt ab)</span></li>
+            <li><strong>hat / ist</strong> → Perfekt auxiliary <span class="text-muted">(ist = movement or change of state)</span></li>
+            <li><strong>Fem / Konj. II</strong> → Feminine form &amp; key Konjunktiv II</li>
           </ul>
         </div>
 
         <div class="space-y-1.5">
-          <h4 class="text-[11px] font-bold uppercase tracking-wider text-faint">🏷️ Categorías</h4>
+          <h4 class="text-[11px] font-bold uppercase tracking-wider text-faint">🏷️ Word Types</h4>
           <p class="apple-pill-bg rounded-2xl p-3 text-main">
-            <strong>n.</strong> (sustantivo) · <strong>v.</strong> (verbo) · <strong>adj.</strong> (adjetivo) · <strong>adv.</strong> (adverbio) · <strong>prep.</strong> (preposición) · <strong>conj.</strong> (conjunción) · <strong>pron.</strong> (pronombre) · <strong>det.</strong> (determinante) · <strong>part.</strong> (partícula) · <strong>interj.</strong> (interjección) · <strong>phrase</strong> (expresión)
+            <strong>n.</strong> (noun) · <strong>v.</strong> (verb) · <strong>adj.</strong> (adjective) · <strong>adv.</strong> (adverb) · <strong>prep.</strong> (preposition) · <strong>conj.</strong> (conjunction) · <strong>pron.</strong> (pronoun) · <strong>det.</strong> (determiner) · <strong>part.</strong> (particle) · <strong>interj.</strong> (interjection) · <strong>phrase</strong> (expression)
           </p>
         </div>
       </div>
 
-      <!-- Tab 2: Sistema SRS -->
+      <!-- Tab 2: Multi-SRS System -->
       <div id="guide-panel-srs" class="hidden space-y-3 text-xs text-muted leading-relaxed">
-        <h4 class="text-[11px] font-bold uppercase tracking-wider text-faint">🧠 Niveles SRS (estilo WaniKani)</h4>
-        <div class="apple-pill-bg rounded-2xl p-3.5 space-y-2 text-main">
-          <div><strong style="color:#EC4899;">Apprentice (1–4):</strong> 4 h → 8 h → 1 d → 2 d <span class="text-muted">— En aprendizaje activo</span></div>
-          <div><strong style="color:#9333EA;">Guru (1–2):</strong> 1 sem → 2 sem <span class="text-muted">— Consolidándose</span></div>
-          <div><strong style="color:#3B82F6;">Master:</strong> ~1 mes <span class="text-muted">— Memoria a medio plazo</span></div>
-          <div><strong style="color:#D97706;">Enlightened:</strong> ~4 meses <span class="text-muted">— Memoria a largo plazo</span></div>
-          <div><strong>Burned:</strong> permanente <span class="text-muted">— Dominada (no vuelve a salir)</span></div>
+        <div class="space-y-1.5">
+          <h4 class="text-[11px] font-bold uppercase tracking-wider text-faint">🧠 Main Vocabulary SRS (9 levels)</h4>
+          <div class="apple-pill-bg rounded-2xl p-3.5 space-y-1.5 text-main">
+            <div><strong style="color:#EC4899;">Apprentice (1–4):</strong> 4h → 8h → 1d → 2d <span class="text-muted">— Active learning</span></div>
+            <div><strong style="color:#9333EA;">Guru (1–2):</strong> 1w → 2w <span class="text-muted">— Consolidating (counts as Mastered)</span></div>
+            <div><strong style="color:#3B82F6;">Master:</strong> 1 mo · <strong style="color:#D97706;">Enlightened:</strong> 4 mo · <strong>Burned:</strong> retired</div>
+          </div>
         </div>
+
+        <div class="space-y-1.5">
+          <h4 class="text-[11px] font-bold uppercase tracking-wider text-faint">🎯 Grammar Drills SRS (7 levels)</h4>
+          <div class="apple-pill-bg rounded-2xl p-3.5 space-y-1.5 text-main">
+            <div><strong>Intervals:</strong> Lv 1 (8h) → Lv 2 (1d) → Lv 3 (3d) → Lv 4 (7d) → Lv 5 (21d) → Lv 6 (60d) → <strong>Burned</strong></div>
+            <div><strong>Unlocks:</strong> <span class="text-muted">Der/Die/Das at </span><strong>Apprentice 2</strong><span class="text-muted">; Plurals &amp; Verbs at </span><strong>Apprentice 3</strong>.</div>
+            <div><strong>Mastered:</strong> <span class="text-muted">Lv 4+ counts toward Skill Mastery in Progress.</span></div>
+          </div>
+        </div>
+
         <div class="apple-pill-bg rounded-2xl p-3.5 space-y-1.5 text-muted">
-          <div><strong class="text-main">Learn New Words:</strong> desbloquea palabras nuevas directamente a Apprentice 1.</div>
-          <div><strong class="text-main">Reviews (DE → EN y EN → DE):</strong> repasa solo palabras pendientes y sube o baja niveles SRS.</div>
-          <div><strong class="text-accent">Der/Die/Das, Plurales, Verbos y Free Practice:</strong> practican palabras ya estudiadas sin modificar el SRS.</div>
+          <div><strong class="text-main">SRS vs. Free Practice:</strong> Switch at the top of Home to practice any started word (Apprentice 1+) without affecting SRS.</div>
+          <div><strong class="text-main">Strict drills:</strong> Plurals and Verbs require exact spelling (no typo leniency) and re-queue misses within the session.</div>
         </div>
       </div>
     </div>
   </div>
+
   <!-- =========================================================================
        APPLICATION SCRIPT
        ========================================================================= -->
@@ -1615,8 +1761,23 @@
       { stage: 6, name: 'Guru 2',       short: 'Guru 2',       hours: 24 * 14 },
       { stage: 7, name: 'Master',       short: 'Master',       hours: 24 * 30 },
       { stage: 8, name: 'Enlightened',  short: 'Enlightened',  hours: 24 * 120 },
-      { stage: 9, name: 'Burned',       short: 'Burned',       hours: null },
+            { stage: 9, name: 'Burned',       short: 'Burned',       hours: null },
     ];
+
+    // Grammar Drills SRS Stages (7 steps: 8h -> 1d -> 3d -> 7d -> 21d -> 60d -> Burned)
+    const DRILL_SRS_STAGES = [
+      { stage: 0, name: 'Ready',  short: 'Ready',  hours: 0 },
+      { stage: 1, name: 'Lv 1',   short: 'Lv 1',   hours: 8 },
+      { stage: 2, name: 'Lv 2',   short: 'Lv 2',   hours: 24 },
+      { stage: 3, name: 'Lv 3',   short: 'Lv 3',   hours: 24 * 3 },
+      { stage: 4, name: 'Lv 4',   short: 'Lv 4',   hours: 24 * 7 },
+      { stage: 5, name: 'Lv 5',   short: 'Lv 5',   hours: 24 * 21 },
+      { stage: 6, name: 'Lv 6',   short: 'Lv 6',   hours: 24 * 60 },
+      { stage: 7, name: 'Burned', short: 'Burned', hours: null },
+    ];
+
+    const DRILL_UNLOCK_STAGE = { gender: 2, plural: 3, verb: 3 };
+
 
     // Curated 32-Word Goethe A1 & A2 Built-in Starter Dataset
     const STARTER_VOCAB = [
@@ -1664,8 +1825,11 @@
       pluralFormat: 'abbreviated', // 'abbreviated' | 'full'
       soundEffects: true,        // true | false
       direction: 'DE_EN',        // 'DE_EN' | 'EN_DE'
+      srsMode: 'srs',            // 'srs' | 'free'
       sessionSize: 20,
+      verbSessionSize: 6,
       newPerDay: 10,
+
       filterLevel: 'ALL',        // 'ALL' | 'A1' | 'A2'
       filterCat: 'ALL',          // 'ALL' | 'NOUN' | 'VERB' | 'ADJ' | 'OTHER'
       filterStarred: false,
@@ -1745,6 +1909,11 @@
         isFinished: false,
       },
 
+      // Progress View UI State
+      progressView: {
+        hardTab: 'ALL',
+      },
+
       // Dictionary UI State
       dict: {
         query: '',
@@ -1752,6 +1921,7 @@
         pageSize: 80,
         inspectingId: null,
       },
+
     };
 
     // =========================================================================
@@ -2430,33 +2600,209 @@
       return copy;
     }
 
-    /**
-     * Smoothly spreads overdue items across the next 5 days.
-     */
-    function spreadOverdueReviews() {
-      const now = Date.now();
-      const allDueIds = [];
+    // =========================================================================
+    // GRAMMAR DRILLS MULTI-SRS ENGINE (GENDER, PLURALS, VERBS)
+    // =========================================================================
 
-      for (const [id, p] of Object.entries(app.progress)) {
-        if (p && p.stage >= 1 && p.stage < 9 && p.nextReview && p.nextReview <= now) {
-          allDueIds.push(id);
+    function isWordEligibleForFacet(w, facet) {
+      if (facet === 'gender') {
+        const a = (w.article || '').toLowerCase().trim();
+        return ['der', 'die', 'das'].includes(a) && w.plural !== '(Pl.)';
+      }
+      if (facet === 'plural') {
+        return w.pos === 'n.' && w.plural && w.plural !== '(Sg.)' && w.plural !== '(Pl.)';
+      }
+      if (facet === 'verb') {
+        return w.pos === 'v.';
+      }
+      return false;
+    }
+
+    function getDrillFacet(prog, facet) {
+      if (!prog[facet]) {
+        prog[facet] = { stage: 0, nextReview: null, rightCount: 0, wrongCount: 0, lastReviewed: null };
+      }
+      return prog[facet];
+    }
+
+    function isDrillUnlocked(w, facet) {
+      const p = app.progress[w.id];
+      if (!p) return false;
+      const fStage = p[facet]?.stage || 0;
+      return fStage >= 1 || p.stage >= DRILL_UNLOCK_STAGE[facet];
+    }
+
+    function getFilteredForDrills() {
+      const { filterLevel, filterStarred } = app.settings;
+      return app.vocab.filter((w) => {
+        if (filterLevel !== 'ALL' && (w.level || '').toUpperCase() !== filterLevel) return false;
+        if (filterStarred && !app.progress[w.id]?.starred) return false;
+        return true;
+      });
+    }
+
+    function getDrillPools(facet) {
+      const now = Date.now();
+      const overdueThreshold = now - 24 * 60 * 60 * 1000;
+      const due = [], overdue = [], unlocked = [], freePool = [];
+
+      for (const w of getFilteredForDrills()) {
+        if (!isWordEligibleForFacet(w, facet)) continue;
+        const p = app.progress[w.id];
+        if (!p || p.stage < 1) continue;
+        freePool.push(w);
+
+        if (!isDrillUnlocked(w, facet)) continue;
+        unlocked.push(w);
+        const fp = p[facet];
+        const fStage = fp ? (fp.stage || 0) : 0;
+
+        if (fStage === 0) {
+          due.push(w);
+        } else if (fStage < 7 && fp.nextReview && fp.nextReview <= now) {
+          due.push(w);
+          if (fp.nextReview <= overdueThreshold) overdue.push(w);
+        }
+      }
+      return { due, overdue, unlocked, freePool };
+    }
+
+    function applyDrillSrsOutcome(wordId, facet, isCorrect, hadWrongInSession) {
+      const prog = getWordProgress(wordId);
+      const fp = getDrillFacet(prog, facet);
+      const oldStage = fp.stage || 0;
+
+      if (isCorrect) {
+        const newStage = hadWrongInSession ? Math.max(1, oldStage) : Math.min(7, oldStage + 1);
+        fp.stage = newStage;
+        fp.rightCount = (fp.rightCount || 0) + 1;
+        fp.lastReviewed = Date.now();
+        const stDef = DRILL_SRS_STAGES[newStage];
+        fp.nextReview = stDef.hours === null ? null : Date.now() + stDef.hours * 3600 * 1000;
+        saveProgress();
+        recordDailyStudyActivity(false);
+
+        if (!hadWrongInSession) {
+          if (newStage === 7) {
+            playSound('levelup');
+            showSrsFloatingPill('🔥 Burned!', 'burn');
+          } else if (newStage === 4) {
+            playSound('levelup');
+            showSrsFloatingPill(`↑ ${stDef.name} · Mastered`, 'up');
+          } else {
+            playSound('correct');
+            showSrsFloatingPill(`↑ ${stDef.name}`, 'up');
+          }
+        } else {
+          playSound('correct');
+        }
+      } else {
+        const penalty = oldStage >= 4 ? 2 : 1;
+        const newStage = oldStage === 0 ? 1 : Math.max(1, oldStage - penalty);
+        fp.stage = newStage;
+        fp.wrongCount = (fp.wrongCount || 0) + 1;
+        fp.lastReviewed = Date.now();
+        fp.nextReview = Date.now() + DRILL_SRS_STAGES[newStage].hours * 3600 * 1000;
+        saveProgress();
+        playSound('wrong');
+        showSrsFloatingPill(`↓ ${DRILL_SRS_STAGES[newStage].name}`, 'down');
+      }
+    }
+
+    const INSEPARABLE_VERB_PREFIXES = ['be', 'emp', 'ent', 'er', 'ge', 'miss', 'ver', 'zer', 'über', 'unter', 'wieder'];
+
+    function conjugateRegularVerb(wordStr) {
+      const raw = String(wordStr || '').trim();
+      let refl = '', w = raw;
+      const mRefl = raw.match(/^(\(sich\)|sich)\s+(.+)$/i);
+      if (mRefl) {
+        refl = mRefl[1];
+        w = mRefl[2].trim();
+      } else {
+        const mObj = raw.match(/^jemanden\s+(.+)$/i);
+        if (mObj) w = mObj[1].trim();
+      }
+
+      const lo = w.toLowerCase();
+      let sepPrefix = '', baseInf = w;
+      if (!w.includes(' ') && !NON_SEPARABLE_VERBS.has(lo)) {
+        for (const p of SEPARABLE_PREFIXES) {
+          if (lo.startsWith(p)) {
+            const rest = lo.slice(p.length);
+            if (rest.length >= 4 && (rest.endsWith('en') || rest.endsWith('eln') || rest.endsWith('ern'))) {
+              sepPrefix = w.slice(0, p.length);
+              baseInf = w.slice(p.length);
+              break;
+            }
+          }
         }
       }
 
-      if (allDueIds.length === 0) {
+      const bl = baseInf.toLowerCase();
+      let stem;
+      if (bl.endsWith('eln') || bl.endsWith('ern')) stem = baseInf.slice(0, -1);
+      else if (bl.endsWith('en')) stem = baseInf.slice(0, -2);
+      else stem = baseInf.slice(0, -1);
+
+      const sl = stem.toLowerCase();
+      const needsE = /(d|t)$/.test(sl) || /(ch|[^aeiouäöülrhmn])(m|n)$/.test(sl);
+      const e = needsE ? 'e' : '';
+      const presCore = `${stem}${e}t`;
+      const pretCore = `${stem}${e}te`;
+
+      let noGe = bl.endsWith('ieren');
+      if (!noGe) {
+        for (const ip of INSEPARABLE_VERB_PREFIXES) {
+          if (bl.startsWith(ip) && bl.length > ip.length + 3) {
+            noGe = true;
+            break;
+          }
+        }
+      }
+
+      const part = sepPrefix
+        ? `${sepPrefix}${noGe ? '' : 'ge'}${presCore}`
+        : `${noGe ? '' : 'ge'}${presCore}`;
+
+      const rPost = refl ? ` ${refl}` : '';
+      const sepPost = sepPrefix ? ` ${sepPrefix}` : '';
+      return `${presCore}${rPost}${sepPost}, ${pretCore}${rPost}${sepPost}, hat${rPost} ${part}`;
+    }
+
+    /**
+     * Smoothly spreads overdue items across ALL 4 SRS queues over the next 5 days.
+     */
+    function spreadOverdueReviews() {
+      const now = Date.now();
+      const targets = [];
+
+      for (const p of Object.values(app.progress)) {
+        if (!p) continue;
+        if (p.stage >= 1 && p.stage < 9 && p.nextReview && p.nextReview <= now) {
+          targets.push(p);
+        }
+        for (const facet of ['gender', 'plural', 'verb']) {
+          const fp = p[facet];
+          if (fp && fp.stage >= 1 && fp.stage < 7 && fp.nextReview && fp.nextReview <= now) {
+            targets.push(fp);
+          }
+        }
+      }
+
+      if (targets.length === 0) {
         showToast('No overdue reviews to spread');
         return;
       }
 
-      const shuffled = shuffleArray(allDueIds);
+      const shuffled = shuffleArray(targets);
       const keepNow = Math.min(10, Math.ceil(shuffled.length * 0.2));
       const toSpread = shuffled.slice(keepNow);
 
       const msPerDay = 24 * 60 * 60 * 1000;
-      toSpread.forEach((id, idx) => {
-        const dayBucket = (idx % 5) + 1; // 1 to 5 days out
+      toSpread.forEach((obj, idx) => {
+        const dayBucket = (idx % 5) + 1;
         const jitterHours = Math.floor(Math.random() * 8) * 60 * 60 * 1000;
-        app.progress[id].nextReview = now + dayBucket * msPerDay + jitterHours;
+        obj.nextReview = now + dayBucket * msPerDay + jitterHours;
       });
 
       saveProgress();
@@ -2467,7 +2813,7 @@
     // =========================================================================
     // UI NAVIGATION & TOASTS
     // =========================================================================
-    const VIEWS = ['view-home', 'view-study', 'view-articles', 'view-plurals', 'view-verbs', 'view-complete', 'view-dictionary'];
+    const VIEWS = ['view-home', 'view-study', 'view-articles', 'view-plurals', 'view-verbs', 'view-progress', 'view-complete', 'view-dictionary'];
 
     function showView(viewId) {
       VIEWS.forEach((id) => {
@@ -2599,6 +2945,7 @@
       document.getElementById('setShowArticleFront').checked = !!app.settings.showArticleFront;
       document.getElementById('setSoundEffects').checked = !!app.settings.soundEffects;
       document.getElementById('setSessionSize').value = String(app.settings.sessionSize);
+      document.getElementById('setVerbSessionSize').value = String(app.settings.verbSessionSize || 6);
       document.getElementById('setNewPerDay').value = String(app.settings.newPerDay);
 
       // Font buttons
@@ -2639,7 +2986,7 @@
       let totalA2 = 0, learnedA2 = 0;
       let learnedTotal = 0, masteredTotal = 0;
       let srsApp = 0, srsGuru = 0, srsMaster = 0, srsEnlight = 0, srsBurn = 0;
-      let nounCount = 0, pluralCount = 0, verbDrillCount = 0;
+      let gUnl = 0, gMast = 0, pUnl = 0, pMast = 0, vUnl = 0, vMast = 0;
 
       for (const w of app.vocab) {
         const p = app.progress[w.id];
@@ -2663,14 +3010,17 @@
         else if (stage === 8) srsEnlight++;
         else if (stage === 9) srsBurn++;
 
-        if (stage >= 1 && w.article && ['der', 'die', 'das'].includes(w.article.toLowerCase()) && w.plural !== '(Pl.)') {
-          nounCount++;
+        if (isWordEligibleForFacet(w, 'gender') && isDrillUnlocked(w, 'gender')) {
+          gUnl++;
+          if ((p?.gender?.stage || 0) >= 4) gMast++;
         }
-        if (stage >= 1 && w.pos === 'n.' && w.plural && w.plural !== '(Sg.)' && w.plural !== '(Pl.)') {
-          pluralCount++;
+        if (isWordEligibleForFacet(w, 'plural') && isDrillUnlocked(w, 'plural')) {
+          pUnl++;
+          if ((p?.plural?.stage || 0) >= 4) pMast++;
         }
-        if (stage >= 1 && w.pos === 'v.' && (w.verb_forms || w.konj2)) {
-          verbDrillCount++;
+        if (isWordEligibleForFacet(w, 'verb') && isDrillUnlocked(w, 'verb')) {
+          vUnl++;
+          if ((p?.verb?.stage || 0) >= 4) vMast++;
         }
       }
 
@@ -2694,14 +3044,23 @@
       document.getElementById('srsEnlightened').textContent = String(srsEnlight);
       document.getElementById('srsBurned').textContent = String(srsBurn);
 
-      document.getElementById('nounCountBadge').textContent = `${nounCount} studied`;
-      document.getElementById('pluralCountBadge').textContent = `${pluralCount} studied`;
-      document.getElementById('verbCountBadge').textContent = `${verbDrillCount} studied`;
+      // Home Progress card mini-bars (% Mastered Lv 4+ over unlocked)
+      document.getElementById('homeProgGenderBar').style.width = `${gUnl ? Math.round((gMast / gUnl) * 100) : 0}%`;
+      document.getElementById('homeProgPluralBar').style.width = `${pUnl ? Math.round((pMast / pUnl) * 100) : 0}%`;
+      document.getElementById('homeProgVerbBar').style.width = `${vUnl ? Math.round((vMast / vUnl) * 100) : 0}%`;
+
       document.getElementById('dictSubtitle').textContent = `Browse ${app.vocab.length.toLocaleString()} words, notes & SRS`;
 
-      // Direction toggle buttons
+      // Direction & SRS Mode toggle buttons
       document.querySelectorAll('.dir-toggle-btn').forEach((btn) => {
         const active = btn.dataset.dir === app.settings.direction;
+        btn.style.backgroundColor = active ? 'var(--bg-surface)' : 'transparent';
+        btn.style.color = active ? 'var(--text-primary)' : 'var(--text-secondary)';
+        btn.style.boxShadow = active ? 'var(--shadow-card)' : 'none';
+      });
+      const isFreeMode = app.settings.srsMode === 'free';
+      document.querySelectorAll('.srs-toggle-btn').forEach((btn) => {
+        const active = btn.dataset.studySrs === (app.settings.srsMode || 'srs');
         btn.style.backgroundColor = active ? 'var(--bg-surface)' : 'transparent';
         btn.style.color = active ? 'var(--text-primary)' : 'var(--text-secondary)';
         btn.style.boxShadow = active ? 'var(--shadow-card)' : 'none';
@@ -2722,6 +3081,36 @@
       });
       styleChip(document.getElementById('filterStarredBtn'), !!app.settings.filterStarred);
 
+      // Drill SRS pools & badges
+      const gPool = getDrillPools('gender');
+      const pPool = getDrillPools('plural');
+      const vPool = getDrillPools('verb');
+
+      const updateDrillCard = (badgeId, subId, pool, srsSubLabel) => {
+        const b = document.getElementById(badgeId);
+        const s = document.getElementById(subId);
+        if (isFreeMode) {
+          b.textContent = `${pool.freePool.length} studied`;
+          b.className = 'px-2 py-0.5 rounded-full text-[11px] font-semibold apple-pill-bg text-muted tabular-nums';
+          s.textContent = 'Free Practice · No SRS';
+        } else {
+          if (pool.due.length > 0) {
+            b.textContent = `${pool.due.length} due`;
+            b.className = 'px-2 py-0.5 rounded-full text-[11px] font-semibold bg-accent-soft text-accent tabular-nums';
+          } else if (pool.unlocked.length > 0) {
+            b.textContent = '✓ Caught up';
+            b.className = 'px-2 py-0.5 rounded-full text-[11px] font-semibold apple-pill-bg text-muted';
+          } else {
+            b.textContent = '0 unlocked';
+            b.className = 'px-2 py-0.5 rounded-full text-[11px] font-semibold apple-pill-bg text-faint';
+          }
+          s.textContent = srsSubLabel;
+        }
+      };
+      updateDrillCard('nounCountBadge', 'articlesCardSub', gPool, 'Gender SRS');
+      updateDrillCard('pluralCountBadge', 'pluralsCardSub', pPool, 'Plural SRS');
+      updateDrillCard('verbCountBadge', 'verbsCardSub', vPool, 'Stammformen SRS');
+
       // Due, Studied & New summary (strictly separated)
       const { due, overdue, fresh } = getDueAndNewPools();
       const studiedInFilter = getFilteredVocab().filter((w) => (app.progress[w.id]?.stage || 0) >= 1);
@@ -2729,21 +3118,27 @@
 
       document.getElementById('studyModeBadge').textContent = app.settings.inputMode === 'typing' ? 'Typing' : 'Flip';
       const srsBadge = document.getElementById('reviewSrsBadge');
-      srsBadge.textContent = 'Updates SRS';
-      srsBadge.style.color = 'var(--accent)';
+      srsBadge.textContent = isFreeMode ? 'Free Practice · No SRS' : 'Updates SRS';
+      srsBadge.style.color = isFreeMode ? 'var(--text-secondary)' : 'var(--accent)';
 
-      document.getElementById('dueCountNumber').textContent = String(due.length);
-      document.getElementById('dueSummaryText').textContent = `${due.length} due now · ${studiedInFilter.length} studying`;
+      document.getElementById('dueCountNumber').textContent = String(isFreeMode ? studiedInFilter.length : due.length);
+      document.getElementById('dueSummaryText').textContent = isFreeMode
+        ? `${studiedInFilter.length} studied · No SRS impact`
+        : `${due.length} due now · ${studiedInFilter.length} studying`;
 
       const startBtn = document.getElementById('startStudyBtn');
       const startLabel = document.getElementById('startStudyBtnLabel');
-      if (due.length > 0) {
+      if (studiedInFilter.length === 0) {
+        startLabel.textContent = 'Unlock Words in Learn First';
+        startBtn.style.opacity = '0.6';
+      } else if (isFreeMode) {
+        const count = Math.min(studiedInFilter.length, app.settings.sessionSize);
+        startLabel.textContent = `Start Free Practice (${count} cards)`;
+        startBtn.style.opacity = '1';
+      } else if (due.length > 0) {
         const count = Math.min(due.length, app.settings.sessionSize);
         startLabel.textContent = `Start Reviews (${count} cards)`;
         startBtn.style.opacity = '1';
-      } else if (studiedInFilter.length === 0) {
-        startLabel.textContent = 'Unlock Words in Learn First';
-        startBtn.style.opacity = '0.6';
       } else {
         startLabel.textContent = 'All Caught Up · Free Practice';
         startBtn.style.opacity = '0.9';
@@ -2757,9 +3152,12 @@
       learnBtn.disabled = fresh.length === 0;
       learnBtn.style.opacity = fresh.length === 0 ? '0.5' : '1';
 
-      // Overdue Banner (shown if overdue > 0 or due > 15)
+      // Overdue Banner across all 4 SRS queues
       const overdueBanner = document.getElementById('overdueBanner');
-      const overdueNum = overdue.length > 0 ? overdue.length : (due.length > 15 ? due.length : 0);
+      const totalOverdue = overdue.length + gPool.overdue.length + pPool.overdue.length + vPool.overdue.length;
+      const totalDueAll = due.length + gPool.due.length + pPool.due.length + vPool.due.length;
+      const overdueNum = totalOverdue > 0 ? totalOverdue : (totalDueAll > 25 ? totalDueAll : 0);
+
       if (overdueNum > 0) {
         document.getElementById('overdueCountText').textContent = `${overdueNum} overdue`;
         overdueBanner.classList.remove('hidden');
@@ -2785,6 +3183,8 @@
     function startStudySession(mode = 'review') {
       if (mode === true) mode = 'free';
       if (mode === false) mode = 'review';
+      if (mode === 'review' && app.settings.srsMode === 'free') mode = 'free';
+
 
       let queue = [];
       const filtered = getFilteredVocab();
@@ -3288,28 +3688,31 @@
     }
 
     // =========================================================================
-    // MINI-MODE: DER / DIE / DAS DRILL
+    // MINI-MODE: DER / DIE / DAS DRILL (SRS & FREE PRACTICE)
     // =========================================================================
 
     function startArticleDrill() {
-      const isStudiedSingularNoun = (w) => {
-        const p = app.progress[w.id];
-        const a = (w.article || '').toLowerCase().trim();
-        return p && p.stage >= 1 && ['der', 'die', 'das'].includes(a) && w.plural !== '(Pl.)';
-      };
+      const pool = getDrillPools('gender');
+      let isSrs = (app.settings.srsMode || 'srs') === 'srs';
+      let source = isSrs ? pool.due : pool.freePool;
 
-      let nouns = getFilteredVocab().filter(isStudiedSingularNoun);
-      if (nouns.length === 0) {
-        nouns = app.vocab.filter(isStudiedSingularNoun);
-      }
-      if (nouns.length === 0) {
+      if (isSrs && source.length === 0) {
+        if (pool.freePool.length === 0) {
+          showToast('Unlock some nouns in Learn New Words first');
+          return;
+        }
+        isSrs = false;
+        source = pool.freePool;
+        showToast('All caught up · Free Practice');
+      } else if (source.length === 0) {
         showToast('Unlock some nouns in Learn New Words first');
         return;
       }
 
-      const selected = shuffleArray(nouns).slice(0, app.settings.sessionSize);
+      const selected = shuffleArray(source).slice(0, app.settings.sessionSize);
       app.articleDrill = {
         active: true,
+        isSrs,
         queue: selected,
         index: 0,
         totalInitial: selected.length,
@@ -3321,9 +3724,16 @@
         nextTimer: null,
       };
 
+      const tagEl = document.getElementById('articleModeTag');
+      tagEl.textContent = isSrs ? 'Gender SRS' : 'Free Practice · No SRS';
+      tagEl.className = isSrs
+        ? 'mb-3 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-accent-soft text-accent'
+        : 'mb-3 px-2.5 py-0.5 rounded-full text-[11px] font-semibold apple-pill-bg text-muted';
+
       showView('view-articles');
       loadNextArticleCard();
     }
+
 
     function loadNextArticleCard() {
       clearTimeout(app.articleDrill.nextTimer);
@@ -3396,13 +3806,15 @@
         }
       });
 
+      const hadWrong = (app.articleDrill.wrongTracker[w.id] || 0) > 0;
       if (isRight) {
         app.articleDrill.combo++;
-        if (!app.articleDrill.wrongTracker[w.id]) app.articleDrill.firstTryCorrect++;
+        if (!hadWrong) app.articleDrill.firstTryCorrect++;
         app.articleDrill.queue.shift();
         app.articleDrill.completedCount++;
         block.classList.add('anim-spring-pop');
-        playSound('correct');
+        if (app.articleDrill.isSrs) applyDrillSrsOutcome(w.id, 'gender', true, hadWrong);
+        else playSound('correct');
       } else {
         app.articleDrill.combo = 0;
         app.articleDrill.wrongTracker[w.id] = (app.articleDrill.wrongTracker[w.id] || 0) + 1;
@@ -3416,8 +3828,10 @@
           app.articleDrill.queue.splice(insertAt, 0, current);
         }
         block.classList.add('anim-gentle-shake');
-        playSound('wrong');
+        if (app.articleDrill.isSrs) applyDrillSrsOutcome(w.id, 'gender', false, hadWrong);
+        else playSound('wrong');
       }
+
 
       document.getElementById('articleCombo').textContent = String(app.articleDrill.combo);
       const pct = Math.round((app.articleDrill.completedCount / Math.max(1, app.articleDrill.totalInitial)) * 100);
@@ -3434,7 +3848,9 @@
       const acc = total > 0 ? Math.round((app.articleDrill.firstTryCorrect / total) * 100) : 100;
 
       document.getElementById('completeTitle').textContent = 'Gender Drill Complete!';
-      document.getElementById('completeSubtitle').textContent = 'Your article intuition is getting sharper.';
+      document.getElementById('completeSubtitle').textContent = app.articleDrill.isSrs
+        ? 'Gender SRS updated — great job!'
+        : 'Free Practice · No SRS impact.';
       document.getElementById('completeReviewed').textContent = String(total);
       document.getElementById('completeAccuracy').textContent = `${acc}%`;
       document.getElementById('completeStreak').textContent = String(app.stats.streak || 0);
@@ -3460,21 +3876,27 @@
     }
 
     function startPluralDrill() {
-      const isStudiedCountable = (w) => {
-        const p = app.progress[w.id];
-        return p && p.stage >= 1 && w.pos === 'n.' && w.plural && w.plural !== '(Sg.)' && w.plural !== '(Pl.)';
-      };
+      const pool = getDrillPools('plural');
+      let isSrs = (app.settings.srsMode || 'srs') === 'srs';
+      let source = isSrs ? pool.due : pool.freePool;
 
-      let nouns = getFilteredVocab().filter(isStudiedCountable);
-      if (nouns.length === 0) nouns = app.vocab.filter(isStudiedCountable);
-      if (nouns.length === 0) {
+      if (isSrs && source.length === 0) {
+        if (pool.freePool.length === 0) {
+          showToast('Unlock some nouns in Learn New Words first');
+          return;
+        }
+        isSrs = false;
+        source = pool.freePool;
+        showToast('All caught up · Free Practice');
+      } else if (source.length === 0) {
         showToast('Unlock some nouns in Learn New Words first');
         return;
       }
 
-      const selected = shuffleArray(nouns).slice(0, app.settings.sessionSize);
+      const selected = shuffleArray(source).slice(0, app.settings.sessionSize);
       app.pluralDrill = {
         active: true,
+        isSrs,
         queue: selected,
         totalInitial: selected.length,
         completedCount: 0,
@@ -3486,9 +3908,16 @@
         autoMatchTimer: null,
       };
 
+      const tagEl = document.getElementById('pluralModeTag');
+      tagEl.textContent = isSrs ? 'Plural SRS' : 'Free Practice · No SRS';
+      tagEl.className = isSrs
+        ? 'mb-3 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-accent-soft text-accent'
+        : 'mb-3 px-2.5 py-0.5 rounded-full text-[11px] font-semibold apple-pill-bg text-muted';
+
       showView('view-plurals');
       loadNextPluralCard(false);
     }
+
 
     function loadNextPluralCard(focusNow = false) {
       clearTimeout(app.pluralDrill.autoMatchTimer);
@@ -3555,14 +3984,16 @@
       const isRight = status !== 'wrong';
       const block = document.getElementById('pluralWordBlock');
 
+      const hadWrong = (app.pluralDrill.wrongTracker[w.id] || 0) > 0;
       if (isRight) {
         app.pluralDrill.combo++;
-        if (!app.pluralDrill.wrongTracker[w.id]) app.pluralDrill.firstTryCorrect++;
+        if (!hadWrong) app.pluralDrill.firstTryCorrect++;
         app.pluralDrill.queue.shift();
         app.pluralDrill.completedCount++;
         block.classList.add('anim-spring-pop');
         inp.classList.add('wk-input-correct');
-        playSound('correct');
+        if (app.pluralDrill.isSrs) applyDrillSrsOutcome(w.id, 'plural', true, hadWrong);
+        else playSound('correct');
       } else {
         app.pluralDrill.combo = 0;
         app.pluralDrill.wrongTracker[w.id] = (app.pluralDrill.wrongTracker[w.id] || 0) + 1;
@@ -3577,7 +4008,8 @@
         }
         block.classList.add('anim-gentle-shake');
         inp.classList.add('wk-input-wrong');
-        playSound('wrong');
+        if (app.pluralDrill.isSrs) applyDrillSrsOutcome(w.id, 'plural', false, hadWrong);
+        else playSound('wrong');
       }
 
       const fb = document.getElementById('pluralFeedbackPill');
@@ -3614,7 +4046,9 @@
       const acc = total > 0 ? Math.round((app.pluralDrill.firstTryCorrect / total) * 100) : 100;
 
       document.getElementById('completeTitle').textContent = 'Plural Drill Complete!';
-      document.getElementById('completeSubtitle').textContent = 'Practice · No SRS impact.';
+      document.getElementById('completeSubtitle').textContent = app.pluralDrill.isSrs
+        ? 'Plural SRS updated — great job!'
+        : 'Free Practice · No SRS impact.';
       document.getElementById('completeReviewed').textContent = String(total);
       document.getElementById('completeAccuracy').textContent = `${acc}%`;
       document.getElementById('completeStreak').textContent = String(app.stats.streak || 0);
@@ -3661,7 +4095,7 @@
 
     function getVerbChainSteps(wordObj) {
       let vf = (wordObj.verb_forms || '').trim();
-      if (!vf && wordObj.word === 'brauchen') vf = 'braucht, brauchte, hat gebraucht';
+      if (!vf) vf = conjugateRegularVerb(wordObj.word);
       const parts = vf ? vf.split(',').map((s) => s.trim()).filter(Boolean) : [];
       const steps = [];
 
@@ -3690,22 +4124,29 @@
       return 'wrong';
     }
 
-    function startVerbDrill() {
-      const isStudiedDrillVerb = (w) => {
-        const p = app.progress[w.id];
-        return p && p.stage >= 1 && w.pos === 'v.' && (w.verb_forms || w.konj2);
-      };
+     function startVerbDrill() {
+      const pool = getDrillPools('verb');
+      let isSrs = (app.settings.srsMode || 'srs') === 'srs';
+      let source = isSrs ? pool.due : pool.freePool;
 
-      let verbs = getFilteredVocab().filter(isStudiedDrillVerb);
-      if (verbs.length === 0) verbs = app.vocab.filter(isStudiedDrillVerb);
-      if (verbs.length === 0) {
-        showToast('Unlock some irregular verbs in Learn New Words first');
+      if (isSrs && source.length === 0) {
+        if (pool.freePool.length === 0) {
+          showToast('Unlock some verbs in Learn New Words first');
+          return;
+        }
+        isSrs = false;
+        source = pool.freePool;
+        showToast('All caught up · Free Practice');
+      } else if (source.length === 0) {
+        showToast('Unlock some verbs in Learn New Words first');
         return;
       }
 
-      const selected = shuffleArray(verbs).slice(0, app.settings.sessionSize);
+      const limit = app.settings.verbSessionSize || 6;
+      const selected = shuffleArray(source).slice(0, limit);
       app.verbDrill = {
         active: true,
+        isSrs,
         queue: selected,
         totalInitial: selected.length,
         completedCount: 0,
@@ -3719,9 +4160,16 @@
         isFinished: false,
       };
 
+      const tagEl = document.getElementById('verbModeTag');
+      tagEl.textContent = isSrs ? 'Stammformen SRS' : 'Free Practice · No SRS';
+      tagEl.className = isSrs
+        ? 'px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-accent-soft text-accent'
+        : 'px-2.5 py-0.5 rounded-full text-[11px] font-semibold apple-pill-bg text-muted';
+
       showView('view-verbs');
       loadNextVerbCard(false);
     }
+
 
     function loadNextVerbCard(focusNow = false) {
       if ('speechSynthesis' in window) window.speechSynthesis.cancel();
@@ -3860,12 +4308,14 @@
       const sep = formatSeparableVerb(w);
       if (sep) document.getElementById('verbMainWord').textContent = sep;
 
+      const hadWrong = (app.verbDrill.wrongTracker[w.id] || 0) > 0;
       if (!app.verbDrill.cardFailed) {
         app.verbDrill.combo++;
-        if (!app.verbDrill.wrongTracker[w.id]) app.verbDrill.firstTryCorrect++;
+        if (!hadWrong) app.verbDrill.firstTryCorrect++;
         app.verbDrill.queue.shift();
         app.verbDrill.completedCount++;
         block.classList.add('anim-spring-pop');
+        if (app.verbDrill.isSrs) applyDrillSrsOutcome(w.id, 'verb', true, hadWrong);
       } else {
         app.verbDrill.combo = 0;
         app.verbDrill.wrongTracker[w.id] = (app.verbDrill.wrongTracker[w.id] || 0) + 1;
@@ -3879,6 +4329,7 @@
           app.verbDrill.queue.splice(insertAt, 0, current);
         }
         block.classList.add('anim-gentle-shake');
+        if (app.verbDrill.isSrs) applyDrillSrsOutcome(w.id, 'verb', false, hadWrong);
       }
 
       document.getElementById('verbCombo').textContent = String(app.verbDrill.combo);
@@ -3895,7 +4346,9 @@
       const acc = total > 0 ? Math.round((app.verbDrill.firstTryCorrect / total) * 100) : 100;
 
       document.getElementById('completeTitle').textContent = 'Verb Drill Complete!';
-      document.getElementById('completeSubtitle').textContent = 'Practice · No SRS impact.';
+      document.getElementById('completeSubtitle').textContent = app.verbDrill.isSrs
+        ? 'Verb SRS updated — great job!'
+        : 'Free Practice · No SRS impact.';
       document.getElementById('completeReviewed').textContent = String(total);
       document.getElementById('completeAccuracy').textContent = `${acc}%`;
       document.getElementById('completeStreak').textContent = String(app.stats.streak || 0);
@@ -3904,6 +4357,162 @@
       showView('view-complete');
       launchConfetti();
     }
+
+    // =========================================================================
+    // PROGRESS OVERVIEW SCREEN
+    // =========================================================================
+
+    function renderProgressView() {
+      const now = Date.now();
+      const endOfToday = new Date();
+      endOfToday.setHours(23, 59, 59, 999);
+      const endTodayMs = endOfToday.getTime();
+      const endTomorrowMs = endTodayMs + 24 * 3600 * 1000;
+      const endWeekMs = now + 7 * 24 * 3600 * 1000;
+
+      const skills = {
+        vocab:  { label: 'Vocabulary',      color: 'var(--accent)',    unlocked: 0, mastered: 0, burned: 0, right: 0, wrong: 0, today: 0, tomorrow: 0, week: 0 },
+        gender: { label: 'Der / Die / Das', color: 'var(--der-color)', unlocked: 0, mastered: 0, burned: 0, right: 0, wrong: 0, today: 0, tomorrow: 0, week: 0 },
+        plural: { label: 'Plurals',         color: 'var(--die-color)', unlocked: 0, mastered: 0, burned: 0, right: 0, wrong: 0, today: 0, tomorrow: 0, week: 0 },
+        verb:   { label: 'Verbs',           color: 'var(--das-color)', unlocked: 0, mastered: 0, burned: 0, right: 0, wrong: 0, today: 0, tomorrow: 0, week: 0 },
+      };
+
+      const hardCandidates = [];
+
+      const countForecast = (bucket, nextReview, isReadyNew) => {
+        if (isReadyNew || (nextReview && nextReview <= endTodayMs)) {
+          bucket.today++;
+          bucket.week++;
+        } else if (nextReview && nextReview <= endTomorrowMs) {
+          bucket.tomorrow++;
+          bucket.week++;
+        } else if (nextReview && nextReview <= endWeekMs) {
+          bucket.week++;
+        }
+      };
+
+      for (const w of app.vocab) {
+        const p = app.progress[w.id];
+        if (!p || p.stage < 1) continue;
+
+        // Vocab
+        skills.vocab.unlocked++;
+        if (p.stage >= 5) skills.vocab.mastered++;
+        if (p.stage === 9) skills.vocab.burned++;
+        skills.vocab.right += p.rightCount || 0;
+        skills.vocab.wrong += p.wrongCount || 0;
+        if (p.stage < 9 && p.nextReview) countForecast(skills.vocab, p.nextReview, false);
+
+        // Grammar facets
+        const misses = {
+          VOCAB: p.wrongCount || 0,
+          GENDER: p.gender?.wrongCount || 0,
+          PLURAL: p.plural?.wrongCount || 0,
+          VERB: p.verb?.wrongCount || 0,
+        };
+
+        for (const facet of ['gender', 'plural', 'verb']) {
+          if (!isWordEligibleForFacet(w, facet) || !isDrillUnlocked(w, facet)) continue;
+          const fp = p[facet];
+          const fs = fp ? (fp.stage || 0) : 0;
+          skills[facet].unlocked++;
+          if (fs >= 4) skills[facet].mastered++;
+          if (fs === 7) skills[facet].burned++;
+          skills[facet].right += fp?.rightCount || 0;
+          skills[facet].wrong += fp?.wrongCount || 0;
+          if (fs === 0) countForecast(skills[facet], null, true);
+          else if (fs < 7 && fp.nextReview) countForecast(skills[facet], fp.nextReview, false);
+        }
+
+        const totalMisses = misses.VOCAB + misses.GENDER + misses.PLURAL + misses.VERB;
+        if (totalMisses > 0) {
+          hardCandidates.push({ w, misses, totalMisses });
+        }
+      }
+
+      // 1. Skill Mastery Bars
+      document.getElementById('progSkillMastery').innerHTML = ['vocab', 'gender', 'plural', 'verb'].map((key) => {
+        const s = skills[key];
+        const pct = s.unlocked ? Math.round((s.mastered / s.unlocked) * 100) : 0;
+        const burnedTag = s.burned > 0 ? ` · ${s.burned} burned` : '';
+        return `
+          <div>
+            <div class="flex items-center justify-between text-xs mb-1.5">
+              <span class="font-semibold text-main">${s.label}</span>
+              <span class="text-muted tabular-nums">${pct}% (${s.mastered}/${s.unlocked}${burnedTag})</span>
+            </div>
+            <div class="h-2 rounded-full progress-track">
+              <div class="h-full rounded-full transition-all duration-500" style="width:${pct}%;background:${s.color};"></div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // 2. Review Forecast
+      const sumF = (prop) => skills.vocab[prop] + skills.gender[prop] + skills.plural[prop] + skills.verb[prop];
+      document.getElementById('fcToday').textContent = String(sumF('today'));
+      document.getElementById('fcTomorrow').textContent = String(sumF('tomorrow'));
+      document.getElementById('fcWeek').textContent = String(sumF('week'));
+      document.getElementById('fcBreakdown').textContent =
+        `Today · Vocab ${skills.vocab.today} · Gender ${skills.gender.today} · Plurals ${skills.plural.today} · Verbs ${skills.verb.today}`;
+
+      // 3. Accuracy
+      const fmtAcc = (s) => {
+        const tot = s.right + s.wrong;
+        return tot > 0 ? `${Math.round((s.right / tot) * 100)}%` : '—';
+      };
+      document.getElementById('accVocab').textContent = fmtAcc(skills.vocab);
+      document.getElementById('accGender').textContent = fmtAcc(skills.gender);
+      document.getElementById('accPlural').textContent = fmtAcc(skills.plural);
+      document.getElementById('accVerb').textContent = fmtAcc(skills.verb);
+
+      // 4. Hard Words with Tabs
+      const tab = app.progressView.hardTab || 'ALL';
+      document.querySelectorAll('.hard-tab-btn').forEach((btn) => {
+        const active = btn.dataset.hardTab === tab;
+        btn.style.backgroundColor = active ? 'var(--accent)' : 'var(--bg-surface-secondary)';
+        btn.style.color = active ? '#FFFFFF' : 'var(--text-secondary)';
+      });
+
+      const ranked = hardCandidates
+        .map((c) => {
+          const count = tab === 'ALL' ? c.totalMisses : c.misses[tab];
+          let topTag = '';
+          if (tab === 'ALL') {
+            const entries = [['Vocab', c.misses.VOCAB], ['Gender', c.misses.GENDER], ['Plural', c.misses.PLURAL], ['Verb', c.misses.VERB]]
+              .filter(([, n]) => n > 0)
+              .sort((a, b) => b[1] - a[1]);
+            topTag = entries[0] ? ` · ${entries[0][0]}` : '';
+          }
+          return { w: c.w, count, topTag };
+        })
+        .filter((x) => x.count > 0)
+        .sort((a, b) => b.count - a.count)
+        .slice(0, 10);
+
+      const listEl = document.getElementById('hardWordsList');
+      const emptyEl = document.getElementById('hardWordsEmpty');
+      if (ranked.length === 0) {
+        listEl.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+      } else {
+        emptyEl.classList.add('hidden');
+        listEl.innerHTML = ranked.map(({ w, count, topTag }) => {
+          const artColor = getGenderColorKey(w);
+          const artHtml = artColor ? `<span class="gender-${artColor}-text font-semibold mr-1">${escapeHtml(w.article)}</span>` : '';
+          return `
+            <button type="button" data-hard-id="${escapeHtml(w.id)}" class="hard-word-row w-full py-2.5 text-left flex items-center justify-between gap-3 cursor-pointer hover:opacity-80 transition-opacity">
+              <div class="min-w-0">
+                <div class="text-sm font-semibold text-main truncate">${artHtml}${escapeHtml(w.word)}</div>
+                <div class="text-[11px] text-muted truncate">${escapeHtml(splitMeanings(w.meaning).primary)}</div>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold shrink-0 tabular-nums" style="background:var(--warning-soft);color:var(--warning);">${count} ${count === 1 ? 'miss' : 'misses'}${escapeHtml(topTag)}</span>
+            </button>
+          `;
+        }).join('');
+      }
+    }
+
     // =========================================================================
     // DICTIONARY VIEW & WORD INSPECTOR
     // =========================================================================
@@ -4066,6 +4675,26 @@
         else dueEl.textContent = `Due in ${Math.round(diffMs / (24 * 3600000))}d`;
       } else {
         dueEl.textContent = 'Not started yet';
+      }
+
+      // Drill facets SRS chips
+      const drillRow = document.getElementById('inspectDrillSrsRow');
+      const drillChipsEl = document.getElementById('inspectDrillSrs');
+      const dChips = [];
+      for (const [facet, label] of [['gender', 'Gender'], ['plural', 'Plural'], ['verb', 'Verb']]) {
+        if (!isWordEligibleForFacet(w, facet)) continue;
+        const fp = p[facet];
+        const fs = fp ? (fp.stage || 0) : 0;
+        let stText = 'Locked';
+        if (fs >= 1) stText = DRILL_SRS_STAGES[fs]?.short || `Lv ${fs}`;
+        else if (isDrillUnlocked(w, facet)) stText = 'Ready';
+        dChips.push(`<span class="px-2 py-0.5 rounded-lg apple-pill-bg text-muted font-medium">${label}: <strong class="text-main">${stText}</strong></span>`);
+      }
+      if (dChips.length > 0) {
+        drillChipsEl.innerHTML = dChips.join('');
+        drillRow.classList.remove('hidden');
+      } else {
+        drillRow.classList.add('hidden');
       }
 
       document.getElementById('inspectEditForm').classList.add('hidden');
@@ -4234,6 +4863,16 @@
         });
       });
 
+      // SRS / Free Practice Toggle
+      document.querySelectorAll('.srs-toggle-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          app.settings.srsMode = btn.dataset.studySrs;
+          saveSettings();
+          renderDashboard();
+        });
+      });
+
+
       // Dashboard Filter Chips
       document.querySelectorAll('.filter-level-btn').forEach((btn) => {
         btn.addEventListener('click', () => {
@@ -4259,10 +4898,27 @@
       document.getElementById('startStudyBtn').addEventListener('click', () => startStudySession('review'));
       document.getElementById('startLearnBtn').addEventListener('click', () => startStudySession('learn'));
       document.getElementById('learnUnlockBtn').addEventListener('click', unlockCurrentLearnWord);
-      document.getElementById('openFreePracticeBtn').addEventListener('click', () => startStudySession('free'));
       document.getElementById('openArticlesBtn').addEventListener('click', startArticleDrill);
       document.getElementById('openPluralsBtn').addEventListener('click', startPluralDrill);
       document.getElementById('openVerbsBtn').addEventListener('click', startVerbDrill);
+      document.getElementById('openProgressBtn').addEventListener('click', () => {
+        renderProgressView();
+        showView('view-progress');
+      });
+      document.getElementById('exitProgressBtn').addEventListener('click', () => {
+        renderDashboard();
+        showView('view-home');
+      });
+      document.querySelectorAll('.hard-tab-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          app.progressView.hardTab = btn.dataset.hardTab;
+          renderProgressView();
+        });
+      });
+      document.getElementById('hardWordsList').addEventListener('click', (e) => {
+        const row = e.target.closest('.hard-word-row');
+        if (row) openWordInspector(row.dataset.hardId);
+      });
       document.getElementById('dashSpreadOverdueBtn').addEventListener('click', spreadOverdueReviews);
       document.getElementById('openDictionaryBtn').addEventListener('click', () => {
         app.dict.pageSize = 80;
@@ -4465,9 +5121,10 @@
       });
 
       document.getElementById('articleAudioBtn').addEventListener('click', (e) => {
-        const w = app.articleDrill.queue[app.articleDrill.index];
+        const w = app.articleDrill.queue[0];
         if (w) speakGerman(w.word, e.currentTarget);
       });
+
 
       document.querySelectorAll('.article-choice-btn').forEach((btn) => {
         btn.addEventListener('click', () => handleArticleChoice(btn.dataset.articleChoice));
@@ -4585,8 +5242,10 @@
       // Word Inspector Modal Controls
       const closeWordModal = () => {
         document.getElementById('modal-word').classList.add('hidden');
-        renderDictionary();
+        if (!document.getElementById('view-progress').classList.contains('hidden')) renderProgressView();
+        else renderDictionary();
       };
+
       document.getElementById('closeWordModalBtn').addEventListener('click', closeWordModal);
       document.getElementById('modal-word').addEventListener('click', (e) => {
         if (e.target.id === 'modal-word') closeWordModal();
@@ -4634,6 +5293,17 @@
         openWordInspector(app.dict.inspectingId);
         showToast('Word burned');
       });
+      document.getElementById('inspectResetDrillsBtn').addEventListener('click', () => {
+        if (!app.dict.inspectingId) return;
+        const p = getWordProgress(app.dict.inspectingId);
+        delete p.gender;
+        delete p.plural;
+        delete p.verb;
+        saveProgress();
+        openWordInspector(app.dict.inspectingId);
+        showToast('Drill SRS reset for this word');
+      });
+
 
       // Add Custom Word Modal
       const addModal = document.getElementById('modal-add-word');
@@ -4743,6 +5413,13 @@
         saveSettings();
         renderDashboard();
       });
+
+      document.getElementById('setVerbSessionSize').addEventListener('change', (e) => {
+        app.settings.verbSessionSize = Number(e.target.value) || 6;
+        saveSettings();
+        renderDashboard();
+      });
+
 
       document.getElementById('setNewPerDay').addEventListener('change', (e) => {
         app.settings.newPerDay = Number(e.target.value) || 10;
